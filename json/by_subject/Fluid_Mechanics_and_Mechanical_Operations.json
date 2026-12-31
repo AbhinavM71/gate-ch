@@ -16,15 +16,17 @@
         "C": "cutting",
         "D": "impact"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2007_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2007_CH_q12",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Crushers (jaw, gyratory, roll) reduce coarse hard solids by compression; impact, attrition and cutting suit other duties.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -40,15 +42,17 @@
         "C": "=kv dv",
         "D": "• = kv? di dt"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2007_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2007_CH_q13",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Constant-pressure filtration: dt/dv = kv + c (cake plus medium resistance), so dv/dt = 1/(kv + c).",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -64,15 +68,17 @@
         "C": "P-(3), Q-(4)",
         "D": "P-(4), Q-(3)"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2007_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2007_CH_q17",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Gear pump (positive displacement) suits highly viscous fluids; centrifugal pump (open clearances, no valves) handles abrasive slurries. P-2, Q-4.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -88,15 +94,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2007_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q37",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "F/(pi D^2/4) = 32 mu V l/D^2, so F = 8 pi mu l V with V = -dl/dt. Integrating l from L to L/2: t = (4 pi mu/F)(L^2 - L^2/4) = 3 pi mu L^2/F.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -112,15 +120,17 @@
         "C": "2a-26Q?",
         "D": "a- bQ? CH- 11/36"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 38,
       "image": "images/2007_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q38",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Series pump: a - bQ1^2. Each parallel pump carries Q1/2: a - bQ1^2/4. Total = 2a - (5/4)bQ1^2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -136,15 +146,17 @@
         "C": "V3-V? „hp... 2g",
         "D": "2-V2 L=N(Pm-P) 2g P CH- 12/36"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2007_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q39",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "The manometer reads the difference in piezometric head (p/(rho g) + z), so the elevation term cancels: (V2^2-V1^2)/2g = h(rho_m - rho)/rho.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -160,15 +172,17 @@
         "C": "6.8",
         "D": "7.8"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2007_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q40",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "omega = 2 pi rad/s. dr/dt = k r with k = omega^2*1500*(1e-4)^2/(18*0.001) = 0.0329 /s. t = ln(0.25/0.20)/k = 6.78 s.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -184,15 +198,17 @@
         "C": "12400",
         "D": "17640"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 84,
       "image": "images/2007_CH_q84.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q84",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "dP/L = (1-0.4)(2500-1000)*9.8 = 8820 Pa/m.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -208,15 +224,17 @@
         "C": "24.8",
         "D": "28.8 END OF THE QUESTION PAPER CH- 31/36"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 85,
       "image": "images/2007_CH_q85.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q85",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "1e7 U^2 + 4e5 U - 8820 = 0 gives U = 0.0158 m/s = 15.8 mm/s.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -232,15 +250,17 @@
         "C": "shape factor",
         "D": "roughness factor"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2008_CH_q10.webp",
       "neg_marks": 0.33,
       "id": "2008_CH_q10",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Minor losses in valves and fittings are expressed as an equivalent length of straight pipe (or a loss coefficient K).",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -256,15 +276,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2008_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2008_CH_q12",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "For laminar flow Le/D is about 0.05-0.06 N_Re, so Le is proportional to D N_Re.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -280,15 +302,17 @@
         "C": "AP, is proportional to S?",
         "D": "APc is proportional to 1/S?"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2008_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2008_CH_q13",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Kozeny-Carman: dP/L = k mu u (1-e)^2 So^2 / e^3, so the pressure drop is proportional to So^2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -304,15 +328,17 @@
         "C": "proportional to Surface energy of the material",
         "D": "independent of the Surface energy of the material"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2008_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2008_CH_q14",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Crushing power = (surface energy)(new surface area created)(feed rate)/(efficiencies), so it is directly proportional to surface energy.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -328,15 +354,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2008_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q39",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Euler = pressure/inertial (P-2); Froude = inertial/gravitational (Q-3); Weber = inertial/surface tension (R-4).",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -352,15 +380,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2008_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q41",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Newton's-law regime (constant drag coefficient): vt = 1.75 sqrt[g d (rho_p - rho)/rho].\nSame d: ratio = sqrt[(rhoA - rho)/(rhoB - rho)].",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -376,15 +406,17 @@
         "C": "Option (C) — see figure",
         "D": "N2 D2 N2 DI"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2008_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q42",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Equal mass transfer rate in turbulent flow requires equal power per unit volume: P/V is proportional to N^3 D^2.\nN1^3 D1^2 = N2^3 D2^2, so N1/N2 = (D2/D1)^(2/3).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -400,15 +432,17 @@
         "C": "V 3/2",
         "D": "V 2"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 7,
       "image": "images/2009_CH_q7.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q7",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "In turbulent flow the inertial (Burke-Plummer) term of the Ergun equation dominates, so pressure drop varies as V^2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -424,15 +458,17 @@
         "C": "Re",
         "D": "Re"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2009_CH_q8.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q8",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "In the laminar regime power P is proportional to mu N^2 D^3, so Np = P/(rho N^3 D^5) varies as 1/Re.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -448,15 +484,17 @@
         "C": "8",
         "D": "16"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2009_CH_q30.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q30",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Laminar flow with the same head and length: Q varies as D^4, so D1/D2 = 16^(1/4) = 2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -472,15 +510,17 @@
         "C": "245.3",
         "D": "490.5"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2009_CH_q32.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q32",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Stokes law: mu = d^2 (rho_p - rho) g/(18 v) = (0.006^2)(1000)(9.81)/(18 x 1e-4) = 196.2 Pa.s.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -496,15 +536,17 @@
         "C": "P-1, Q-3, R-4",
         "D": "P-4, Q-3, R-1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2009_CH_q47.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q47",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Centrifugal pump - volute, distillation column - tray, heat exchanger - baffle: P-4, Q-3, R-1.",
+      "answer_source": "worked"
     },
     {
       "paper": "2010_CH",
@@ -520,15 +562,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2010_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q1",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -544,15 +587,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2010_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q20",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -568,15 +612,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2010_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q21",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -592,15 +637,16 @@
         "C": "parabolic",
         "D": "lincar"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2010_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q22",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -616,15 +662,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2010_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q44",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -640,15 +687,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2011_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q16",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -664,15 +712,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2011_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q20",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -688,15 +737,16 @@
         "C": "-2.47",
         "D": "-5"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2011_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q23",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -712,15 +762,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2011_CH_q35.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q35",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Efficiency = total collected/total feed = 13.8/20.0 = 69%.",
+      "answer_source": "worked"
     },
     {
       "paper": "2011_CH",
@@ -736,15 +788,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2011_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q36",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "Parallel laminar branches with equal pressure drop and length: Q is proportional to D^4, so ratio = 2^4 = 16."
     },
     {
       "paper": "2011_CH",
@@ -760,15 +814,16 @@
         "C": "P - 1, Q - III, R - IV, S - II",
         "D": "P - 1, Q - II, R - III, S - IV CH 2011 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2011_CH_q47.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q47",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -784,15 +839,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2011_CH_q48.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q48",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "Ratio = 150 mu (1-e)/(1.75 rho V0 phi dp) = 0.075/0.007 = 10.71."
     },
     {
       "paper": "2012_CH",
@@ -816,7 +873,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q10",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -840,7 +898,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q11",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -864,7 +923,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q12",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -888,7 +948,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q13",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -912,7 +973,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q32",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -936,7 +998,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q52",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2013_CH",
@@ -952,15 +1015,16 @@
         "C": "pseudoplastic",
         "D": "thixotropic"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2013_CH_q10.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q10",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -976,15 +1040,16 @@
         "C": "    1 1 2 1 r R R R R   ",
         "D": "    1 2 2 1 r R R R R    R1 R2 r W R1 ≤ r ≤ R2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2013_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q12",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1000,63 +1065,56 @@
         "C": "16 Re",
         "D": "24 Re"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2013_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q13",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 15,
       "page_no": 6,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Taking the acceleration due to gravity to be 10 m/s, the separation factor of a cyclone 0.5 m in diameter and having a tangential velocity of 20 m/s near the wall is",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "160",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2013_CH_q15.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2013_CH_q15",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 32,
       "page_no": 10,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Water (density 1000 kg/m') is flowing through a nozzle, as shown below and exiting to the Q.32 atmosphere. The relationship between the diameters of the nozzle at locations 1 and 2 is D, = 4 Dz. The average velocity of the stream at location 2 is 16 m/s and the frictional loss between location 1 and location 2 is 10000 Pa. Assuming steady state and turbulent flow, the gauge pressure in Pa, at location 1 is Exiting to the atmosphere → Vz = 16 m/s i1",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "137500",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2013_CH_q32.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2013_CH_q32",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2014_CH",
@@ -1080,7 +1138,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q22",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1104,7 +1163,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q23",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1128,7 +1188,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q27",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1152,7 +1213,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q28",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1176,7 +1238,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q59",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1195,7 +1258,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q20",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1211,15 +1275,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2015_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q21",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1238,7 +1303,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q22",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1254,15 +1320,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2015_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q44",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1281,7 +1348,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q45",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1300,7 +1368,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q46",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1319,7 +1388,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q47",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1343,7 +1413,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q16",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1367,7 +1438,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q17",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1391,7 +1463,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q28",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1415,7 +1488,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q45",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1439,7 +1513,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q46",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1458,7 +1533,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q47",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1477,7 +1553,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q48",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1496,7 +1573,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q49",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1515,7 +1593,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q61",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1539,7 +1618,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q8",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1563,7 +1643,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q9",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1587,7 +1668,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q10",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1606,7 +1688,8 @@
       "neg_marks": 0,
       "id": "2017_CH_q35",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1630,7 +1713,8 @@
       "neg_marks": 0.67,
       "id": "2017_CH_q36",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1654,7 +1738,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q15",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1678,7 +1763,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q16",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1702,7 +1788,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q32",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1721,7 +1808,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q33",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1745,7 +1833,8 @@
       "neg_marks": 0.67,
       "id": "2018_CH_q36",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1764,7 +1853,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q48",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1783,7 +1873,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q64",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2019_CH",
@@ -1799,15 +1890,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2019_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q38",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1823,15 +1915,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2019_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q39",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1842,15 +1935,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "A centrifugal pump is used to pump water (density 1000 kg/m') from an inlet pressure of 10° Pa to an exit pressure of 2x10° Pa. The exit is at an elevation of 10 m above the pump. The average velocity of the fluid is 10 m/s. The cross-sectional area of the pipes at the pump inlet and outlet is 10-3 m? and acceleration due to gravity is g =10 m/s'. Neglecting losses in the system, the power (in Watts) delivered by the pump is (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "1990 to 2010",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2019_CH_q51.webp",
       "neg_marks": 0,
       "id": "2019_CH_q51",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2020_CH",
@@ -1874,7 +1968,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q15",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1898,7 +1993,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q26",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1922,7 +2018,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q27",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1946,7 +2043,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q43",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1970,7 +2068,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q46",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1994,7 +2093,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q48",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2013,7 +2113,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q53",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2032,7 +2133,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q56",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2051,7 +2153,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q62",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2067,15 +2170,16 @@
         "C": "Dilatant",
         "D": "Ideal and inviscid ... - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2021_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q37",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2091,15 +2195,16 @@
         "C": "0.0082 0.0106",
         "D": "CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2021_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q38",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2110,15 +2215,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "As shown in the figure below, air flows in parallel to a freshly painted solid surface of width 10 m, along the z-direction. Air CA Painted surface CAI The equilibrium vapor concentration of the volatile component A in the paint, at the air-paint interface, is Ca,i. The concentration Ca decreases linearly from this value to zero along the y-direction over a distance & of 0.1 m in the air phase. Over this distance, the average velocity of the air stream is 0.033 m s' and its velocity profile (in m s1) is given by v,(y)= 10y2 where y is in meter. CatCsm represent the Mov avedgerlo 2 decimal plahe ratio of Cemto (round off to 2 decimal places). GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.24 to 0.26",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2021_CH_q58.webp",
       "neg_marks": 0,
       "id": "2021_CH_q58",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2129,15 +2235,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Operating labor requirements L in the chemical process industry is described in terms of the plant capacity C (kg day 1) over a wide range (103 -10°) by a power law relationship L=aCB where d and Bare constants. It is known that L is 60 when C is 2 x 104 L is 70 when C is 6 × 104 The value of L when C is 105 kg day1 is (round off to nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "73 to 77",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2021_CH_q64.webp",
       "neg_marks": 0,
       "id": "2021_CH_q64",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2148,15 +2255,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "A viscous liquid is pumped through a pipe network in a chemical plant. The annual pumping cost per unit length of pipe is given by 48.13 q'H Сритр =- The annual cost of the installed piping system per unit length of pipe is given by Cpiping = 45.92D Rers, D it the iae dia s anof the pere ho mtor iag lete salamstrie If the viscosity of the liquid is 20 × 10-3 Pa.s and the volumetric flow rate of the liquid is 104 m's!, the economic inner diameter of the pipe is meter (round off to 3 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.014 to 0.016",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2021_CH_q65.webp",
       "neg_marks": 0,
       "id": "2021_CH_q65",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2172,15 +2280,16 @@
         "C": "Remains unchanged",
         "D": "Only increases"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 6,
       "image": "images/2022_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q16",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2196,15 +2305,16 @@
         "C": "0",
         "D": "ln( ) V a "
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2022_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q39",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2215,15 +2325,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Two reservoirs located at the same altitude are connected by a straight horizontal pipe of length 120 m and inner diameter 0.5 m, as shown in the figure. A pump transfers the liquid of density 800 kg m3 at a flow rate of 1 m? §' from Reservoir-1 to Reservoir-2.The liquid levels in Reservoir-1 and Reservoir-2 are 2 m and 10 m, respectively. Assume that the reservoirs' cross-section areas are large enough to neglect the liquid velocity at the top of the reservoirs. All minor losses can be ignored. The acceleration due to gravity is 9.8 m s?. If the friction factor for kW (rounded the pipe-flow is 0.01, the required power of the pump is off to one decimal place). Reservoir-2 Reservoir-1 g 10 m 120 m 2 m Pump",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "87.0 to 88.0 OR 161.7 to 163.2",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2022_CH_q51.webp",
       "neg_marks": 0,
       "id": "2022_CH_q51",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2234,15 +2345,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "diameter 50 mm. Water (density 1000 kg m ') is flowing through the pipe. The pressure-drop measured across the venturi meter is 50 kPa. If the venturi throat ×103m s' diameter is 20 mm, the estimated flow rate of water is (rounded off to two decimal places). Page 33",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "3.10 to 3.17",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2022_CH_q52.webp",
       "neg_marks": 0,
       "id": "2022_CH_q52",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2253,15 +2365,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "and 240 mntaat makh aitd 2 ionop eratien, thlyollstemdfihe ea vel resisance 20 m4 Q.53 constant and the filter medium resistance to be negligible. If the pressure-drop across the cake is 10 kPa at 1 min, its value at 2 min is kPa (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "20 to 20",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2022_CH_q53.webp",
       "neg_marks": 0,
       "id": "2022_CH_q53",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2277,15 +2390,16 @@
         "C": "−2",
         "D": "1"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2023_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q20",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2301,22 +2415,23 @@
         "C": "Volumetric flow rate",
         "D": "Viscosity"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2023_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q24",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
       "question_no": 29,
       "page_no": 21,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "For a fully developed turbulent flow of an incompressible Newtonian fluid through a pipe of constant diameter, which of the following statements is/are CORRECT?",
       "options": {
@@ -2325,15 +2440,16 @@
         "C": "Average velocity of the fluid is half of its center-line velocity.",
         "D": "Average pressure gradient in the flow direction is constant."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B,D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2023_CH_q29.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2023_CH_q29",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2344,15 +2460,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "The viscosity of an incompressible Newtonian fluid is measured using a capillary tube of diameter 0.5 mm and length 1.5 m. The fluid flow is laminar, steady and fully developed. For a flow rate of 1 cm3s−1, the pressure drop across the length of the tube is 1 MPa. If the viscosity of the fluid is 𝒌× 𝟏𝟎−𝟑 Pa. s, the value of 𝒌 is ___________ (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1.01 to 1.03",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2023_CH_q33.webp",
       "neg_marks": 0,
       "id": "2023_CH_q33",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2363,15 +2480,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "A pump draws water (density = 1000 kg. m−3) at a steady rate of 10 kg. s−1. The pressures at the suction and discharge sides of the pump are −20 kPa (gauge) and 350 kPa (gauge), respectively. The pipe diameters at the suction and discharge side are 70 mm and 50 mm, respectively. The suction and discharge lines are at the same elevation, and the pump operates at an efficiency of 80 %. Neglecting frictional losses in the system, the power (in kW) required to drive the pump is ______ (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4.70 to 4.78",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2023_CH_q51.webp",
       "neg_marks": 0,
       "id": "2023_CH_q51",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2382,15 +2500,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "A large tank is filled with water (density = 1 g. cm−3) upto a height of 5 m. A 100 μm diameter solid spherical particle (density = 0.8 g. cm−3) is released at the bottom of the tank. The particle attains its terminal velocity (𝑣𝑡) after traveling to a certain height in the tank. Use acceleration due to gravity as 10 m. s−2 and water viscosity as 10−3 Pa. s . Neglect wall effects on the particle. If Stokes law is applicable, the absolute value of 𝑣𝑡 (in mm. s−1) is ____________(rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1.00 to 1.20",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2023_CH_q53.webp",
       "neg_marks": 0,
       "id": "2023_CH_q53",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2401,15 +2520,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Consider the steady, uni-directional, fully-developed, pressure-driven laminar flow of an incompressible Newtonian fluid through a circular pipe of inner radius 5.0 cm. The magnitude of shear stress at the inner wall of the pipe is 0.1 N m−2. At a radial distance of 1.0 cm from the pipe axis, the magnitude of the shear stress, in N m−2, rounded off to 3 decimal places, is ______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.019 to 0.021",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2024_CH_q33.webp",
       "neg_marks": 0,
       "id": "2024_CH_q33",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2425,15 +2545,16 @@
         "C": "∆𝑃 𝐿 𝐻2 2𝜇 (𝑦2 𝐻2 − 1) −𝑉 2 (𝑦 𝐻−1)",
         "D": "∆𝑃 𝐿 𝐻2 2𝜇 (1 −𝑦2 𝐻2) −𝑉 2 (𝑦 𝐻−1)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2024_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q36",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2444,15 +2565,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "A metallic spherical particle of density 7001 kg m−3 and diameter 1 mm is settling steadily due to gravity in a stagnant gas of density 1 kg m−3 and viscosity 10−5 kg m−1 s−1. Take 𝑔= 9.8 m s−2. Assume that the settling occurs in the regime where the drag coefficient 𝐶𝐷 is independent of the Reynolds number, and equals 0.44. The terminal settling velocity of the particle, in m s−1, rounded off to 2 decimal places, is ____",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "14.30 to 14.60",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2024_CH_q58.webp",
       "neg_marks": 0,
       "id": "2024_CH_q58",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2463,15 +2585,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Water of density 1000 kg m−3 is pumped at a volumetric flow rate of 3.14 × 10−2 m3 s−1, through a pipe of inner diameter 10 cm and length 100 m, from a large Reservoir 1 to another large Reservoir 2 at a height 50 m above Reservoir 1, as shown in the figure. The flow in the pipe is in the turbulent regime with a Darcy friction factor 𝑓= 0.06, and a kinetic energy correction factor 𝛼= 1. Take 𝑔= 9.8 m s−2. If all minor losses are negligible, and the pump efficiency is 100%, the pump power, in kW, rounded off to 2 decimal places, is ______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "30.40 to 30.50",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2024_CH_q59.webp",
       "neg_marks": 0,
       "id": "2024_CH_q59",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2482,15 +2605,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "A Venturi meter with a throat diameter 𝑑= 2 cm measures the flow rate in a pipe of diameter 𝐷= 6 cm, as shown in the figure. A U-tube manometer is connected to measure the pressure drop. Assume the discharge coefficient is independent of the Reynolds number and geometric ratios. If the volumetric flow rate through the pipe is doubled 𝑄2 = 2𝑄1, the corresponding ratio of the manometer readings ∆ℎ2 ∆ℎ1 ⁄ , rounded off to the nearest integer, is _______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4 to 4",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2024_CH_q60.webp",
       "neg_marks": 0,
       "id": "2024_CH_q60",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2506,22 +2630,23 @@
         "C": "Lift",
         "D": "Buoyancy"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2025_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q18",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
       "question_no": 43,
       "page_no": 28,
       "marks": 2,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "For a steady state, fully developed laminar flow of a Newtonian fluid through a cylindrical pipe at a constant volumetric flow rate, which of the following statements regarding the pressure drop across the pipe (𝛥𝑃) is/are TRUE?",
       "options": {
@@ -2530,15 +2655,16 @@
         "C": "𝛥𝑃 increases with pipe diameter",
         "D": "𝛥𝑃 remains unchanged with fluid viscosity"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A,B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2025_CH_q43.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2025_CH_q43",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2549,15 +2675,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Consider laminar flow of water over a wide flat plate maintained at a uniform temperature of 50 °C as shown in the figure. The freestream velocity and temperature of water are 1.0 m/s (parallel to the plate) and 20 ℃, respectively. The distance 𝑥 from the leading edge, at which the thermal boundary layer thickness 𝛿𝑇 = 0.01 m, is ____ m (rounded off to 1 decimal place). GIVEN: kinematic viscosity: 𝜈= 1.0 × 10−6 m2/s Prandtl number: 𝑃𝑟= 7.01 velocity boundary layer thickness: 𝛿𝐻= 4.91𝑥 √𝑉𝑥 𝜈",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "14.8 to 15.6",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2025_CH_q52.webp",
       "neg_marks": 0,
       "id": "2025_CH_q52",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2568,15 +2695,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Gas containing 0.8 mol% component 𝐴 is to be scrubbed with pure water in a packed bed column to reduce the concentration of 𝐴 to 0.1 mol% in the exit gas. The inlet gas and water flow rates are 0.1 kmol/s and 3.0 kmol/s, respectively. For the dilute system, both the operating and equilibrium curves are considered linear. If the slope of the equilibrium line is 24, the number of transfer units, based on the gas side, 𝑁𝑂𝐺 is ____ (rounded off to 1 decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4.2 to 4.6",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2025_CH_q55.webp",
       "neg_marks": 0,
       "id": "2025_CH_q55",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

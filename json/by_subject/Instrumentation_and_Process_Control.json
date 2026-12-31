@@ -16,15 +16,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2007_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2007_CH_q4",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "For period T = 2, F(s) = [(1-e^-s)^2/s^2]/(1-e^-2s) = (1/s^2)(1-e^-s)/(1+e^-s).",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -40,15 +42,17 @@
         "C": "120 °C",
         "D": "100 °C"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2007_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2007_CH_q16",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "The setting 60 means 60% of the 0-200 C range: 0.60*200 = 120 C.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -64,15 +68,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2007_CH_q27.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q27",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "L{t^(-1/2)} = Gamma(1/2)/s^(1/2) = sqrt(pi/s).",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -88,15 +94,17 @@
         "C": "i-b, ii-a, ili-c, iv-e, v-d",
         "D": "i-e, ii-a, iii-c, iv-b, v-d CH- 23/36"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 61,
       "image": "images/2007_CH_q61.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q61",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "i: inverse response to -2.5 (e); ii: delay 10, final -2 (c); iii: unstable, grows positive (a); iv: ramp -0.1t (d); v: starts at 2, ends at 3 (b).",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -112,15 +120,17 @@
         "C": "P-10, Q-7, R-9, S-6",
         "D": "P-1, Q-8, R-5, S-9 The first two rows of Routh's tabulation of a third order equation are"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 62,
       "image": "images/2007_CH_q62.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q62",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Nested loops = cascade control; primary variable is reactor concentration; outermost concentration controller is slowest, innermost flow controller is fastest.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -136,15 +146,17 @@
         "C": "The equation has two roots on the j axis at s = 2j and s= -2j. The third root is in the left half plane.",
         "D": "The equation has two roots on the j axis at s= 2j and s=-2j. The third root is in the right half plane CH- 24/36"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 63,
       "image": "images/2007_CH_q63.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q63",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "s^1 row is zero; auxiliary equation 4s^2+4 = 0 gives s = +/-j; 2s^3+4s^2+2s+4 = 2(s+2)(s^2+1), third root -2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -160,15 +172,17 @@
         "C": "direct acting for the pressure control and indirect acting for the flow control",
         "D": "indirect acting for the pressure control and direct acting for the flow control"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 71,
       "image": "images/2007_CH_q71.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q71",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Valve is air-to-close: high flow needs more output (direct). High pressure needs a higher flow set point, so more output (direct).",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -184,15 +198,17 @@
         "C": "Pressure controller: 67%; Flow controller: 33%",
         "D": "Pressure controller: 60% ; Flow controller: 40%"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 72,
       "image": "images/2007_CH_q72.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q72",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Pressure controller output = flow set point = 32.4/81 = 40%. Flow controller output for 40% open air-to-close valve = 60%.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -208,15 +224,17 @@
         "C": "150%",
         "D": "187% CH- 27/36"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 73,
       "image": "images/2007_CH_q73.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q73",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Error = (4-1)/6 = 50%; output change = 54/81 - 40% = 26.67%; Kc = 0.533; PB = 100/Kc = 187%.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -232,15 +250,17 @@
         "C": "1",
         "D": "∞"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 61,
       "image": "images/2008_CH_q61.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q61",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Initial value theorem: lim s->inf of s*(1/s)(s+2)/(s+5)=1.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -256,15 +276,17 @@
         "C": "P-3, Q-4, R-2",
         "D": "P-1, Q-4, R-2"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 65,
       "image": "images/2008_CH_q65.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q65",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Ziegler-Nichols-frequency response (ultimate gain), underdamped response-decay ratio, feed-forward-disturbance measurement.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -280,15 +302,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 83,
       "image": "images/2008_CH_q83.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q83",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "kc=(Q/(W L))ln[C*/(C*-Cout)]=3.1e-6*ln(3.4/2.0)=1.65e-6 m/s.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -304,15 +328,17 @@
         "C": "3.39",
         "D": "11.50"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 85,
       "image": "images/2008_CH_q85.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q85",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "AR at crossover=2Kc/(1+3.233^2)=2Kc/11.45=1/2, so Kc=2.86, matching 2.87.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -328,15 +354,17 @@
         "C": "Resistance temperature detector",
         "D": "Pyrometer"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2009_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q16",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Above 1800 C contact sensors (type J, thermistor, RTD) are unsuitable; a non-contact radiation pyrometer is used.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -352,15 +380,17 @@
         "C": "real, positive and unequal",
         "D": "complex conjugates The total fixed cost of a chemical plant is Rs. 10.0 lakhs; the internal rate of return is 15%, and th"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2009_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q17",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Underdamped means damping ratio < 1, so the discriminant is negative and the roots are complex conjugates.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -376,15 +406,17 @@
         "C": "é\" - 2e1/2",
         "D": "é' - e1/2"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2009_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q41",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "1/((2s+1)(s+1)) = 1/(s+1/2) - 1/(s+1), whose inverse is e^(-t/2) - e^(-t).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -400,15 +432,17 @@
         "C": "25/3",
         "D": "20/3"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2009_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q42",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Routh limit: 19 x 8 = 12(1 + Kc), so Kc = 152/12 - 1 = 35/3.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -424,15 +458,17 @@
         "C": "0.4",
         "D": "0.5 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2009_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q43",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Open-loop steady gain = 2 x 2 = 4; offset = 1/(1 + 4) = 0.2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -448,15 +484,17 @@
         "C": "Option (C) — see figure",
         "D": "300 s+1 400 s+1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2009_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q44",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Linearize: dQo/dH = 3/(2 sqrt(36)) = 1/4. 100 dH/dt = Qi - H/4 gives H/Qi = 4/(400s + 1).",
+      "answer_source": "worked"
     },
     {
       "paper": "2010_CH",
@@ -472,15 +510,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2010_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q3",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -496,15 +535,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2010_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q12",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -520,15 +560,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2010_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q24",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -544,15 +585,16 @@
         "C": "1/3",
         "D": "2/9"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2010_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q42",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -568,15 +610,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2010_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q43",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -592,15 +635,16 @@
         "C": "P - II, Q - III, R - I",
         "D": "P-II, Q-1, R-III"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 7,
       "image": "images/2011_CH_q7.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q7",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -616,15 +660,16 @@
         "C": "Changing the temperature controller set point affects the opening of BOTH V, and Vz",
         "D": "Changing the level controller set point affects the opening of BOTH V, and V2 15/24 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2011_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q44",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -640,15 +685,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2011_CH_q53.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q53",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -664,15 +710,16 @@
         "C": "Option (C) — see figure",
         "D": "4s 4s"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2011_CH_q54.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q54",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -688,15 +735,16 @@
         "C": "1005?-196s-25=0",
         "D": "240s3+8125+204s+1=0 2011 CH General Aptitude (GA) Questions Q. 56 - Q.60 carry one mark each."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2011_CH_q55.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q55",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2012_CH",
@@ -720,7 +768,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q25",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -744,7 +793,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q39",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -768,7 +818,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q40",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -792,7 +843,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q42",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2013_CH",
@@ -808,15 +860,16 @@
         "C": "2 1 0.021 0.1176 1 s s  ",
         "D": "2 1 0.1176 0.021 1 s s   2013 CHEMICAL ENGG. – CH"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2013_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q44",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -827,15 +880,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "A control valve, with a turndown ratio of 50, follows equal percentage characteristics. The flow rate of a liquid through the valve at 40% stem position is 1 m'/h. What will be the flow rate in m/h at 50% stem position, if the pressure drop across the valve remains unchanged? (Up to 2 digits after the decimal point.)",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1.47 to 1.49",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2013_CH_q45.webp",
       "neg_marks": 0,
       "id": "2013_CH_q45",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -851,15 +905,16 @@
         "C": "0.67",
         "D": "0.74 Statement for Linked Answer Questions 54 and 55: Consider the following transfer function    4 5 2 1 p G s s   (Note: The unit of the process time constant is in seconds.)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2013_CH_q53.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q53",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -875,15 +930,16 @@
         "C": "0.5",
         "D": "0.05"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2013_CH_q54.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q54",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2014_CH",
@@ -907,7 +963,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q12",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -931,7 +988,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q20",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -950,7 +1008,8 @@
       "neg_marks": 0,
       "id": "2014_CH_q55",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -974,7 +1033,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q56",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -998,7 +1058,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q62",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1017,7 +1078,8 @@
       "neg_marks": 0,
       "id": "2014_CH_q63",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1033,15 +1095,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2015_CH_q30.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q30",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1057,15 +1120,16 @@
         "C": "O|GФ*(s)]≥OGdosd(s)]",
         "D": "OGOPen (s))≤ O Gelosed (s)) 1. X A 2. % B 3. % C 4.VD"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2015_CH_q31.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q31",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1084,7 +1148,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q36",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1100,15 +1165,16 @@
         "C": "Option (C) — see figure",
         "D": "p 0.60 p 0.00 10.00 1 0.00 0.0 6.0 0.0 2.0 4.0 2.0 4.0 6.0 - 1 (min) - -1 (min) Options : 1. % A 2. х B 3.V 0 4. * D"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2015_CH_q58.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q58",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1124,15 +1190,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2015_CH_q60.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q60",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1151,7 +1218,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q61",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1170,7 +1238,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q62",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1194,7 +1263,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q12",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1218,7 +1288,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q29",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1237,7 +1308,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q62",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1261,7 +1333,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q63",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1285,7 +1358,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q20",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1309,7 +1383,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q21",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1333,7 +1408,8 @@
       "neg_marks": 0.67,
       "id": "2017_CH_q27",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1352,7 +1428,8 @@
       "neg_marks": 0,
       "id": "2017_CH_q50",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1371,7 +1448,8 @@
       "neg_marks": 0,
       "id": "2017_CH_q51",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1390,7 +1468,8 @@
       "neg_marks": 0,
       "id": "2017_CH_q52",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1414,7 +1493,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q28",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1433,7 +1513,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q54",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1452,7 +1533,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q55",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2019_CH",
@@ -1468,15 +1550,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2019_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q22",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1492,15 +1575,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2019_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q40",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1516,15 +1600,16 @@
         "C": "P -IV, Q- III; R -II, S-I",
         "D": "P-III, Q - II; R - IV, S - I"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2019_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q41",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1535,15 +1620,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "For the closed loop system shown in figure, the phase margin (in degrees) is (rounded off to one decimal place). eo.ls Y(s) YsP(s) K=5 0.5s +1",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "45.3 to 45.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2019_CH_q59.webp",
       "neg_marks": 0,
       "id": "2019_CH_q59",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1554,15 +1640,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "Two spherical camphor particles of radii 20 cm and 5 cm, far away from each other, are dergoing sublimation in a stream of air. The mass transfer coefficient is proportional to 1/Vr(t) , where r (f) is the radius of the sphere at time t. Assume that the partial pressure of camphor far away from the surface of the particle is zero. Also, assume quasi-steady state, identical ambient conditions, and negligible heat effects. If t, and t, are the times required or complete sublimation of the 20 cm and 5 cm camphor particles, respectively, the ratio rounded off to one decimal place). t,/t2 is",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "7.9 to 8.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2019_CH_q60.webp",
       "neg_marks": 0,
       "id": "2019_CH_q60",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2020_CH",
@@ -1586,7 +1673,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q14",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1610,7 +1698,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q18",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1629,7 +1718,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q33",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1648,7 +1738,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q63",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1664,15 +1755,16 @@
         "C": "Option (C) — see figure",
         "D": "1 - 5 VDC - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2021_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q21",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1688,15 +1780,16 @@
         "C": "the disturbance variable can be ignored",
         "D": "regulatory control is not required"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2021_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q22",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1712,15 +1805,16 @@
         "C": "Measure L101 and manipulate valve V-3",
         "D": "| Measure F101 and manipulate valve V-1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2021_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q41",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1736,39 +1830,36 @@
         "C": "sign",
         "D": "Open-loop transfer function must have an amplitude ratio less than 1 at the critical frequency - - Graduate Aptitude Test in Engineering 2021 GATE 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2021_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q42",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 62,
       "page_no": 31,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Instrumentation and Process Control",
       "question": "3e45 A system has a transfer function G(s) =- 12s+1. When a step change of magnitude M is given to the system input, the final value of the system output is measured to be 120. The value of Mis",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "ocr",
+      "options": null,
+      "answer": "40 to 40",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2021_CH_q62.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2021_CH_q62",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1779,15 +1870,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "A process has a transfer function G(s) = Y(s) =. 20 X(s) 90000s' +240s+1* Initially the process is at steady state with x(t = 0) = 0.4 and y(t = 0) = 100. If a step change in x is given from 0.4 to 0.5, the maximum value of y that will be observed before it reaches the new steady state is (round off to 1 decimal place). - Graduate Aptitude Test in Engineering 2021 GATE 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "102.4 to 102.6",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2021_CH_q63.webp",
       "neg_marks": 0,
       "id": "2021_CH_q63",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1803,15 +1895,16 @@
         "C": "PC: Direct, LC: Reverse, TC: Reverse",
         "D": "PC: Reverse, LC: Direct, TC: Direct"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2022_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q21",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1827,15 +1920,16 @@
         "C": "𝐺௙௙= 3 2 (5𝑠+ 1) (8𝑠+ 1) 𝑒ି ௦",
         "D": "𝐺௙௙= −3 2 (5𝑠+ 1) (8𝑠+ 1) 𝑒ି ௦"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2022_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q23",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1851,15 +1945,16 @@
         "C": "I-C II-D III-E IV-A V-D",
         "D": "I-D II-C III-A IV-E V-C"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2022_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q24",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1870,15 +1965,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "A process described by the transfer function G, (8)= (10s+1) (5s +1) is forced by a unit step input at time t = 0. The output value immediately after the (rounded off to the nearest integer). step input (at t = 0t) is Page 22 UAIC Graduate Aptitude Test in Engineeringindien instuta of Techmology Khanagpur",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "2 to 2",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2022_CH_q34.webp",
       "neg_marks": 0,
       "id": "2022_CH_q34",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1889,15 +1985,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "In the block diagram shown in the figure, the transfer function G = - with (TS+1) K > 0 and t > 0. The maximum value of K below which the system remains (rounded off to two decimal places). stable is G G →У G G G",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.70 to 0.72",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2022_CH_q58.webp",
       "neg_marks": 0,
       "id": "2022_CH_q58",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1908,15 +2005,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "Consider the tank level control system shown in the figure, where the cross-section area of the tank is A. Assume perfect flow controllers (FC). The level controller (LC) is proportional-integral (PI). For an integral time, t1, the level controller gain, Kc, is tuned for critical damping. The value of KcTl is (rounded off to the nearest integer). -C isetpoint Page 36",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "-4 to -4 OR 4 to 4",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2022_CH_q59.webp",
       "neg_marks": 0,
       "id": "2022_CH_q59",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1927,15 +2025,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "Consider a single-input-single-output (SISO) system with the transfer function 2(s+1) G, (s) =- 2$+11 s+1) where the time constants are in minutes. The system is forced by a unit step input at time t = 0. The time at which the output response reaches the maximum is minutes (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.54 to 0.56",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2022_CH_q60.webp",
       "neg_marks": 0,
       "id": "2022_CH_q60",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -1951,15 +2050,16 @@
         "C": "64",
         "D": "128"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2023_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q25",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -1975,15 +2075,16 @@
         "C": "(𝑠+1) (𝑠+2)(0.1𝑠+1)",
         "D": "(𝑠+1) (𝑠+1)(0.1𝑠+1)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2023_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q44",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -1999,15 +2100,16 @@
         "C": "4",
         "D": "6"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2023_CH_q45.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q45",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2018,15 +2120,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "The outlet concentration 𝐶𝐴 of a plug flow reactor (PFR) is controlled by manipulating the inlet concentration 𝐶𝐴0. The following transfer function describes the dynamics of this PFR. 𝐶𝐴(𝑠) 𝐶𝐴0(𝑠) = exp [−(𝑉 𝐹) (𝑘+ 𝑠)] In the above equation, 𝑉 = 1 m3, 𝐹 = 0.1 m3min−1 and 𝑘 = 0.5 min−1. The measurement and valve transfer functions are both equal to 1. The ultimate gain, defined as the proportional controller gain that produces sustained oscillations, for this system is ______ (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "148.0 to 148.8",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2023_CH_q61.webp",
       "neg_marks": 0,
       "id": "2023_CH_q61",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2037,15 +2140,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "The transfer function of a measuring instrument is 𝐺𝑚(𝑠) = 1.05 2𝑠+ 1 exp(−𝑠) . At time 𝑡= 0, a step change of +1 unit is introduced in the input of this instrument. The time taken by the instrument to show an increase of 1 unit in its output is _____ (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "6.99 to 7.19",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2023_CH_q62.webp",
       "neg_marks": 0,
       "id": "2023_CH_q62",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2061,15 +2165,16 @@
         "C": "(−2, 2)",
         "D": "(2, 0.5)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2024_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q22",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2085,15 +2190,16 @@
         "C": "positive, positive",
         "D": "positive, negative"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2024_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q23",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2104,15 +2210,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "Consider the surge drum in the figure. Initially the system is at steady-state with a hold-up 𝑉̅ = 5 m3, which is 50% of full tank capacity, 𝑉𝑓𝑢𝑙𝑙 , and volumetric flow rates 𝐹̅𝑖𝑛= 𝐹̅𝑜𝑢𝑡= 1 m3 h−1. The high hold-up alarm limit 𝑉ℎ𝑖𝑔ℎ= 0.8 𝑉𝑓𝑢𝑙𝑙 while the low hold-up alarm limit 𝑉𝑙𝑜𝑤= 0.2 𝑉𝑓𝑢𝑙𝑙. A proportional (P-only) controller manipulates the outflow to regulate the hold-up 𝑉 as 𝐹𝑜𝑢𝑡= 𝐾𝑐(𝑉−𝑉̅) + 𝐹̅𝑜𝑢𝑡. At 𝑡= 0, 𝐹𝑖𝑛 increases as a step from 1 m3 h−1 to 2 m3 h−1. Assume linear control valves and instantaneous valve dynamics. Let 𝐾𝑐 𝑚𝑖𝑛 be the minimum controller gain that ensures 𝑉 never exceeds 𝑉ℎ𝑖𝑔ℎ. The value of 𝐾𝑐 𝑚𝑖𝑛 , in ℎ−1, rounded off to 2 decimal places, is _________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.32 to 0.34",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2024_CH_q63.webp",
       "neg_marks": 0,
       "id": "2024_CH_q63",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2123,15 +2230,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "A PD controller with transfer function 𝐺𝑐 is used to stabilize an open-loop unstable process with transfer function 𝐺𝑝, where 𝐺𝑐= 𝐾𝑐 𝜏𝐷𝑠+ 1 (𝜏𝐷 20) 𝑠+ 1 , 𝐺𝑝= 1 (𝑠−1)(10𝑠+ 1) and time is in minutes. From the necessary conditions for closed-loop stability, the maximum feasible value of 𝜏𝐷, in minutes, rounded off to 1 decimal place, is ____________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "22.1 to 22.3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2024_CH_q64.webp",
       "neg_marks": 0,
       "id": "2024_CH_q64",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2147,15 +2255,16 @@
         "C": "(𝛼𝑠+ 1) (𝜏1𝑠+ 1)(𝜏2𝑠+ 1)2",
         "D": "(𝛼𝑠+ 1)2𝑒−𝜃𝑠 (𝜏1𝑠+ 1)(𝜏2𝑠+ 1)2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2025_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q25",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2166,15 +2275,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "Consider a process with transfer function 𝐺𝑝= 2𝑒−𝑠 (5𝑠+ 1)2 A first-order plus dead time (FOPDT) model is to be fitted to the unit step process reaction curve (PRC) by applying the maximum slope method. Let 𝜏𝑚 and 𝜃𝑚 denote the time constant and dead time, respectively, of the fitted FOPDT model. The value of 𝜏𝑚 𝜃𝑚 is ____ (rounded off to 2 decimal places). GIVEN: For 𝐺= 1 (𝜏𝑠+ 1)2 the unit step output response: 𝑦(𝑡) = 1 −(1 + 𝑡 𝜏) 𝑒−𝑡𝜏 ⁄ 𝑑𝑦(𝑡) 𝑑𝑡= 𝑡 𝜏2 𝑒−𝑡𝜏 ⁄ 𝑑2𝑦(𝑡) 𝑑𝑡2 = 1 𝜏2 (1 − 𝑡 𝜏) 𝑒−𝑡𝜏 ⁄",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "5.60 to 5.70",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2025_CH_q60.webp",
       "neg_marks": 0,
       "id": "2025_CH_q60",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2185,15 +2295,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "The block diagram of a series cascade control system (with time in minutes) is shown in the figure. For 𝜏𝐼= 8 min and 𝐾𝑐𝑠= 1, the maximum value of 𝐾𝑐𝑚, below which the cascade control system is stable, is ____ (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "10 to 10",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2025_CH_q62.webp",
       "neg_marks": 0,
       "id": "2025_CH_q62",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

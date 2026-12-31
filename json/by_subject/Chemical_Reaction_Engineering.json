@@ -16,15 +16,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2007_CH_q52.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q52",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "dN_A/dt = 1 - N_A gives N_A = 1 - e^-2 = 0.865 mol; fed 2 mol; X = 1 - 0.865/2 = 0.57.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -41,14 +43,15 @@
         "D": "8 CH- 19/36"
       },
       "answer": null,
-      "confidence": "ocr",
+      "confidence": "low",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2007_CH_q54.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q54",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "No option satisfies the mass balances: C_A = 1 + D and D(9-D) = C_A + 0.5 C_A^2 give D = F/V = 4.44 or 0.23. The question appears to be faulty."
     },
     {
       "paper": "2007_CH",
@@ -64,15 +67,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2007_CH_q55.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q55",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Plug-flow delay 20 s gives Vp = 1/3 m3; decay to 1/e in 30 s gives Vm = 1/2 m3; Vd = 1 - 5/6 = 1/6 m3.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -88,15 +93,17 @@
         "C": "intermediate role by pore diffusion",
         "D": "external mass transfer"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "medium",
       "section": "CH",
       "section_qno": 56,
       "image": "images/2007_CH_q56.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q56",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Mixed flow: k' proportional to F X/(1-X) = 8 and 2.67, ratio 3, versus size ratio 1.5. Rate falls at least as fast as 1/dp and external film is excluded by agitation, so strong pore diffusion by elimination (data do not match 1.5 exactly).",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -112,15 +119,17 @@
         "C": "0.632",
         "D": "0.865"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 57,
       "image": "images/2007_CH_q57.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q57",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Strong pore diffusion: k_eff proportional to 1/dp. -ln(1-0.632) = 1 becomes 0.5, X = 1 - e^-0.5 = 0.39.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -136,15 +145,17 @@
         "C": "9731.2",
         "D": "13183.3"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 58,
       "image": "images/2007_CH_q58.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q58",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "At 480 K k = 1/20 = 2/40, so no size effect; at 500 K k = 3/40. E/R = ln(1.5)/(1/480-1/500) = 4865.6 K.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -160,15 +171,17 @@
         "C": "High C10» decreasing T, mixed flow reactor",
         "D": "High C10» decreasing T, plug flow reactor"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 59,
       "image": "images/2007_CH_q59.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q59",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Step 1 vs 2: higher order (high C_A, plug flow), lower E (low T at start). Step 3 has highest E and order, so high T later: increasing T, plug flow, high C_A0.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -184,15 +197,17 @@
         "C": "1=",
         "D": "t = In"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 74,
       "image": "images/2007_CH_q74.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q74",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "dC_B/dt = k1 e^(-k1 t) - k2 = 0 gives t = (1/k1) ln(k1/k2).",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -208,15 +223,17 @@
         "C": "1020",
         "D": "1500"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 78,
       "image": "images/2007_CH_q78.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q78",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Ethanol = 450 mol/h; reactor ethylene = 450/0.3 = 1500; unreacted = 1050; recycle = 1050*34/35 = 1020 mol/h.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -232,15 +249,17 @@
         "C": "270",
         "D": "430 CH- 29/36 Statement for Linked Answer Questions 80 & 81: 44 kg of CHg is burnt with 1160 kg of air (Mol. Wt. = 29) to produce 88 kg of CO2"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 79,
       "image": "images/2007_CH_q79.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q79",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Condensables = 450 ethanol + 150 water = 600; wash = 120; total water 270 less 50 in azeotrope = 220 mol/h.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -256,15 +275,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2008_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2008_CH_q17",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Both reactions have the same order in A, so instantaneous yield = k1/(k1+k2), independent of local concentration.\nPore diffusion therefore does not change the yield: ratio = 1.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -280,15 +301,17 @@
         "C": "0.27",
         "D": "0.40"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2008_CH_q31.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q31",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Per mole air: NO2 = x, NO = 2x. O2 balance: x + x = 0.21, x = 0.105.\nN2 reacted = x + 0.5x = 0.1575; conversion = 0.1575/0.79 = 0.20.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -304,15 +327,17 @@
         "C": "10",
         "D": "90"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2008_CH_q34.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q34",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Methane leaving reactor = 0.4(F + R); recycle R = 0.25 x 0.4(F + R) = 0.1(F + R).\nSo F/R = 0.9/0.1 = 9.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -328,15 +353,17 @@
         "C": "liquid will continue to flow freely down the tower beyond the loading point",
         "D": "the entrainment of liquid in the gas will considerably decrease near the flooding point"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2008_CH_q51.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q51",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Beyond loading, liquid hold-up builds up and reduces the void fraction for gas; pressure drop and entrainment rise.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -352,15 +379,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2008_CH_q55.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q55",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "CA/C=FA0(1-X)/(FT0-2FA0X) is constant only if FT0=2FA0, i.e. inlet yA=0.5; 3:2:1 gives 3/6.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -376,15 +405,17 @@
         "C": "Option (C) — see figure",
         "D": "(k+ k') k(k+k*)"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 56,
       "image": "images/2008_CH_q56.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q56",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "CB=k tau CA0/[(1+k tau)(1+(k+k')tau)]; dCB/dtau=0 gives tau=1/sqrt(k(k+k')).",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -400,15 +431,17 @@
         "C": "30",
         "D": "∞"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 57,
       "image": "images/2008_CH_q57.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q57",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "2CA0^0.5[1-(1-X)^0.5]=kt: X=0.75 gives factor 0.5 at 10 min, X=1 gives factor 1 at 20 min.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -424,15 +457,17 @@
         "C": "Crushing → Crystallization → Ca-HPO/Lime Treatment",
         "D": "Multiple stage evaporation → Crystallization → Ca›HPO/ Lime Treatment <UvO MAIN PAPER - CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 70,
       "image": "images/2008_CH_q70.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q70",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Juice is clarified with phosphate/lime, concentrated in multiple-effect evaporators, then crystallized.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -448,15 +483,17 @@
         "C": "7",
         "D": "8"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 71,
       "image": "images/2008_CH_q71.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q71",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Selectivity=CO2/CO=15.21/2.17=7.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -472,15 +509,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 73,
       "image": "images/2008_CH_q73.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q73",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "X=(15.21+2.17)/21.73=0.8.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -496,15 +535,17 @@
         "C": "1.5",
         "D": "4"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 74,
       "image": "images/2008_CH_q74.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q74",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "At steady state C=1 mol/L, so v=(1 mol/min)/(1 mol/L)=1 L/min.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -520,15 +561,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 79,
       "image": "images/2008_CH_q79.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q79",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Q=(pi/4)(0.02)^2(9.9)=3.11e-3 m3/s=3.11 L/s.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -544,15 +587,17 @@
         "C": "60%",
         "D": "80%"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 80,
       "image": "images/2008_CH_q80.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q80",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "75=vX/(k CA0(1-X)^2)=20X/(1-X)^2, so X/(1-X)^2=3.75 and X=0.6.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -568,15 +613,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 81,
       "image": "images/2008_CH_q81.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q81",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "PFR from CA=0.8 to 0.1: tau=(1/0.1-1/0.8)/0.1=87.5 min, V=4*87.5=350 L.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -592,15 +639,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "medium",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2009_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q5",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Unknowns: ethane feed rate, 3 exit component flows and the extent of reaction = 5. Species balances = 3. Degrees of freedom = 5 - 3 = 2 (feed rate is not specified).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -616,15 +665,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2009_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q14",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "k = ln 2 / t_half = 0.693/0.5 min = 1.386 per min.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -640,15 +691,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2009_CH_q15.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q15",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Thiele modulus = L sqrt(k/De) for first order, i.e. the square root of (intrinsic reaction rate / diffusion rate).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -664,15 +717,17 @@
         "C": "10.0",
         "D": "15.0 1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2009_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q40",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "E(t) is uniform between 5 and 10 min, so the mean residence time = (5 + 10)/2 = 7.5 min.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -688,15 +743,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 58,
       "image": "images/2009_CH_q58.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q58",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "vB = 27.1(75/225)^2 = 3.01 m/s; P_B = 1000[(27.1^2 - 3.01^2)/2 + 9.81(0.5)] = 367.6 kPa.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -712,15 +769,17 @@
         "C": "0.4 gmol",
         "D": "0.4 liter .min\" .min\" liter gmol"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 59,
       "image": "images/2009_CH_q59.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q59",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "CSTR: 5 = (8 - 4)/(k sqrt 4), so k = 0.4 with units (gmol/liter)^0.5 per min.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -736,15 +795,17 @@
         "C": "2.0",
         "D": "2.5 END OF THE QUESTION PAPER"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 60,
       "image": "images/2009_CH_q60.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q60",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "PFR with the same space time: 2(sqrt 4 - sqrt C) = 0.4(5) = 2, so sqrt C = 1 and C = 1.0 gmol/liter.",
+      "answer_source": "worked"
     },
     {
       "paper": "2010_CH",
@@ -760,15 +821,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2010_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q4",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -784,15 +846,16 @@
         "C": "Option (C) — see figure",
         "D": "1 -exp 1>T, 1>Tz -exp"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2010_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q40",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -808,15 +871,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2010_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q41",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -832,15 +896,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2010_CH_q53.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q53",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -856,15 +921,16 @@
         "C": "k.=",
         "D": "K.=k+Km K+Km 2"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2011_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q21",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -880,15 +946,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2011_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q42",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -904,15 +971,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2011_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q43",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -928,15 +996,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2011_CH_q52.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q52",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2012_CH",
@@ -960,7 +1029,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q9",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -984,7 +1054,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q19",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -1008,7 +1079,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q20",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -1032,7 +1104,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q36",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -1056,7 +1129,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q41",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -1080,7 +1154,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q43",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -1104,7 +1179,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q46",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -1128,7 +1204,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q53",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -1152,7 +1229,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q54",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -1176,7 +1254,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q55",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2013_CH",
@@ -1187,63 +1266,56 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The exit age distribution for a reactor is given by E(t) = S(t -4), where t is in seconds. A first order Q.21 liquid phase reaction (k = 0.25 s') is carried out in this reactor under steady state and isothermal conditions. The mean conversion of the reactant at the exit of the reactor, up to 2 digits after the decimal point, is",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.62 to 0.64",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2013_CH_q21.webp",
       "neg_marks": 0,
       "id": "2013_CH_q21",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 22,
       "page_no": 8,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Chemical Reaction Engineering",
       "question": "An isothermal liquid phase zero order reaction A → B (k = 0.5 mol/m'-s) is carried out in a batch Q.22 reactor. The initial concentration of A is 2 mol/m?. At 3 seconds from the start of the reaction, the concentration of A in mol/m' is",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "0.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2013_CH_q22.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2013_CH_q22",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 23,
       "page_no": 8,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Chemical Reaction Engineering",
       "question": "2.23 The overall rates of an isothermal catalytic reaction using spherical catalyst particles of diameters Q.23 1 mm and 2 mm are rxı and ra2 (in mol (kg-catalyst)' hi'), respectively. The other physical properties of the catalyst particles are identical. If pore diffusion resistance is very high, the ratio TA2/TAI iS",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "0.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2013_CH_q23.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2013_CH_q23",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1259,15 +1331,16 @@
         "C": "increase the overall conversion by providing inter-stage cooling",
         "D": "decrease the overall conversion by removing sulphur trioxide between stages"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2013_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q24",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1278,15 +1351,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "A first order liquid phase reaction is carried out isothermally at a steady state in a CSTR and 90% conversion is attained. With the same inlet conditions and for the same overall conversion, if the CSTR is replaced by two smaller and identical isothermal CSTRs in series, the % reduction in total volume, to the nearest integer, is",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "51 to 53",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2013_CH_q41.webp",
       "neg_marks": 0,
       "id": "2013_CH_q41",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1297,15 +1371,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "A fraction f of the feed is bypassed and mixed with the permeate to obtain treated water having a fluoride concentration of 1 mg/L. Here also the flow rate of the reject stream is 60% of the flow rate entering the reverse osmosis unit (after the bypass). The value of f, up to 2 digits after the decimal point, is Liquid reactant A decomposes as follows \"R =K,C3 k1 = 0.5 m/mol-s A > R kz=15 rs =kzCA A → S An aqueous feed of composition Cso = 30 mol/m?, CRo = 2 mol/m, and Cso= 1 mol/m\" enters a CSTR in ich the above reactions occur. Assume isothermal and steady state conditions.",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.25 to 0.27",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2013_CH_q49.webp",
       "neg_marks": 0,
       "id": "2013_CH_q49",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1316,15 +1391,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "If the conversion of A is 80 %, the concentration of R in the exit stream in mol/m\", to the nearest integer, is CH 2013 CHEMICAL ENGG.- CH",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "20",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2013_CH_q50.webp",
       "neg_marks": 0,
       "id": "2013_CH_q50",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1335,15 +1411,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "What is the % conversion of A, to the nearest integer, so that the concentration of S in the exit stream is 11.8 mol/m?? The vapor liquid equilibrium relation for an ideal binary system is given by dABXA УÀ= 1+ (aAB - 1)XA Here Xa and yÃ are the mole fractions of species A in the liquid and vapor, respectively. The relative volatility (aдв) is greater than unity.",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "90",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2013_CH_q51.webp",
       "neg_marks": 0,
       "id": "2013_CH_q51",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2014_CH",
@@ -1367,7 +1444,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q18",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1391,7 +1469,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q33",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1415,7 +1494,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q47",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1439,7 +1519,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q50",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1455,15 +1536,16 @@
         "C": "Free energy of the reaction",
         "D": "Equilibrium constant. 1. X A 2.VB 3. × С 4. % D"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2015_CH_q27.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q27",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1479,15 +1561,16 @@
         "C": "First order",
         "D": "Second order 1. VA 2. % B 3. % C 4. * D"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2015_CH_q28.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q28",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1503,15 +1586,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2015_CH_q56.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q56",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1530,7 +1614,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q57",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1546,15 +1631,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2015_CH_q59.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q59",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1570,15 +1656,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2015_CH_q65.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q65",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1597,7 +1684,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q24",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1621,7 +1709,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q25",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1640,7 +1729,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q26",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1664,7 +1754,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q55",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1683,7 +1774,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q57",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1702,7 +1794,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q58",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1726,7 +1819,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q59",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1745,7 +1839,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q60",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1769,7 +1864,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q17",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1793,7 +1889,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q18",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1817,7 +1914,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q19",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1841,7 +1939,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q25",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1860,7 +1959,8 @@
       "neg_marks": 0,
       "id": "2017_CH_q46",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1879,7 +1979,8 @@
       "neg_marks": 0,
       "id": "2017_CH_q47",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1898,7 +1999,8 @@
       "neg_marks": 0,
       "id": "2017_CH_q48",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1917,7 +2019,8 @@
       "neg_marks": 0,
       "id": "2017_CH_q49",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1941,7 +2044,8 @@
       "neg_marks": 0.67,
       "id": "2017_CH_q55",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1965,7 +2069,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q20",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1989,7 +2094,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q25",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -2013,7 +2119,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q27",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -2037,7 +2144,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q31",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -2056,7 +2164,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q34",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -2075,7 +2184,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q43",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -2094,7 +2204,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q49",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -2113,7 +2224,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q50",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -2132,7 +2244,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q61",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2019_CH",
@@ -2148,15 +2261,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2019_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q20",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2172,15 +2286,16 @@
         "C": "Pt",
         "D": "Ag GATE 2019 Chemical Engineering"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2019_CH_q29.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q29",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2191,15 +2306,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The elementary, irreversible, liquid-phase, parallel reactions, 2A → D and 2A → U, take place in an isothermal non-ideal reactor. The C-curve measured in a tracer experiment is shown in the figure, where C(t) is the concentration of the tracer in g/m? at the reactor exit at tıme t (ın min). 5 D 2A C(t) g/m? *U 0 - 6 0 1 t, min — → he rate constants are k1 = 0.2 Liter/(mol min) and Kz = 0.3 Liter/(mol min). Pure A is fe ) the reactor at a concentration of 2 mol/Liter. Using the segregated model. the percentag _ (rounded off to the nearest integer). conversion in the reactor is",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "63 to 67",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2019_CH_q55.webp",
       "neg_marks": 0,
       "id": "2019_CH_q55",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2210,15 +2326,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "A first-order inreversible liquid phase reaction A → B (k = 0.1 min 1) is carried out under isothermal, steady state conditions in the following reactor arrangement comprising an ideal CSTR (Continuous-Stirred Tank Reactor) and two ideal PFRs (Plug Flow Reactors). From the information in the figure, the volume of the CSTR (in Liters) is (rounded off to the nearest integer). CA = 0.5 mol/Liter CSTR CAo = 1 molLiter 100 Liter/min PFR-1 40 Liter PFR-2 60 Liter CA = 0.5 mol/Liter",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "850 to 860",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2019_CH_q56.webp",
       "neg_marks": 0,
       "id": "2019_CH_q56",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2229,15 +2346,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The elementary liquid-phase irreversible reactions kj = 0.4 min-' Kg = 0.1 min 1 >B- >C take place in an isothermal ideal CSTR (Continuous-Stirred Tank Reactor). Pure A is fed to the reactor at a concentration of 2 mol/Liter. For the residence time that maximizes the exit concentration of B, the percentage yield of B, defined as (net fommation rate ofBx100 , is x100 , is consumption rate of A _ (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "65 to 68",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2019_CH_q57.webp",
       "neg_marks": 0,
       "id": "2019_CH_q57",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2248,15 +2366,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The elementary irreversible gas-phase reaction A → B + C is carried out adiabatically in an ideal CSTR (Continuous-Stirred Tank Reactor) operating at 10 atm. Pure A enters the CSTR at a flow rate of 10 mol/s and a temperature of 450 K. Assume A, B and C to be ideal gases. The specific heat capacity at constant pressure (C) and heat of formation (H,), of component i (i = A, B, C), are: СрА = 30 J(mol I) Сpв = 10 J (mol k) Сpс = 20J(mol K) H; =-90 kJ/mol Hg = -54 kJ/mol Hc = -45 kJ/mol The reaction rate constant k (per second) = 0.133exp (F (450 - ÷)}. where E = 31.4 kJ/mol and universal gas constant R=0.082 L atm/(mol K) = 8.314 J/(mol K). The shaft work may be neglected in the analysis, and specific heat capacities do not vary with temperature. All heats of formation are referenced to 273 K. The reactor volume (in Liters) for 75% conversion is (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "131 to 138",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2019_CH_q58.webp",
       "neg_marks": 0,
       "id": "2019_CH_q58",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2020_CH",
@@ -2280,7 +2399,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q16",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2304,7 +2424,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q17",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2323,7 +2444,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q31",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2342,7 +2464,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q34",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2366,7 +2489,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q47",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2385,7 +2509,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q54",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2404,7 +2529,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q59",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2423,7 +2549,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q60",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2442,7 +2569,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q61",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2458,15 +2586,16 @@
         "C": "Ny=2Ny +NcHa",
         "D": "NJ = Ny +0.5Nc2Ha"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2021_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q20",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2477,39 +2606,36 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The following homogeneous liquid phase reactions are at equilibrium. k AF > R The values of rate constants are given by: k1= 0.1s-,K-1= 0.2s 1,k2=15, K-2= 10 s1, k3 = 10 s1. 5' (round off to 1 decimal The value of rate constant k-3 is _ place). - ..... GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.5 to 0.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2021_CH_q34.webp",
       "neg_marks": 0,
       "id": "2021_CH_q34",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 47,
       "page_no": 27,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Chemical Reaction Engineering",
       "question": "Formaldehyde is produced by the oxidation of methane in a reactor. The following two parallel reactions occur. CH‹+0г→→HСHO+H‚O CH, +202- →CO,+2H,O Methane and oxygen are fed to the reactor. The product gases leaving the eactor include methane, oxygen, formaldehyde, carbon dioxide and watel vapor. 60 mol s' of methane enters the reactor. The molar flowrate (in mol sł) of CH4, 02 and COz leaving the reactor are 26, 2 and 4, respectively. The molar flowrate of oxygen entering the reactor is mols!.",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "ocr",
+      "options": null,
+      "answer": "40 to 40",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2021_CH_q47.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2021_CH_q47",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2520,15 +2646,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Reactant A decomposes to products B and C in the presence of an enzyme in a well-stirred batch reactor. The kinetic rate expression is given by O.OLC, (mol I' min\") -1A= 0.05+ CA If the initial concentration of A is 0.02 mol L-1, the time taken to achieve _min (round off to 2 decimal 50% conversion of A is places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "4.44 to 4.51",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2021_CH_q60.webp",
       "neg_marks": 0,
       "id": "2021_CH_q60",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2539,15 +2666,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The following homogeneous, irreversible reaction involving ideal gases, (-r1)=0.5C, (mol L' s*) →B+ C A- is eatried our i a seay sate ina. phe feev reactor oPFRl oprainsat entering at 2 ms In order to achieve 50%teonversidof fo 2 theriegl plad length of the PFR is",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "3.49 to 3.61",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2021_CH_q61.webp",
       "neg_marks": 0,
       "id": "2021_CH_q61",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2563,15 +2691,16 @@
         "C": "3 2 ൗ",
         "D": "√2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2022_CH_q26.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q26",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2582,15 +2711,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Consider the process flowsheet in the figure. An irreversible liquid-phase reaction A → B (reaction rate -ra = 164 x, kmolm\" h) occurs in a 1 m' continuous stirred tank reactor (CSTR), where Xa is the mole fraction of A. A small amount of inert, 1, is added to the reactor. The reactor effluent is separated in a perfect splitter to recover pure B product down the bottoms and a B-free distillate. A fraction of the distillate is purged and the rest is recycled back to the reactor. At a particular steady , the recycle rate is 200 kmol h' and the purge state, the product rate is 100 kmol h rate is 10 kmol h' . Given the above information, the inert feed rate into the process kmol h' (rounded off to two decimal places). is Recycle, 200 kmol h1 →Purge, 10 kmol h 1 Fresh A (No B) ? Inert / - 1 m Perfect Splitter A→B -rA=kXA k=164 kmolm3 h1 ure B Produr 00kmol h Page 32",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.95 to 1.05",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2022_CH_q50.webp",
       "neg_marks": 0,
       "id": "2022_CH_q50",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2601,15 +2731,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Consider the process in the figure. The liquid phase elementary reactions А + B→Р —Ґвı=k¡XдXв P + B → S -TB2=k2XpXB S + A → 2P -TS3 = K3XsXA occur in the continuous stirred tank reactor (CSTR), where x; is the mole fraction of the jt component (j= A,B,P,S) in the CSTR. It is given that kz = K3. All process feed, process exit and recycle streams are pure. At steady state, the net generation rate of the undesired product, S, in the CSTR is zero. As q = xa/XB is varied at constant reactor temperature, the reactor volume is adjusted to maintain a constant single-pass conversion of B. For a fixed product rate and 90% conversion of B in the reactor, the value of q that minimizes the sum of the molar flow rates of the A and S recycle streams is (round off to one decimal place). Recycle A Fresh A- Unreacted B Fresh B CSTR Separator → Product P A+ B →P P+B →S S + A → 2P Recycle S All fresh feeds, process exit streams and recycle streams are pure Page 38",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "3 to 3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2022_CH_q62.webp",
       "neg_marks": 0,
       "id": "2022_CH_q62",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2620,15 +2751,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "An elementary irreversible liquid-phase reaction, ZA → B, is carried out under isothermal conditions in a 1 m? ideal plug flow reactor (PFR) as shown in the figure. The volumetric flow rate of fresh A, v1 = 10 m'h! , and its concentration CA1 = 2 kmol m'. For a recycle ratio R =0, the conversion of A at location 2 with nver io of frish feed (locai (counded 50%, one decimal p the corresponding _% (rounded off to one decimal place). conversion of A is 1 m3 Fresh feed 01=10 m'h UR PFR CA1=2 kmol m-3 R=UR/U2",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "38.0 to 38.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2022_CH_q63.webp",
       "neg_marks": 0,
       "id": "2022_CH_q63",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2639,15 +2771,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "An elementary irreversible gas-phase reaction, A → B + C, is carried out at fixed Q.64 temperature and pressure in two separate ideal reactors: (i) a 10 m plug flow reactor (PFR), (ii) a 10 m? continuous-stirred tank reactor (CSTR). If pure A is fed at 5 m' h' to the PFR operating at 400 K, the conversion is 80%. If a mixture of 50 mol% of A and 50 mo1% of an inert is fed at 5 m'hto the CSTR operating at 425 K, the conversion is 80%. The universal gas constant R = 8.314 J molK* Assuming the Arrhenius rate law, the estimated activation energy is kJ mol' (rounded off to one decimal place). Page 39",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "47.0 to 49.0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2022_CH_q64.webp",
       "neg_marks": 0,
       "id": "2022_CH_q64",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2658,15 +2791,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "An elementary irreversible liquid-phase reaction, 2P →Q, where the rate constant k = 2 L mol' min', takes place in an isothermal non-ideal reactor. The E-curve in a tracer experiment is shown in the figure. Pure P (2 mol L-') is fed to the reactor. Using the segregated model, the percentage conversion of P at the exit % (rounded off to the nearest integer). of the reactor is min-1 Et, 1 0.5 t, min Page 40",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "50 to 50",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2022_CH_q65.webp",
       "neg_marks": 0,
       "id": "2022_CH_q65",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2682,15 +2816,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2023_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q43",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2701,39 +2836,36 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Fresh catalyst is loaded into a reactor before the start of the following catalytic reaction. The catalyst gets deactivated over time. The instantaneous activity 𝑎(𝑡), at time 𝑡, is defined as the ratio of the rate of reaction −𝑟𝐴 ′(𝑡) (mol. (g cat)−1hr−1) to the rate of reaction with fresh catalyst. Controlled experimental measurements led to an empirical correlation −𝑟𝐴 ′(𝑡) = −0.5𝑡+ 10 where 𝑡 is in hours. The activity of the catalyst at 𝑡= 10 hr is _______ (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.5 to 0.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2023_CH_q58.webp",
       "neg_marks": 0,
       "id": "2023_CH_q58",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
       "question_no": 59,
       "page_no": 38,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Chemical Reaction Engineering",
       "question": "A unimolecular, irreversible liquid-phase reaction was carried out in an ideal batch reactor at temperature 𝑇. The rate of the reaction (−𝑟𝐴) measured at different conversions 𝑋𝐴 is given in the table below. This reaction is also carried out in an ideal continuous stirred tank reactor (CSTR) at the same temperature 𝑇 with a feed concentration of 1 mol. m−3, under steady-state conditions. For a conversion of 0.8, the space time (in s) of the CSTR is __________ (in integer). 𝑋𝐴 0 0.1 0.2 0.4 0.6 0.8 −𝑟𝐴 (mol. m−3s−1) 0.45 0.35 0.31 0.18 0.11 0.05",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "16 to 16",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2023_CH_q59.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2023_CH_q59",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2744,15 +2876,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "An irreversible liquid-phase second-order reaction with rate constant 𝑘= 0.2 liter. mol−1min−1, is carried out in an isothermal non-ideal reactor. A tracer experiment conducted on this reactor resulted in a residence time distribution (𝐸-curve) as shown in the figure below. The areas of the rectangles (i), (ii), and (iii) are equal. Pure 𝐴 at a concentration of 1.5 mol. liter−1 is fed to the reactor. The segregated model mimics the nonideality of this reactor. The percentage conversion of 𝐴 at the exit of the reactor is ______ (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "71 to 73",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2023_CH_q60.webp",
       "neg_marks": 0,
       "id": "2023_CH_q60",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2768,15 +2901,16 @@
         "C": "1.502",
         "D": "1.000 Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2024_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q19",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2792,15 +2926,16 @@
         "C": "100",
         "D": "50"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2024_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q20",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2816,15 +2951,16 @@
         "C": "0.50, 0.25",
         "D": "0.36, 0.18"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2024_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q21",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2835,15 +2971,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Consider the reaction 𝑁2(𝑔) + 3𝐻2(𝑔) ⇌2𝑁𝐻3(𝑔) in a continuous flow reactor under steady-state conditions. The component flow rates at the reactor inlet are 𝐹𝑁2 0 = 100 mol s−1, 𝐹𝐻2 0 = 300 mol s−1, 𝐹inert 0 = 1 mol s−1. If the fractional conversion of 𝐻2 is 0.60, the outlet flow rate of 𝑁2, in mol s−1, rounded off to the nearest integer, is _________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "40 to 40",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2024_CH_q31.webp",
       "neg_marks": 0,
       "id": "2024_CH_q31",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2859,15 +2996,16 @@
         "C": "0.022",
         "D": "0.005"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2024_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q44",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2883,15 +3021,16 @@
         "C": "7.28",
         "D": "1.98"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2024_CH_q45.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q45",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2907,15 +3046,16 @@
         "C": "1.902",
         "D": "0.502"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2024_CH_q46.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q46",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2926,15 +3066,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Consider the process in the figure for manufacturing B. The feed to the process is 90 mol% 𝐴 and a close-boiling inert component I. At a particular steady-state: • 𝐵 product rate is 100 kmol h−1 • Single-pass conversion of A in the reactor is 50% • Recycle-to-purge stream flow ratio is 10 The flow rate of A in the purge stream in kmol h−1, rounded off to 1 decimal place, is _____",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "18.1 to 18.3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2024_CH_q54.webp",
       "neg_marks": 0,
       "id": "2024_CH_q54",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2945,15 +3086,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "A chemostat with cell recycle is shown in the figure. The feed flow rate and culture volume are 𝐹 = 75 L h−1 and 𝑉 = 200 L, respectively. The glucose concentration in the feed CS0 = 15 g L−1. Assume Monod kinetics with specific cell growth rate 𝜇𝑔= 1 CC 𝑑CC 𝑑𝑡= 𝜇𝑚 CS 𝐾𝑆+CS, where 𝜇𝑚= 0.25 h−1 and 𝐾𝑠= 1 g L−1. Assume maintenance and death rates to be zero, input feed to be sterile (CC0 = 0) and steady- state operation. The glucose concentration in the recycle stream, CS1, in g L−1, rounded off to 1 decimal place, is _________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "2.9 to 3.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2024_CH_q62.webp",
       "neg_marks": 0,
       "id": "2024_CH_q62",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2969,15 +3111,16 @@
         "C": "𝑑Meso-pore < 𝑑Micro-pore < 𝑑Macro-pore",
         "D": "𝑑Micro-pore < 𝑑Meso-pore < 𝑑Macro-pore"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2025_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q20",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2993,15 +3136,16 @@
         "C": "𝜎Θ 2 first decreases and then increases with 𝑛",
         "D": "𝜎Θ 2 monotonically decreases with 𝑛"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2025_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q23",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3017,22 +3161,23 @@
         "C": "(P) – (II), (Q) – (I), (R) – (III)",
         "D": "(P) – (I), (Q) – (III), (R) – (II)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2025_CH_q29.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q29",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
       "question_no": 31,
       "page_no": 20,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Chemical Reaction Engineering",
       "question": "Consider an enzymatic reaction that follows Michaelis-Menten kinetics. Let 𝐾𝑀, 𝑆, and 𝑉𝑚𝑎𝑥 denote the Michaelis constant, substrate concentration, and maximum reaction rate, respectively. Which of the following statements is/are TRUE?",
       "options": {
@@ -3041,15 +3186,16 @@
         "C": "For 𝑆= 𝐾𝑀, the rate of reaction equals 𝑉𝑚𝑎𝑥.",
         "D": "𝐾𝑀 is independent of the total enzyme concentration."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A,B,D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2025_CH_q31.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2025_CH_q31",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3060,15 +3206,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The residence-time distribution (RTD) function of a reactor (in min−1) is 𝐸(𝑡) = { 1 −2𝑡 , 𝑡≤0.5 min 0, 𝑡> 0.5 min The mean residence time of the reactor is ____ min (rounded off to 2 decimal places). Chemical Engineering (CH)",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.04 to 0.05 OR 0.16 to 0.18",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2025_CH_q35.webp",
       "neg_marks": 0,
       "id": "2025_CH_q35",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3084,15 +3231,16 @@
         "C": "0.6",
         "D": "0.8"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2025_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q39",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3108,15 +3256,16 @@
         "C": "2 (𝑟2ℎ 2 ) 2 3 ⁄ 𝑟√(𝑟2 + ℎ2)",
         "D": "(𝑟2ℎ 2 ) 2 3 ⁄ 𝑟√(𝑟2 + ℎ2)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2025_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q41",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3132,15 +3281,16 @@
         "C": "90.6",
         "D": "99.0"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2025_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q42",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3151,15 +3301,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The reaction 𝐴→𝑝𝑟𝑜𝑑𝑢𝑐𝑡𝑠 with reaction rate, (−𝑟𝐴) = 𝑘𝐶𝐴 3, occurs in an isothermal PFR operating at steady state. The conversion (𝑋) at two axial locations (1 and 2) of the PFR is shown in the figure. The value of 𝑙1/𝑙2 is ____ (rounded off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.22 to 0.27",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2025_CH_q58.webp",
       "neg_marks": 0,
       "id": "2025_CH_q58",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3170,15 +3321,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The catalytic gas phase reaction 𝐴→𝑝𝑟𝑜𝑑𝑢𝑐𝑡𝑠 is carried out in an isothermal batch reactor of 10 L volume using 0.1 kg of a solid catalyst. The reaction is first-order with (−𝑟𝐴) = 𝑘′𝑎(𝑡)𝐶𝐴 where 𝑘′ = 1 L (kg catalyst)(h) and 𝐶𝐴 is the concentration of 𝐴 in mol/L. The catalyst activity 𝑎(𝑡) undergoes first-order decay with rate constant 𝑘𝑑= 0.01 per hour and 𝑎(0) = 1. The reactant conversion after 1 day of operation is ____ (rounded off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.17 to 0.21",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2025_CH_q59.webp",
       "neg_marks": 0,
       "id": "2025_CH_q59",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3189,15 +3341,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Consider the flowsheet in the figure for manufacturing 𝐶 via the reaction 𝐴+ 𝐵⟶𝐶 in an isothermal CSTR. The split in the separator is perfect so that the recycle stream is free of 𝐶 and the product stream is pure 𝐶. Let 𝑥𝑖 denote the mole fraction of species 𝑖 (𝑖= 𝐴, 𝐵, 𝐶) in the CSTR, which is operated in excess B with 𝑥𝐵/𝑥𝐴= 4. The reaction is first-order in 𝐴 with the reaction rate (−𝑟𝐴) = 𝑘𝑥 𝑥𝐴, where 𝑘𝑥= 5.0 kmol/(m3 h). The reactor volume 𝑉 in m3 is to be optimized to minimize the cost objective 𝐽= 𝑉+ 0.25𝑅, where 𝑅 is the recycle rate in kmol/h. For a product rate 𝑃= 100 kmol/h, the optimum value of 𝑉 is ____ m3 (rounded off to the nearest integer). GIVEN: 𝑑 𝑑𝑧( 𝑧 1−𝑧) = 1 (1−𝑧)2",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "150 to 150",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2025_CH_q64.webp",
       "neg_marks": 0,
       "id": "2025_CH_q64",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

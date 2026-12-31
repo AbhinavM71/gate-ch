@@ -17,15 +17,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2010_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q1",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -41,15 +42,16 @@
         "C": "conductive resistance of solid / conductive resislance of fluid",
         "D": "unity"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2010_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q2",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -65,15 +67,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2010_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q3",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -89,15 +92,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2010_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q4",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -113,15 +117,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2010_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q5",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -137,15 +142,16 @@
         "C": "alter the sbell-side flow pattern",
         "D": "help in increasing the shell-side heat transfer coefficient"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 6,
       "image": "images/2010_CH_q6.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q6",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -161,15 +167,16 @@
         "C": "hemispherical heads",
         "D": "conical heads 216"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 7,
       "image": "images/2010_CH_q7.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q7",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -185,15 +192,16 @@
         "C": "The membrane cel) CAN produce concentraled NaOH solution, but CANNOT lolerate calcium and magnesiun ions in lhe feed brine.",
         "D": "The membrane cell CAN produce concentrated NaOH solution, and CAN lolerate calcium and magnesium ions in the feed brine."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2010_CH_q8.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q8",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -209,15 +217,16 @@
         "C": "the process produces non-hygroscopic superphospate",
         "D": "the process produces superphosphate having higher phosphorus conlent than the sulphuric acid process"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2010_CH_q9.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q9",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -233,15 +242,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2010_CH_q10.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q10",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -257,15 +267,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2010_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q12",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -281,15 +292,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2010_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q13",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -305,15 +317,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2010_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q14",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -329,15 +342,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2010_CH_q15.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q15",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -353,15 +367,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2010_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q16",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -377,15 +392,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2010_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q17",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -401,15 +417,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2010_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q18",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -425,15 +442,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2010_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q19",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -449,15 +467,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2010_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q20",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -473,15 +492,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2010_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q21",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -497,15 +517,16 @@
         "C": "parabolic",
         "D": "lincar"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2010_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q22",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -521,15 +542,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2010_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q23",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -545,15 +567,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2010_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q24",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -569,15 +592,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2010_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q25",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -593,15 +617,16 @@
         "C": "- ((+sinr)/2",
         "D": "-e\"sin/"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2010_CH_q26.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q26",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -617,15 +642,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2010_CH_q27.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q27",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -641,15 +667,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2010_CH_q28.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q28",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -665,15 +692,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2010_CH_q29.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q29",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -689,15 +717,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2010_CH_q30.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q30",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -713,15 +742,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2010_CH_q31.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q31",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -737,15 +767,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2010_CH_q32.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q32",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -761,15 +792,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2010_CH_q33.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q33",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -785,15 +817,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2010_CH_q34.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q34",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -809,15 +842,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2010_CH_q35.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q35",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -833,15 +867,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2010_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q36",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -857,15 +892,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2010_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q37",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -881,15 +917,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2010_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q39",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -905,15 +942,16 @@
         "C": "Option (C) — see figure",
         "D": "1 -exp 1>T, 1>Tz -exp"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2010_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q40",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -929,15 +967,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2010_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q41",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -953,15 +992,16 @@
         "C": "1/3",
         "D": "2/9"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2010_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q42",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -977,15 +1017,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2010_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q43",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1001,15 +1042,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2010_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q44",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1025,15 +1067,16 @@
         "C": "P - II, Q - 111, R -IV. S-1",
         "D": "P - II. Q - III, R - I, S - TV"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2010_CH_q46.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q46",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1049,15 +1092,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2010_CH_q47.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q47",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1073,15 +1117,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2010_CH_q48.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q48",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1097,15 +1142,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2010_CH_q49.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q49",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1121,15 +1167,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2010_CH_q50.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q50",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1145,15 +1192,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2010_CH_q51.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q51",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1169,15 +1217,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2010_CH_q52.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q52",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1193,15 +1242,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2010_CH_q53.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q53",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1217,15 +1267,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2010_CH_q54.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q54",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1241,15 +1292,16 @@
         "C": "1.64",
         "D": "0.S4 TH 1516 2010 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2010_CH_q55.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q55",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1265,15 +1317,16 @@
         "C": "betrayed",
         "D": "suppressed"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2010_CH_q56.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q56",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1289,15 +1342,16 @@
         "C": "confusing",
         "D": "crocked"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2010_CH_q57.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q57",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1313,15 +1367,16 @@
         "C": "cherish",
         "D": "conserve 25 persons are in a room. 15 of them play hockey, 17 of them play fooiball and 10 of them play"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2010_CH_q58.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q58",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1337,15 +1392,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2010_CH_q59.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q59",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1361,15 +1417,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2010_CH_q61.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q61",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1385,15 +1442,16 @@
         "C": "Use of chemical agents in warfare would be undesirable.",
         "D": "People in military establishments like lo usc chemical agents in war."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2010_CH_q63.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q63",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1409,15 +1467,16 @@
         "C": "16 days",
         "D": "15 days"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2010_CH_q64.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q64",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -1433,15 +1492,16 @@
         "C": "52",
         "D": "54 END OF THE QUESTION PAPER"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2010_CH_q65.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q65",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     }
   ]
 }

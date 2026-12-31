@@ -16,15 +16,16 @@
         "C": "betrayed",
         "D": "suppressed"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2010_CH_q56.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q56",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -40,15 +41,16 @@
         "C": "confusing",
         "D": "crocked"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2010_CH_q57.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q57",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -64,15 +66,16 @@
         "C": "cherish",
         "D": "conserve 25 persons are in a room. 15 of them play hockey, 17 of them play fooiball and 10 of them play"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2010_CH_q58.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q58",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -88,15 +91,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2010_CH_q59.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q59",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -112,15 +116,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2010_CH_q61.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q61",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -136,15 +141,16 @@
         "C": "Use of chemical agents in warfare would be undesirable.",
         "D": "People in military establishments like lo usc chemical agents in war."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2010_CH_q63.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q63",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -160,15 +166,16 @@
         "C": "16 days",
         "D": "15 days"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2010_CH_q64.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q64",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -184,15 +191,16 @@
         "C": "52",
         "D": "54 END OF THE QUESTION PAPER"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2010_CH_q65.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q65",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -208,15 +216,16 @@
         "C": "visiting",
         "D": "for a visit"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2011_CH_q56.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q56",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -232,15 +241,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2011_CH_q57.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q57",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -256,15 +266,16 @@
         "C": "Inextricable",
         "D": "Infallible"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2011_CH_q58.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q58",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -280,15 +291,16 @@
         "C": "collect",
         "D": "separate"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2011_CH_q59.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q59",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -304,15 +316,16 @@
         "C": "argumentative",
         "D": "indifferent"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2011_CH_q60.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q60",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -328,15 +341,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2011_CH_q62.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q62",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -352,15 +366,16 @@
         "C": "what the leading causes of death are",
         "D": "how to give support to a grieving friend"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2011_CH_q63.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q63",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -376,15 +391,16 @@
         "C": "7 litres",
         "D": "7.29 litres"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2011_CH_q64.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q64",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2012_CH",
@@ -408,7 +424,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q56",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -432,7 +449,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q57",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -456,7 +474,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q58",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -472,15 +491,16 @@
         "C": "who",
         "D": "whom"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "MTA",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2012_CH_q59.webp",
       "neg_marks": 0.33,
       "id": "2012_CH_q59",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -504,7 +524,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q60",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -528,7 +549,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q61",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -552,7 +574,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q62",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -576,7 +599,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q63",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -600,7 +624,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q64",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -624,7 +649,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q65",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2013_CH",
@@ -640,15 +666,16 @@
         "C": "ଷ ଵଵ≤ ௑ ௒≤଼ହ",
         "D": "ଷ ହ≤ ௑ ௒≤଼ଵଵ"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2013_CH_q56.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q56",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -664,15 +691,16 @@
         "C": "want",
         "D": "was wanting"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2013_CH_q57.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q57",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -688,15 +716,16 @@
         "C": "he displayed modesty in his interactions.",
         "D": "he was a fine human being."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2013_CH_q58.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q58",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -712,15 +741,16 @@
         "C": "III",
         "D": "IV"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2013_CH_q59.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q59",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -736,15 +766,16 @@
         "C": "sea: beach",
         "D": "music: instrument"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2013_CH_q60.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q60",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -760,15 +791,16 @@
         "C": "(1/2, 3/2)",
         "D": "(1, 3) 2013 CHEMICAL ENGG. – CH"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2013_CH_q61.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q61",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -784,15 +816,16 @@
         "C": "0.5",
         "D": "0.4"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2013_CH_q62.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q62",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -808,15 +841,16 @@
         "C": "England and France",
         "D": "Japan and Australia"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2013_CH_q63.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q63",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -832,15 +866,16 @@
         "C": "-42",
         "D": "42"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2013_CH_q64.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q64",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -856,15 +891,16 @@
         "C": "Some researchers are scientists",
         "D": "No conclusion follows"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2013_CH_q65.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q65",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2014_CH",
@@ -888,7 +924,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q1",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -912,7 +949,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q2",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -936,7 +974,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q3",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -960,7 +999,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q4",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -979,7 +1019,8 @@
       "neg_marks": 0,
       "id": "2014_CH_q5",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1003,7 +1044,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q6",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1027,7 +1069,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q7",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1046,7 +1089,8 @@
       "neg_marks": 0,
       "id": "2014_CH_q8",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1070,7 +1114,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q9",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1094,7 +1139,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q10",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1110,15 +1156,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2015_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q1",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1134,15 +1181,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2015_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q2",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1158,15 +1206,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2015_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q3",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1182,15 +1231,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2015_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q4",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1206,15 +1256,16 @@
         "C": "-25/49",
         "D": "-49/25 1. V A 2. × B 3. * C * D 4.3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2015_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q5",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1230,15 +1281,16 @@
         "C": "has the rank of one of the leading causes of death",
         "D": "are one of the leading causes of death 1.VA 2. × B 3. % с 4.% D"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2015_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q6",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1254,15 +1306,16 @@
         "C": "Human security is contradictory to environmental security.",
         "D": "Human progress depends upon environmental security. 1.% A 2. B 3.х с 4.X D"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2015_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q7",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1281,7 +1334,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q8",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1297,15 +1351,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2015_CH_q9.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q9",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1321,15 +1376,16 @@
         "C": "Humpty Dumpty never falls during dınner",
         "D": "When Humpty Dumpty does not sit on the wall, the wall does not break 1. % A 2.VB 3.х с 4.XD Chemical Engineering 55 Number of Questions: 85.0 Section Marks:"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2015_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q10",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1353,7 +1409,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q1",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1377,7 +1434,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q2",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1401,7 +1459,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q3",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1425,7 +1484,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q4",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1449,7 +1509,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q5",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1473,7 +1534,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q6",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1497,7 +1559,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q7",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1521,7 +1584,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q8",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1545,7 +1609,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q9",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1569,7 +1634,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q10",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1593,7 +1659,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q56",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1617,7 +1684,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q57",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1641,7 +1709,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q58",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1665,7 +1734,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q59",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1689,7 +1759,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q60",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1713,7 +1784,8 @@
       "neg_marks": 0.67,
       "id": "2017_CH_q61",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1737,7 +1809,8 @@
       "neg_marks": 0.67,
       "id": "2017_CH_q62",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1761,7 +1834,8 @@
       "neg_marks": 0.67,
       "id": "2017_CH_q63",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1785,7 +1859,8 @@
       "neg_marks": 0.67,
       "id": "2017_CH_q64",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1809,7 +1884,8 @@
       "neg_marks": 0.67,
       "id": "2017_CH_q65",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1833,7 +1909,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q1",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1857,7 +1934,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q2",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1881,7 +1959,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q3",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1905,7 +1984,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q4",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1929,7 +2009,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q5",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1953,7 +2034,8 @@
       "neg_marks": 0.67,
       "id": "2018_CH_q6",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1977,7 +2059,8 @@
       "neg_marks": 0.67,
       "id": "2018_CH_q7",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -2001,7 +2084,8 @@
       "neg_marks": 0.67,
       "id": "2018_CH_q8",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -2025,7 +2109,8 @@
       "neg_marks": 0.67,
       "id": "2018_CH_q9",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -2049,7 +2134,8 @@
       "neg_marks": 0.67,
       "id": "2018_CH_q10",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2019_CH",
@@ -2065,15 +2151,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2019_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q2",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2089,15 +2176,16 @@
         "C": "3",
         "D": "6"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2019_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q3",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2113,15 +2201,16 @@
         "C": "6000",
         "D": "12000"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2019_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q4",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2137,15 +2226,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2019_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q5",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2161,15 +2251,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2019_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q6",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2185,15 +2276,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2019_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q7",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -2209,15 +2301,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2019_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q10",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2020_CH",
@@ -2241,7 +2334,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q1",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2265,7 +2359,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q2",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2289,7 +2384,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q3",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2313,7 +2409,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q4",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2337,7 +2434,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q5",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2361,7 +2459,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q6",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2385,7 +2484,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q7",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2409,7 +2509,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q8",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2433,7 +2534,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q9",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -2457,7 +2559,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q10",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2473,15 +2576,16 @@
         "C": "50",
         "D": "73 CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2021_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q1",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2497,15 +2601,16 @@
         "C": "Option (C) — see figure",
         "D": "- - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2021_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q2",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2521,15 +2626,16 @@
         "C": "(i) is grammatically correct and (ii) is ambiguous",
         "D": "(i) is grammatically incorrect and (ii) is ambiguous CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2021_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q3",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2545,15 +2651,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2021_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q4",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2569,15 +2676,16 @@
         "C": "Medicine, grammar",
         "D": "CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH) Q. 6 -Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong answer: - 2/3)."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2021_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q5",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2593,15 +2701,16 @@
         "C": "Option (C) — see figure",
         "D": "- GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2021_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q6",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2617,15 +2726,16 @@
         "C": "10",
         "D": "5 There are five bags each containing identical sets of ten distinct chocolates."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2021_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q7",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2641,15 +2751,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2021_CH_q8.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q8",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2665,15 +2776,16 @@
         "C": "Either conclusion I or II is correct.",
         "D": "| Neither conclusion I nor II is correct."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C OR D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2021_CH_q9.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q9",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -2689,15 +2801,16 @@
         "C": "AOM are addressing the core problems and are likely to succeed. AOM are addressing the problem superficially.",
         "D": ".=.. - - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2021_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q10",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2713,15 +2826,16 @@
         "C": "tyre / tire",
         "D": "tyre / tier"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2022_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q1",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2737,15 +2851,16 @@
         "C": "2𝑟ଷ",
         "D": "8𝑟ଷ"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2022_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q2",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2761,15 +2876,16 @@
         "C": "120.0",
         "D": "127.5"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2022_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q3",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2785,15 +2901,16 @@
         "C": "R and U",
         "D": "P and S"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2022_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q4",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2809,15 +2926,16 @@
         "C": "2",
         "D": "1 Q. 6 – Q. 10 Carry TWO marks each."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2022_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q5",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2833,15 +2951,16 @@
         "C": "GSR grows in an extreme weather, but the quantity of produce is lesser than regular rice",
         "D": "Regular rice will continue to provide good yields even in extreme weather A game consists of spinning an arrow around a stationary disk as shown below"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2022_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q6",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2857,15 +2976,16 @@
         "C": "3 32",
         "D": "7 64"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2022_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q7",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2881,15 +3001,16 @@
         "C": "8 ≤𝑝+ 𝑞< 16",
         "D": "𝑝+ 𝑞≥16"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2022_CH_q8.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q8",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2905,15 +3026,16 @@
         "C": "Only conclusion I and conclusion III are correct",
         "D": "Either conclusion III or conclusion IV is correct"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2022_CH_q9.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q9",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2929,15 +3051,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2022_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q10",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2953,15 +3076,16 @@
         "C": "you’re",
         "D": "yore"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2023_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q1",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2977,15 +3101,16 @@
         "C": "Cite",
         "D": "Plagiarise"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2023_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q2",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -3001,15 +3126,16 @@
         "C": "9 2",
         "D": "35 4 P Q R S T V 7 4 5 90° 90°"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2023_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q3",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -3025,15 +3151,16 @@
         "C": "All Fields medalists are part-time poets.",
         "D": "Some Fields medalists have dropped out of college."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2023_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q4",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -3049,15 +3176,16 @@
         "C": "5",
         "D": "6 M N P Q"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2023_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q5",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -3073,15 +3201,16 @@
         "C": "only (i) and (ii)",
         "D": "(i), (ii) and (iii)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2023_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q6",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -3097,15 +3226,16 @@
         "C": "800",
         "D": "200"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2023_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q7",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -3121,15 +3251,16 @@
         "C": "According to the World Bank, Sri Lanka does not yet have an adequate macroeconomic policy framework.",
         "D": "The World Bank has stated that it will provide Sri Lanka with additional funds for essentials such as food, fuel, and medicines."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2023_CH_q8.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q8",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -3145,15 +3276,16 @@
         "C": "30",
         "D": "21"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2023_CH_q9.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q9",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -3169,15 +3301,16 @@
         "C": "regular pentagon",
         "D": "rhombus"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2023_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q10",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -3193,15 +3326,16 @@
         "C": "fracture",
         "D": "fissure"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2024_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q1",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -3217,15 +3351,16 @@
         "C": "54",
         "D": "26"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2024_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q2",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -3241,15 +3376,16 @@
         "C": "√𝑞= √𝑝",
         "D": "√𝑞 𝑝 = √𝑝 𝑞"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2024_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q3",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -3265,15 +3401,16 @@
         "C": "45",
         "D": "31"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2024_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q4",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -3289,15 +3426,16 @@
         "C": "50",
         "D": "55"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2024_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q5",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -3313,15 +3451,16 @@
         "C": "(i) hold (ii) wait (iii) culminate (iv) pivots",
         "D": "(i) holds (ii) waits (iii) culminate (iv) pivots"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2024_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q6",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -3337,15 +3476,16 @@
         "C": "10",
         "D": "28"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2024_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q7",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -3361,15 +3501,16 @@
         "C": "T3",
         "D": "T4 0 5 10 15 20 25 30 35 40 45 50 55 60 65 70 0 1000 2000 3000 4000 5000 6000 7000 8000 9000 10000 11000 12000 13000 14000 T1 T2 T3 T4 Installed Capacity (MW) Electricity Generation (MWh) Power Generation Technology Installed Capacity…"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2024_CH_q8.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q8",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -3385,15 +3526,16 @@
         "C": "2",
         "D": "3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2024_CH_q9.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q9",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -3409,15 +3551,16 @@
         "C": "238",
         "D": "283"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2024_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q10",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3433,15 +3576,16 @@
         "C": "within",
         "D": "on"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2025_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q1",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3457,15 +3601,16 @@
         "C": "unintentionally",
         "D": "summarily"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2025_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q2",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3481,15 +3626,16 @@
         "C": "𝑒−1",
         "D": "𝑒"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2025_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q3",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3505,15 +3651,16 @@
         "C": "6",
         "D": "12"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2025_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q4",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3529,15 +3676,16 @@
         "C": "Option (C) — see image",
         "D": "I II III IV ?"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2025_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q5",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3553,15 +3701,16 @@
         "C": "In the past, crooked streets were only built on islands.",
         "D": "Great broad ways are needed to protect commerce and history."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2025_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q6",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3577,15 +3726,16 @@
         "C": "65 5 11",
         "D": "66 6 13"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2025_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q7",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3601,15 +3751,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2025_CH_q8.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q8",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3625,15 +3776,16 @@
         "C": "(0.5, 0.5)",
         "D": "(1, 2)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2025_CH_q9.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q9",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -3649,15 +3801,16 @@
         "C": "Option (C) — see image",
         "D": "Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2025_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q10",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

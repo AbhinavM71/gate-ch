@@ -19,7 +19,11 @@ A full-featured **GATE Chemical Engineering (CH)** Previous Year Question bank (
   - Chemical Technology
   - Plant Design and Economics
 - **Crisp Cropped Question Images (`images/`)**: All 1,223 questions include lightweight grayscale WebP crops (~24 MB total) so formulas, integrals, P&IDs, and diagrams render faithfully with no external CDN required.
-- **Official Answer Keys**: 413 embedded official answer keys extracted directly from the PDFs (2012, 2014, 2015 NAT, 2016, 2017, 2018, 2020), with automatic MCQ/MSQ/NAT grading and negative marking.
+- **Answers for 1,219 of 1,223 questions**, each labelled by source, with automatic MCQ/MSQ/NAT grading and negative marking:
+  - **Official (769)**: official GATE keys for 2012, 2014–2018 and 2020–2025.
+  - **Published key copy (224)**: 2010, 2013, 2019 and most of 2011, from copies of the keys hosted on third-party sites.
+  - **Worked, not official (226)**: 2007–2009 and part of 2011, where no reliable key was found. Solved twice independently, with short working shown.
+  - **Unanswered (4)**: 2007 Q29, Q54, Q83 and 2008 Q45, where the paper is ambiguous or no option fits.
 - **CBT Mock Test Simulator**: 180-minute official paper mocks or custom subject/count mocks with section switching (`GA` / `CH`), question palette, virtual scientific calculator, NAT keypad, Question Paper overview, Pause & Resume, and Light/Dark themes.
 - **Works Out of the Box (Guest Mode)**: No login or database required—mock attempts, practice status, bookmarks, and filters persist automatically in `localStorage`.
 - **Optional MongoDB & Google Sign-In**: Configure `.env` (from `.env.example`) to enable multi-device sync, accounts, Settings, and Admin panel.

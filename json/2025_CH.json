@@ -17,15 +17,16 @@
         "C": "within",
         "D": "on"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2025_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q1",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -41,15 +42,16 @@
         "C": "unintentionally",
         "D": "summarily"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2025_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q2",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -65,15 +67,16 @@
         "C": "𝑒−1",
         "D": "𝑒"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2025_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q3",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -89,15 +92,16 @@
         "C": "6",
         "D": "12"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2025_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q4",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -113,15 +117,16 @@
         "C": "Option (C) — see image",
         "D": "I II III IV ?"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2025_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q5",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -137,15 +142,16 @@
         "C": "In the past, crooked streets were only built on islands.",
         "D": "Great broad ways are needed to protect commerce and history."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2025_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q6",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -161,15 +167,16 @@
         "C": "65 5 11",
         "D": "66 6 13"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2025_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q7",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -185,15 +192,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2025_CH_q8.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q8",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -209,15 +217,16 @@
         "C": "(0.5, 0.5)",
         "D": "(1, 2)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2025_CH_q9.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q9",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -233,15 +242,16 @@
         "C": "Option (C) — see image",
         "D": "Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2025_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q10",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -257,15 +267,16 @@
         "C": "(i) lignin, (ii) wood, (iii) cellulose fibers",
         "D": "(i) wood, (ii) lignin, (iii) cellulose fibers"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2025_CH_q11.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q11",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -281,15 +292,16 @@
         "C": "−1",
         "D": "2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2025_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q12",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -305,15 +317,16 @@
         "C": "𝜋 2",
         "D": "𝜋"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2025_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q13",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -329,15 +342,16 @@
         "C": "10C3 × 10C7 10C2",
         "D": "3C1 × 7C1 10C2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2025_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q14",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -353,15 +367,16 @@
         "C": "2",
         "D": "3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2025_CH_q15.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q15",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -377,15 +392,16 @@
         "C": "Adiabatic",
         "D": "Closed"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 6,
       "image": "images/2025_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q16",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -401,15 +417,16 @@
         "C": "(i) thin-walled, (ii) low",
         "D": "(i) thick-walled, (ii) low"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 7,
       "image": "images/2025_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q17",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -425,15 +442,16 @@
         "C": "Lift",
         "D": "Buoyancy"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2025_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q18",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -449,15 +467,16 @@
         "C": "Only pathlines and streamlines are identical",
         "D": "Only streamlines and streaklines are identical"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2025_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q19",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -473,15 +492,16 @@
         "C": "𝑑Meso-pore < 𝑑Micro-pore < 𝑑Macro-pore",
         "D": "𝑑Micro-pore < 𝑑Meso-pore < 𝑑Macro-pore"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2025_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q20",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -497,15 +517,16 @@
         "C": "Momentum Diffusivity Thermal Diffusivity",
         "D": "Thermal Diffusivity Mass Diffusivity"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2025_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q21",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -521,15 +542,16 @@
         "C": "For Surface Renewal theory, 𝑘 ∝ 𝐷𝑣 1/2",
         "D": "For Boundary Layer theory, 𝑘 ∝ 𝐷𝑣 2/3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2025_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q22",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -545,15 +567,16 @@
         "C": "𝜎Θ 2 first decreases and then increases with 𝑛",
         "D": "𝜎Θ 2 monotonically decreases with 𝑛"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2025_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q23",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -569,15 +592,16 @@
         "C": "Fluid Temperature",
         "D": "Fluid Pressure"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2025_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q24",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -593,15 +617,16 @@
         "C": "(𝛼𝑠+ 1) (𝜏1𝑠+ 1)(𝜏2𝑠+ 1)2",
         "D": "(𝛼𝑠+ 1)2𝑒−𝜃𝑠 (𝜏1𝑠+ 1)(𝜏2𝑠+ 1)2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2025_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q25",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -617,15 +642,16 @@
         "C": "0.8",
         "D": "1.0"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2025_CH_q26.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q26",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -641,15 +667,16 @@
         "C": "Hydrogenation followed by Chlorination",
         "D": "Dehydrochlorination followed by Hydrogenation"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2025_CH_q27.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q27",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -665,15 +692,16 @@
         "C": "Exothermic and irreversible",
         "D": "Endothermic and irreversible"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2025_CH_q28.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q28",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -689,22 +717,23 @@
         "C": "(P) – (II), (Q) – (I), (R) – (III)",
         "D": "(P) – (I), (Q) – (III), (R) – (II)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2025_CH_q29.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q29",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
       "question_no": 30,
       "page_no": 20,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Heat Transfer",
       "question": "Which of the following statements regarding multiple effect evaporators is/are TRUE?",
       "options": {
@@ -713,22 +742,23 @@
         "C": "Backward feed is preferred over forward feed for highly viscous concentrated product.",
         "D": "The temperature of the effect with fresh steam is the lowest for both forward feed and backward feed."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B,C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2025_CH_q30.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2025_CH_q30",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
       "question_no": 31,
       "page_no": 20,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Chemical Reaction Engineering",
       "question": "Consider an enzymatic reaction that follows Michaelis-Menten kinetics. Let 𝐾𝑀, 𝑆, and 𝑉𝑚𝑎𝑥 denote the Michaelis constant, substrate concentration, and maximum reaction rate, respectively. Which of the following statements is/are TRUE?",
       "options": {
@@ -737,15 +767,16 @@
         "C": "For 𝑆= 𝐾𝑀, the rate of reaction equals 𝑉𝑚𝑎𝑥.",
         "D": "𝐾𝑀 is independent of the total enzyme concentration."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A,B,D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2025_CH_q31.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2025_CH_q31",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -756,15 +787,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "The following data is given for a ternary 𝐴𝐵𝐶 gas mixture at 12 MPa and 308 K: Component 𝑖→ 𝐴 𝐵 𝐶 𝑦𝑖 0.55 0.20 0.25 𝜙̂𝑖 0.75 0.80 0.95 𝑦𝑖: mole fraction of component 𝑖 in the gas mixture 𝜙̂𝑖: fugacity coefficient of component 𝑖 in the gas mixture at 12 MPa and 308 K The fugacity of the gas mixture is _____ MPa (rounded off to 3 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "9.651 to 9.692",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2025_CH_q32.webp",
       "neg_marks": 0,
       "id": "2025_CH_q32",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -775,15 +807,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Ideal nonreacting gases 𝐴 and 𝐵 are contained inside a perfectly insulated chamber, separated by a thin partition, as shown in the figure. The partition is removed, and the two gases mix till final equilibrium is reached. The change in total entropy for the process is ____ J/K (rounded off to 1 decimal place). GIVEN: Universal gas constant 𝑅= 8.314 J/(mol K)",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "18.5 to 18.9",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2025_CH_q33.webp",
       "neg_marks": 0,
       "id": "2025_CH_q33",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -794,15 +827,16 @@
       "subject": "Mass Transfer",
       "question": "Oil is extracted from mustard seeds having 20 wt% oil and 80 wt% solids, using hexane as a solvent. After extraction, the hexane-free residual cake contains 1 wt% oil. Assuming negligible dissolution of cake in hexane, the percentage oil recovery in hexane is ____% (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "95 to 97",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2025_CH_q34.webp",
       "neg_marks": 0,
       "id": "2025_CH_q34",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -813,15 +847,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The residence-time distribution (RTD) function of a reactor (in min−1) is 𝐸(𝑡) = { 1 −2𝑡 , 𝑡≤0.5 min 0, 𝑡> 0.5 min The mean residence time of the reactor is ____ min (rounded off to 2 decimal places). Chemical Engineering (CH)",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.04 to 0.05 OR 0.16 to 0.18",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2025_CH_q35.webp",
       "neg_marks": 0,
       "id": "2025_CH_q35",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -837,15 +872,16 @@
         "C": "𝑎> 𝑏",
         "D": "𝑎+ 𝑏= 0"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2025_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q36",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -861,15 +897,16 @@
         "C": "2𝑎2 3",
         "D": "2𝑎3 3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2025_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q37",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -885,15 +922,16 @@
         "C": "Gradient of temperature vanishes at S",
         "D": "Temperature at S is the average of 𝑇ℎ and 𝑇𝑐"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2025_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q38",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -909,15 +947,16 @@
         "C": "0.6",
         "D": "0.8"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2025_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q39",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -933,15 +972,16 @@
         "C": "28",
         "D": "18"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2025_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q40",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -957,15 +997,16 @@
         "C": "2 (𝑟2ℎ 2 ) 2 3 ⁄ 𝑟√(𝑟2 + ℎ2)",
         "D": "(𝑟2ℎ 2 ) 2 3 ⁄ 𝑟√(𝑟2 + ℎ2)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2025_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q41",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -981,22 +1022,23 @@
         "C": "90.6",
         "D": "99.0"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2025_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q42",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
       "question_no": 43,
       "page_no": 28,
       "marks": 2,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "For a steady state, fully developed laminar flow of a Newtonian fluid through a cylindrical pipe at a constant volumetric flow rate, which of the following statements regarding the pressure drop across the pipe (𝛥𝑃) is/are TRUE?",
       "options": {
@@ -1005,22 +1047,23 @@
         "C": "𝛥𝑃 increases with pipe diameter",
         "D": "𝛥𝑃 remains unchanged with fluid viscosity"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A,B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2025_CH_q43.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2025_CH_q43",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
       "question_no": 44,
       "page_no": 29,
       "marks": 2,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Engineering Mathematics",
       "question": "Consider the differential equation 𝑑𝑦 𝑑𝑥+ 𝑦 𝑥= 0 Choose the CORRECT option(s) for the solution 𝑦.",
       "options": {
@@ -1029,15 +1072,16 @@
         "C": "𝑦= −𝑥+ 𝑐 ; 𝑐 is a constant",
         "D": "𝑦= 0"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B,D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2025_CH_q44.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2025_CH_q44",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1048,15 +1092,16 @@
       "subject": "Engineering Mathematics",
       "question": "Consider the matrix 𝑨= [2 3 1 2] The eigenvalues of the matrix are 0.27 and ____ (rounded off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "3.68 to 3.78",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2025_CH_q45.webp",
       "neg_marks": 0,
       "id": "2025_CH_q45",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1067,15 +1112,16 @@
       "subject": "Engineering Mathematics",
       "question": "The Newton-Raphson method is used to find the root of 𝑓(𝑥) ≡𝑥2 −𝑥−1 = 0 Starting with an initial guess 𝑥(0) = 1, the second iterate 𝑥(2) is ____ (rounded off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1.65 to 1.69",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2025_CH_q46.webp",
       "neg_marks": 0,
       "id": "2025_CH_q46",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1086,15 +1132,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Consider moist air with absolute humidity of 0.02 (kg moisture)/(kg dry air) at 1 bar pressure. The vapour pressure of water is given by the equation ln 𝑃𝑠𝑎𝑡= 12 −4000 𝑇−40 where 𝑃𝑠𝑎𝑡 is in bar and 𝑇 is in K. The molecular weight of water and dry air are 18 kg/kmol and 29 kg/kmol, respectively. The dew temperature of the moist air is _____ ℃ (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "23 to 27",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2025_CH_q47.webp",
       "neg_marks": 0,
       "id": "2025_CH_q47",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1105,15 +1152,16 @@
       "subject": "Heat Transfer",
       "question": "An ideal monoatomic gas is contained inside a cylinder-piston assembly connected to a Hookean spring as shown in the figure. The piston is frictionless and massless. The spring constant is 10 kN/m. At the initial equilibrium state (shown in the figure), the spring is unstretched. The gas is expanded reversibly by adding 362.5 J of heat. At the final equilibrium state, the piston presses against the stoppers. Neglecting the heat loss to the surroundings, the final equilibrium temperature of the gas is ____ K (rounded off to the nearest integer). GIVEN: For a monoatomic ideal gas, 𝐶𝑣= 3 2 𝑅, where 𝑅= 8.314 J/(mol K)",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "595 to 605",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 38,
       "image": "images/2025_CH_q48.webp",
       "neg_marks": 0,
       "id": "2025_CH_q48",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1124,15 +1172,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "A leaf filter is operated at 1 atm (gauge). The volume of filtrate collected (𝑉 in m3) is related with the volumetric flow rate of the filtrate (𝑞 in m3/s) as: 1 𝑞= 1 𝑑𝑉/𝑑𝑡= 50 𝑉 + 100 The volumetric flow rate of the filtrate at 1 hour is ____ × 10−3 m3/s (rounded off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1.61 to 1.68",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2025_CH_q49.webp",
       "neg_marks": 0,
       "id": "2025_CH_q49",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1143,15 +1192,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "An adiabatic pump of efficiency 40% is used to increase the water pressure from 200 kPa to 600 kPa. The flow rate of water is 600 L/min. The specific heat of water is 4.2 kJ/(kg ℃). Assuming water is incompressible with a density of 1000 kg/m3, the maximum temperature rise of water across the pump is ____℃ (rounded off to 3 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.139 to 0.145",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2025_CH_q50.webp",
       "neg_marks": 0,
       "id": "2025_CH_q50",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1162,15 +1212,16 @@
       "subject": "Heat Transfer",
       "question": "Water flowing at 70 kg/min is heated from 25 ℃ to 65 ℃ in a counter-flow double pipe heat exchanger using hot oil. The oil enters at 110 ℃ and exits at 65 ℃. If the overall heat transfer coefficient is 300 W/(m2 K), the heat exchanger area is ____ m2 (rounded off to 1 decimal place). GIVEN: Specific heat of water and oil are 4.2 kJ/(kg ℃) and 2 kJ/(kg ℃), respectively.",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "15.2 to 15.6",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2025_CH_q51.webp",
       "neg_marks": 0,
       "id": "2025_CH_q51",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1181,15 +1232,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Consider laminar flow of water over a wide flat plate maintained at a uniform temperature of 50 °C as shown in the figure. The freestream velocity and temperature of water are 1.0 m/s (parallel to the plate) and 20 ℃, respectively. The distance 𝑥 from the leading edge, at which the thermal boundary layer thickness 𝛿𝑇 = 0.01 m, is ____ m (rounded off to 1 decimal place). GIVEN: kinematic viscosity: 𝜈= 1.0 × 10−6 m2/s Prandtl number: 𝑃𝑟= 7.01 velocity boundary layer thickness: 𝛿𝐻= 4.91𝑥 √𝑉𝑥 𝜈",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "14.8 to 15.6",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2025_CH_q52.webp",
       "neg_marks": 0,
       "id": "2025_CH_q52",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1200,15 +1252,16 @@
       "subject": "Heat Transfer",
       "question": "An electrical wire of 2 mm diameter and 5 m length is insulated with a plastic layer of thickness 2 mm and thermal conductivity 𝑘= 0.1 W/(m K). It is exposed to ambient air at 30 °C. For a current of 5 A, the potential drop across the wire is 2 V. The air-side heat transfer coefficient is 20 W/(m2 K). Neglecting the thermal resistance of the wire, the steady state temperature at the wire-insulation interface is ____°C (rounded off to 1 decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "38.5 to 39.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2025_CH_q53.webp",
       "neg_marks": 0,
       "id": "2025_CH_q53",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1219,15 +1272,16 @@
       "subject": "Mass Transfer",
       "question": "A binary 𝐴𝐵 liquid mixture containing 30 mol% 𝐴 is subjected to differential (Rayleigh) distillation at atmospheric pressure in order to recover 60 mol% 𝐴 in the distillate. Assuming a constant relative volatility 𝛼𝐴𝐵= 2.2, the average composition of the collected distillate is ____ mol% 𝐴 (rounded off to nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "41 to 45",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2025_CH_q54.webp",
       "neg_marks": 0,
       "id": "2025_CH_q54",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1238,15 +1292,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Gas containing 0.8 mol% component 𝐴 is to be scrubbed with pure water in a packed bed column to reduce the concentration of 𝐴 to 0.1 mol% in the exit gas. The inlet gas and water flow rates are 0.1 kmol/s and 3.0 kmol/s, respectively. For the dilute system, both the operating and equilibrium curves are considered linear. If the slope of the equilibrium line is 24, the number of transfer units, based on the gas side, 𝑁𝑂𝐺 is ____ (rounded off to 1 decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4.2 to 4.6",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2025_CH_q55.webp",
       "neg_marks": 0,
       "id": "2025_CH_q55",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1257,15 +1312,16 @@
       "subject": "Mass Transfer",
       "question": "Solute A is absorbed from a gas into water in a packed bed operating at steady state. The absorber operating pressure and temperature are 1 atm and 300 K, respectively. At the gas-liquid interface 𝑦𝑖 = 1.5 𝑥𝑖 where 𝑦𝑖 and 𝑥𝑖 are the interfacial gas and liquid mole fractions of A, respectively. At a particular location in the absorber, the mole fractions of A in the bulk gas and in the bulk water are 0.02 and 0.002, respectively. If the ratio of the local individual mass transfer coefficients for the transport of A on the gas-side (𝑘𝑦) to that on the water-side (𝑘𝑥), 𝑘𝑦 𝑘𝑥= 2, then 𝑦𝑖 equals ____ (rounded off to 3 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.014 to 0.017",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2025_CH_q56.webp",
       "neg_marks": 0,
       "id": "2025_CH_q56",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1276,15 +1332,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Components 𝐴 and 𝐵 form an azeotrope. The saturation vapour pressures of 𝐴 and 𝐵 at the boiling temperature of the azeotrope are 87 kPa and 72.7 kPa, respectively. The azeotrope composition is ____ mol% 𝐴 (rounded off to the nearest integer). GIVEN: ln 𝛾𝐴 𝛾𝐵 = 0.9(𝑥𝐵 2 −𝑥𝐴 2) where 𝑥𝑖 and 𝛾𝑖 are the liquid phase mole fraction and activity coefficient of component 𝑖, respectively.",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "58 to 62",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2025_CH_q57.webp",
       "neg_marks": 0,
       "id": "2025_CH_q57",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1295,15 +1352,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The reaction 𝐴→𝑝𝑟𝑜𝑑𝑢𝑐𝑡𝑠 with reaction rate, (−𝑟𝐴) = 𝑘𝐶𝐴 3, occurs in an isothermal PFR operating at steady state. The conversion (𝑋) at two axial locations (1 and 2) of the PFR is shown in the figure. The value of 𝑙1/𝑙2 is ____ (rounded off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.22 to 0.27",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2025_CH_q58.webp",
       "neg_marks": 0,
       "id": "2025_CH_q58",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1314,15 +1372,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The catalytic gas phase reaction 𝐴→𝑝𝑟𝑜𝑑𝑢𝑐𝑡𝑠 is carried out in an isothermal batch reactor of 10 L volume using 0.1 kg of a solid catalyst. The reaction is first-order with (−𝑟𝐴) = 𝑘′𝑎(𝑡)𝐶𝐴 where 𝑘′ = 1 L (kg catalyst)(h) and 𝐶𝐴 is the concentration of 𝐴 in mol/L. The catalyst activity 𝑎(𝑡) undergoes first-order decay with rate constant 𝑘𝑑= 0.01 per hour and 𝑎(0) = 1. The reactant conversion after 1 day of operation is ____ (rounded off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.17 to 0.21",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2025_CH_q59.webp",
       "neg_marks": 0,
       "id": "2025_CH_q59",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1333,15 +1392,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "Consider a process with transfer function 𝐺𝑝= 2𝑒−𝑠 (5𝑠+ 1)2 A first-order plus dead time (FOPDT) model is to be fitted to the unit step process reaction curve (PRC) by applying the maximum slope method. Let 𝜏𝑚 and 𝜃𝑚 denote the time constant and dead time, respectively, of the fitted FOPDT model. The value of 𝜏𝑚 𝜃𝑚 is ____ (rounded off to 2 decimal places). GIVEN: For 𝐺= 1 (𝜏𝑠+ 1)2 the unit step output response: 𝑦(𝑡) = 1 −(1 + 𝑡 𝜏) 𝑒−𝑡𝜏 ⁄ 𝑑𝑦(𝑡) 𝑑𝑡= 𝑡 𝜏2 𝑒−𝑡𝜏 ⁄ 𝑑2𝑦(𝑡) 𝑑𝑡2 = 1 𝜏2 (1 − 𝑡 𝜏) 𝑒−𝑡𝜏 ⁄",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "5.60 to 5.70",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2025_CH_q60.webp",
       "neg_marks": 0,
       "id": "2025_CH_q60",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1352,15 +1412,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Methanol is produced by the reversible, gas-phase hydrogenation of carbon monoxide as 𝐶𝑂+ 2𝐻2 ⟷𝐶𝐻3𝑂𝐻 𝐶𝑂 and 𝐻2 are charged to a reactor and the reaction proceeds to equilibrium at 453 K and 2 atm. The reaction equilibrium constant, which depends only on the temperature, is 1.68 at the reaction conditions. The mole fraction of 𝐻2 in the product is 0.4. Assuming ideal gas behaviour, the mole fraction of methanol in the product is ____ (rounded off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.28 to 0.34",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2025_CH_q61.webp",
       "neg_marks": 0,
       "id": "2025_CH_q61",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1371,15 +1432,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "The block diagram of a series cascade control system (with time in minutes) is shown in the figure. For 𝜏𝐼= 8 min and 𝐾𝑐𝑠= 1, the maximum value of 𝐾𝑐𝑚, below which the cascade control system is stable, is ____ (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "10 to 10",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2025_CH_q62.webp",
       "neg_marks": 0,
       "id": "2025_CH_q62",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1390,15 +1452,16 @@
       "subject": "Plant Design and Economics",
       "question": "It is proposed to install thermal insulation in a residence to save on the summer-monsoon season air-conditioning costs. The estimated yearly saving is 20 thousand rupees. The cost of installation of the insulation is 150 thousand rupees. The life of the insulation is 12 years. For a compound interest rate of 9% per annum, the minimum salvage value of the insulation for which the proposal is competitive, is ____ thousand rupees (rounded off to nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "18 to 20",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2025_CH_q63.webp",
       "neg_marks": 0,
       "id": "2025_CH_q63",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1409,15 +1472,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Consider the flowsheet in the figure for manufacturing 𝐶 via the reaction 𝐴+ 𝐵⟶𝐶 in an isothermal CSTR. The split in the separator is perfect so that the recycle stream is free of 𝐶 and the product stream is pure 𝐶. Let 𝑥𝑖 denote the mole fraction of species 𝑖 (𝑖= 𝐴, 𝐵, 𝐶) in the CSTR, which is operated in excess B with 𝑥𝐵/𝑥𝐴= 4. The reaction is first-order in 𝐴 with the reaction rate (−𝑟𝐴) = 𝑘𝑥 𝑥𝐴, where 𝑘𝑥= 5.0 kmol/(m3 h). The reactor volume 𝑉 in m3 is to be optimized to minimize the cost objective 𝐽= 𝑉+ 0.25𝑅, where 𝑅 is the recycle rate in kmol/h. For a product rate 𝑃= 100 kmol/h, the optimum value of 𝑉 is ____ m3 (rounded off to the nearest integer). GIVEN: 𝑑 𝑑𝑧( 𝑧 1−𝑧) = 1 (1−𝑧)2",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "150 to 150",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2025_CH_q64.webp",
       "neg_marks": 0,
       "id": "2025_CH_q64",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1428,15 +1492,16 @@
       "subject": "Mass Transfer",
       "question": "A wet solid of 100 kg containing 30 wt% moisture is to be dried to 2 wt% moisture in a tray dryer. The critical moisture content is 10 wt% and the equilibrium moisture content is 1 wt%. The drying rate during the constant rate period is 10 kg/(h m2). The drying curve in the falling rate period is linear. If the drying area is 5 m2, the time required for drying is ____ h (rounded off to 1 decimal place). Note: All the moisture values given are on dry-solid basis.",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.5 to 0.9",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2025_CH_q65.webp",
       "neg_marks": 0,
       "id": "2025_CH_q65",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

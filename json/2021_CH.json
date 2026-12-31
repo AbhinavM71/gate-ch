@@ -17,15 +17,16 @@
         "C": "50",
         "D": "73 CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2021_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q1",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -41,15 +42,16 @@
         "C": "Option (C) — see figure",
         "D": "- - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2021_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q2",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -65,15 +67,16 @@
         "C": "(i) is grammatically correct and (ii) is ambiguous",
         "D": "(i) is grammatically incorrect and (ii) is ambiguous CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2021_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q3",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -89,15 +92,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2021_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q4",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -113,15 +117,16 @@
         "C": "Medicine, grammar",
         "D": "CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH) Q. 6 -Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong answer: - 2/3)."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2021_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q5",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -137,15 +142,16 @@
         "C": "Option (C) — see figure",
         "D": "- GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2021_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q6",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -161,15 +167,16 @@
         "C": "10",
         "D": "5 There are five bags each containing identical sets of ten distinct chocolates."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2021_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q7",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -185,15 +192,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2021_CH_q8.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q8",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -209,15 +217,16 @@
         "C": "Either conclusion I or II is correct.",
         "D": "| Neither conclusion I nor II is correct."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C OR D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2021_CH_q9.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q9",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -233,15 +242,16 @@
         "C": "AOM are addressing the core problems and are likely to succeed. AOM are addressing the problem superficially.",
         "D": ".=.. - - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2021_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q10",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -257,15 +267,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2021_CH_q11.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q11",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -281,15 +292,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 6,
       "image": "images/2021_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q16",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -305,15 +317,16 @@
         "C": "a= 0, b = 0.5, c= 0, d = 0.042",
         "D": "a=-0.5, b = 0, c = 0.042, d=0"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2021_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q18",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -329,15 +342,16 @@
         "C": "Ny=2Ny +NcHa",
         "D": "NJ = Ny +0.5Nc2Ha"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2021_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q20",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -353,15 +367,16 @@
         "C": "Option (C) — see figure",
         "D": "1 - 5 VDC - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2021_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q21",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -377,15 +392,16 @@
         "C": "the disturbance variable can be ignored",
         "D": "regulatory control is not required"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2021_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q22",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -401,15 +417,16 @@
         "C": "Average selling price of the product",
         "D": "Gross annual sales Average selling price of the product"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2021_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q23",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -425,15 +442,16 @@
         "C": "equal to the amount obtained when using an effective interest rate of 27.18%",
         "D": "- .. GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2021_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q24",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -449,22 +467,23 @@
         "C": "P-II, Q - III, R-I",
         "D": "P-II, Q-1,R-II - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2021_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q25",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 26,
       "page_no": 16,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Process Calculations and Thermodynamics",
       "question": "For the function f(x) = (x? Q.16 x <0 -х, x≥0 the CORRECT statement(s) is/are",
       "options": {
@@ -473,22 +492,23 @@
         "C": "f(x) is continuous at x = 0",
         "D": "| f(x) is differentiable at x = 0"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A,B,C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2021_CH_q26.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2021_CH_q26",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 27,
       "page_no": 16,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Mass Transfer",
       "question": "Feed solution F is contacted with solvent B in an extraction process. Carrier liquid in the feed is A and the solute is C. The ternary diagram depicting a single ideal stage extraction is given below. The dashed lines represent the tie-lines. FW Uf A The CORRECT option(s) is/are",
       "options": {
@@ -497,63 +517,56 @@
         "C": "Y represents the composition of extract when minimum amount of solvent is used",
         "D": "U represents the raffinate composition if the mixture composition is at M"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A,C,D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2021_CH_q27.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2021_CH_q27",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 29,
       "page_no": 18,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Process Calculations and Thermodynamics",
       "question": "1 source placed at the origin of a circular sample holder (radius r = 1 m mits particles uniformly in all directions. A detector of length l = 1 cm ha: esperpiaed aheng thetporegcters 4 pasampes holder. During an The total number of particles emitted during the experiment is",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "ocr",
+      "options": null,
+      "answer": "8790 to 8800",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2021_CH_q29.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2021_CH_q29",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 30,
       "page_no": 18,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Engineering Mathematics",
       "question": "A, B, C and D are vectors of length 4. A = B = [b1 [C1 Cz C3 C4] D = d1dz dz del It is known that B is not a scalar multiple of A. Also, C is linearly independent of A and B. Fuuther, D = 3 A + 2 B + C. аз а4] a2 ba ba is b1 bz The rank of the matrix C4 C1 C2 C3 dz dal",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "ocr",
+      "options": null,
+      "answer": "3 to 3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2021_CH_q30.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2021_CH_q30",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -564,15 +577,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "The van der Waals equation of state is given by 8Tr 3 Pr=: 30,-1 where P,,T, and v, represent reduced pressure, reduced temperature and reduced molar volume, respectively. The compressibility factor at critical point (Zc) is 3/8. If v, = 3 and T, = 4/3 , then the compressibility factor based on the van der Waals equation of state is (round off to 2 decimal places). - - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.83 to 0.85",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2021_CH_q31.webp",
       "neg_marks": 0,
       "id": "2021_CH_q31",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -583,15 +597,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "pentane as a function of temperature (T in K) is given by B=216+454×103T-14.1x10Т.Take R=8.314J mol'K, At 1000 K, the rate of change of molar entropy of n-pentane with respect to temperature at constant pressure is J mol--K-- (round off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.27 to 0.29",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2021_CH_q33.webp",
       "neg_marks": 0,
       "id": "2021_CH_q33",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -602,15 +617,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The following homogeneous liquid phase reactions are at equilibrium. k AF > R The values of rate constants are given by: k1= 0.1s-,K-1= 0.2s 1,k2=15, K-2= 10 s1, k3 = 10 s1. 5' (round off to 1 decimal The value of rate constant k-3 is _ place). - ..... GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.5 to 0.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2021_CH_q34.webp",
       "neg_marks": 0,
       "id": "2021_CH_q34",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -621,15 +637,16 @@
       "subject": "Plant Design and Economics",
       "question": "A company invests in a recovery unit to separate valuable metals from effluent streams. The total initial capital investment of this unit is Rs. 10 lakhs. The recovered metals are worth Rs. 4 lakhs per year. If the annual return on this investment is 15%, the annual operating costs should be _lakhs of rupees (correct to 1 decimal place). --- - - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "2.5 to 2.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2021_CH_q35.webp",
       "neg_marks": 0,
       "id": "2021_CH_q35",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -645,15 +662,16 @@
         "C": "n! (n!)2",
         "D": "Option (D) — see figure"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2021_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q36",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -669,15 +687,16 @@
         "C": "Dilatant",
         "D": "Ideal and inviscid ... - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2021_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q37",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -693,15 +712,16 @@
         "C": "0.0082 0.0106",
         "D": "CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2021_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q38",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -717,15 +737,16 @@
         "C": "ın (ž2+X)",
         "D": "- X1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2021_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q39",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -741,15 +762,16 @@
         "C": "(P), (R) and (S) only",
         "D": "(P), (Q), (R) and (S) CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2021_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q40",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -765,15 +787,16 @@
         "C": "Measure L101 and manipulate valve V-3",
         "D": "| Measure F101 and manipulate valve V-1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2021_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q41",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -789,15 +812,16 @@
         "C": "sign",
         "D": "Open-loop transfer function must have an amplitude ratio less than 1 at the critical frequency - - Graduate Aptitude Test in Engineering 2021 GATE 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2021_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q42",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -813,39 +837,36 @@
         "C": "P-III, Q - IV, R - II, S - I",
         "D": "P-I, Q-IV,R-III, S-II"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2021_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q43",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 44,
       "page_no": 26,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Process Calculations and Thermodynamics",
       "question": "To solve an algebraic equation J(x) =0, an iterative scheme of the type f(x) Xn+1=g(X„) is proposed, where g(x) - x- f'(x)• At the solution x=s, g'(s)=0 and g\"(s) *0. The order of convergence for this iterative scheme near the solution is",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "ocr",
+      "options": null,
+      "answer": "2 to 2",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2021_CH_q44.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2021_CH_q44",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -856,15 +877,16 @@
       "subject": "Engineering Mathematics",
       "question": "The probability distribution function of a random variable X is shown in the following figure. f(x) 0.5--- 1 3 From this distribution, random samples with sample size n = 68 are taken. r X is the sample mean, the standard deviation of the probability distribution of X, ie. Ox is (round off to 3 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.069 to 0.071",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2021_CH_q45.webp",
       "neg_marks": 0,
       "id": "2021_CH_q45",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -875,39 +897,36 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "For the ordinary diffcrential cquation Q.36 di +11* + 6y =1 d'y d'y d1 +6 with initial conditions y(O) =y'(O)=y\"(O)= y''(O) = O, the value of lim y(t) =. _ (round off to 3 decimal places). 1→∞0 - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.161 to 0.169",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2021_CH_q46.webp",
       "neg_marks": 0,
       "id": "2021_CH_q46",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 47,
       "page_no": 27,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Chemical Reaction Engineering",
       "question": "Formaldehyde is produced by the oxidation of methane in a reactor. The following two parallel reactions occur. CH‹+0г→→HСHO+H‚O CH, +202- →CO,+2H,O Methane and oxygen are fed to the reactor. The product gases leaving the eactor include methane, oxygen, formaldehyde, carbon dioxide and watel vapor. 60 mol s' of methane enters the reactor. The molar flowrate (in mol sł) of CH4, 02 and COz leaving the reactor are 26, 2 and 4, respectively. The molar flowrate of oxygen entering the reactor is mols!.",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "ocr",
+      "options": null,
+      "answer": "40 to 40",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2021_CH_q47.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2021_CH_q47",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -918,15 +937,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "he combustion of carbon monoxide is carried out in a closed, rigid and insulated vessel. 1 mol of CO, 0.5 mol of 02 and 2 mol of N2 are taken initially at 1 bar and 298 K, and the combustion is carried out to completion. The standard molar internal energy change of reaction (Au.) for the combustion of carbon monoxide at 298 K = -282 kJ mol-'. At constant pressure, the molar heat capacities of N2 and CO2 are 33.314 J mol1 K 1 and 58.314 J mol' K-! , respectively. Assume the heat capacities to be independent of temperature, and the gases are ideal. Take R = 8.314 J mol 1K- The final pressure in the vessel at the completion of the reaction is bar (round off to 1 decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "8.9 to 9.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 38,
       "image": "images/2021_CH_q48.webp",
       "neg_marks": 0,
       "id": "2021_CH_q48",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -937,39 +957,36 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "A gaseous mixture at 1 bar and 300 K consists of 20 mol % CO2 and 80 Q.39 mol% inert gas. Assume the gases to be ideal. Take R = 8.314 J mol' K-!. The magnitude of minimum work required to separate 100 mol of this mixture at 1 bar and 300 K into pure CO2 and inert gas at the same temperature and pressure is kJ (round off to nearest integer). .... GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "124 to 126",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2021_CH_q49.webp",
       "neg_marks": 0,
       "id": "2021_CH_q49",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 51,
       "page_no": 28,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Process Calculations and Thermodynamics",
       "question": "Consider a tank filled with 3 immiscible liquids A, B and C at static equilibrium, as shown in the figure. At 2 cm below the liquid A - liquid B interface, a tube is connected from the side of the tank. Both the tank and the tube are open to the atmosphere. 4 cm 60° 2 cm L 2 cm 2 cm At the operating temperature and pressure, the specific gravities of liquids A, B and Care 1,2 and 4, respectively. Neglect any surface tension effects in the calculations. The length of the tube L that is wetted by liquid B is cт.",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "ocr",
+      "options": null,
+      "answer": "8 to 8",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2021_CH_q51.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2021_CH_q51",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -980,15 +997,16 @@
       "subject": "Heat Transfer",
       "question": "Seawater is passed through a column containing a bed of resin beads. Density of seawater = 1025 kg m-3 Density of resin beads = 1330 kg m-3 Diameter of resin beads = 50 um Void fraction of the bed at the onset of fluidization = 0.4 Acceleration due to gravity = 9.81 m s2 The pressure drop per unit length of the bed at the onset of fluidization is Pa m' (round off to nearest integer). - - a-.mm-.. ~-- •• GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay 2.43 A straight fin of uniform circular cross section and adiabatic tip has an aspect ratio (length/diameter) of 4. If the Biot number (based on radius of the fin as the characteristic length) is 0.04, the fin efficiency is % (round off to nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "1790 to 1800",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2021_CH_q52.webp",
       "neg_marks": 0,
       "id": "2021_CH_q52",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -999,15 +1017,16 @@
       "subject": "Heat Transfer",
       "question": "o the lirst effect at 10C andishe boiine pornt ea se salotion inmossen o the first effect at 110 °C and the boil second effect is 63.3 °C. The overall heat transfer coefficient in the first effect and second effect are 2000 W m-2K-l and 1500 W m2K-, respectively. The heat required to raise the temperature of the feed to the boiling point can be neglected. The heat flux in the two evaporators can be assumed to be equal. °C The temperature at which the solution boils in the first effect is (round off to nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "89 to 91",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2021_CH_q54.webp",
       "neg_marks": 0,
       "id": "2021_CH_q54",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1018,15 +1037,16 @@
       "subject": "Heat Transfer",
       "question": "Consider a solid slab of thickness 2L and uniform cross section A. The volumetric rate of heat generation within the slab is g (W m \"). The slab loses heat by convection at both the ends to air with heat transfer coefficient h. Assuming steady state, one-dimensional heat transfer, the temperature profile within the slab along the thickness is given by: T(x)= 212|+-()'|+Ts for -L5x51 where k is the thermal conductivity of the slab and T, is the surface temperature. IfTs = 350 K, ambient air temperature T∞ = 300 K, and Biot number (based on L as the characteristic length) is 0.5, the maximum temperature in the slab is K (round off to nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "362 to 363",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2021_CH_q55.webp",
       "neg_marks": 0,
       "id": "2021_CH_q55",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1037,15 +1057,16 @@
       "subject": "Mass Transfer",
       "question": "A distillation column handling a binary mixture of A and B is operating at total reflux. It has two ideal stages including the reboiler. The mole fraction of the more volatile component in the residue (Xy) is 0.1. The average relative volatility OAB is 4. The mole fraction of A in the distillate (x,) is (round off to 2 decimal places). - aaran - Graduate Aptitude Test in Engineering 2021 GATE 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.63 to 0.65",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2021_CH_q56.webp",
       "neg_marks": 0,
       "id": "2021_CH_q56",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1056,15 +1077,16 @@
       "subject": "Mass Transfer",
       "question": "kg bockg drinsexp is meied asoidnititarmoat me surecontntof kg 5io mgt hrcolid to a firel moisthr ratetent oing 1 2 kg:00/(mlg solid in The cratie alingreate regi d asetol to be mniformaly liacar. The kg/m' (round off he mass of the dry solid per unit area l o nearest integer)",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "34 to 35",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2021_CH_q57.webp",
       "neg_marks": 0,
       "id": "2021_CH_q57",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1075,15 +1097,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "As shown in the figure below, air flows in parallel to a freshly painted solid surface of width 10 m, along the z-direction. Air CA Painted surface CAI The equilibrium vapor concentration of the volatile component A in the paint, at the air-paint interface, is Ca,i. The concentration Ca decreases linearly from this value to zero along the y-direction over a distance & of 0.1 m in the air phase. Over this distance, the average velocity of the air stream is 0.033 m s' and its velocity profile (in m s1) is given by v,(y)= 10y2 where y is in meter. CatCsm represent the Mov avedgerlo 2 decimal plahe ratio of Cemto (round off to 2 decimal places). GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.24 to 0.26",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2021_CH_q58.webp",
       "neg_marks": 0,
       "id": "2021_CH_q58",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1094,15 +1117,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Reactant A decomposes to products B and C in the presence of an enzyme in a well-stirred batch reactor. The kinetic rate expression is given by O.OLC, (mol I' min\") -1A= 0.05+ CA If the initial concentration of A is 0.02 mol L-1, the time taken to achieve _min (round off to 2 decimal 50% conversion of A is places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "4.44 to 4.51",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2021_CH_q60.webp",
       "neg_marks": 0,
       "id": "2021_CH_q60",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1113,39 +1137,36 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The following homogeneous, irreversible reaction involving ideal gases, (-r1)=0.5C, (mol L' s*) →B+ C A- is eatried our i a seay sate ina. phe feev reactor oPFRl oprainsat entering at 2 ms In order to achieve 50%teonversidof fo 2 theriegl plad length of the PFR is",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "3.49 to 3.61",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2021_CH_q61.webp",
       "neg_marks": 0,
       "id": "2021_CH_q61",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 62,
       "page_no": 31,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Instrumentation and Process Control",
       "question": "3e45 A system has a transfer function G(s) =- 12s+1. When a step change of magnitude M is given to the system input, the final value of the system output is measured to be 120. The value of Mis",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "ocr",
+      "options": null,
+      "answer": "40 to 40",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2021_CH_q62.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2021_CH_q62",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1156,15 +1177,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "A process has a transfer function G(s) = Y(s) =. 20 X(s) 90000s' +240s+1* Initially the process is at steady state with x(t = 0) = 0.4 and y(t = 0) = 100. If a step change in x is given from 0.4 to 0.5, the maximum value of y that will be observed before it reaches the new steady state is (round off to 1 decimal place). - Graduate Aptitude Test in Engineering 2021 GATE 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "102.4 to 102.6",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2021_CH_q63.webp",
       "neg_marks": 0,
       "id": "2021_CH_q63",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1175,15 +1197,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Operating labor requirements L in the chemical process industry is described in terms of the plant capacity C (kg day 1) over a wide range (103 -10°) by a power law relationship L=aCB where d and Bare constants. It is known that L is 60 when C is 2 x 104 L is 70 when C is 6 × 104 The value of L when C is 105 kg day1 is (round off to nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "73 to 77",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2021_CH_q64.webp",
       "neg_marks": 0,
       "id": "2021_CH_q64",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1194,15 +1217,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "A viscous liquid is pumped through a pipe network in a chemical plant. The annual pumping cost per unit length of pipe is given by 48.13 q'H Сритр =- The annual cost of the installed piping system per unit length of pipe is given by Cpiping = 45.92D Rers, D it the iae dia s anof the pere ho mtor iag lete salamstrie If the viscosity of the liquid is 20 × 10-3 Pa.s and the volumetric flow rate of the liquid is 104 m's!, the economic inner diameter of the pipe is meter (round off to 3 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.014 to 0.016",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2021_CH_q65.webp",
       "neg_marks": 0,
       "id": "2021_CH_q65",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

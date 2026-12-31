@@ -17,15 +17,16 @@
         "C": "tyre / tire",
         "D": "tyre / tier"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2022_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q1",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -41,15 +42,16 @@
         "C": "2𝑟ଷ",
         "D": "8𝑟ଷ"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2022_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q2",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -65,15 +67,16 @@
         "C": "120.0",
         "D": "127.5"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2022_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q3",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -89,15 +92,16 @@
         "C": "R and U",
         "D": "P and S"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2022_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q4",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -113,15 +117,16 @@
         "C": "2",
         "D": "1 Q. 6 – Q. 10 Carry TWO marks each."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2022_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q5",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -137,15 +142,16 @@
         "C": "GSR grows in an extreme weather, but the quantity of produce is lesser than regular rice",
         "D": "Regular rice will continue to provide good yields even in extreme weather A game consists of spinning an arrow around a stationary disk as shown below"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2022_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q6",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -161,15 +167,16 @@
         "C": "3 32",
         "D": "7 64"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2022_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q7",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -185,15 +192,16 @@
         "C": "8 ≤𝑝+ 𝑞< 16",
         "D": "𝑝+ 𝑞≥16"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2022_CH_q8.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q8",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -209,15 +217,16 @@
         "C": "Only conclusion I and conclusion III are correct",
         "D": "Either conclusion III or conclusion IV is correct"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2022_CH_q9.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q9",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -233,15 +242,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2022_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q10",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -257,15 +267,16 @@
         "C": "64",
         "D": "−64 𝑥 1 3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2022_CH_q11.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q11",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -281,15 +292,16 @@
         "C": "(2,2)",
         "D": "(2,1)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2022_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q12",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -305,15 +317,16 @@
         "C": "1 𝑒 ൗ",
         "D": "−1 𝑒 ൗ"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2022_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q13",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -329,15 +342,16 @@
         "C": "1 𝑒 ൗ",
         "D": "1"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2022_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q14",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -353,15 +367,16 @@
         "C": "൬𝐴+ 𝑃𝑉 𝑁 ൰ (௟) = ൬𝐴+ 𝑃𝑉 𝑁 ൰ (௩)",
         "D": "൬𝐴+ 𝑇𝑆 𝑁 ൰ (௟) = ൬𝐴+ 𝑇𝑆 𝑁 ൰ (௩)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2022_CH_q15.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q15",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -377,15 +392,16 @@
         "C": "Remains unchanged",
         "D": "Only increases"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 6,
       "image": "images/2022_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q16",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -401,15 +417,16 @@
         "C": "𝑊ଵ",
         "D": "0.5𝑊ଵ"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 7,
       "image": "images/2022_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q17",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -425,15 +442,16 @@
         "C": "Fatty acids only",
         "D": "Glycerol and paraffins"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2022_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q18",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -449,15 +467,16 @@
         "C": "Na2HPO4.2H2O",
         "D": "Na2SO4.10H2O"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2022_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q19",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -473,15 +492,16 @@
         "C": "Isomerization of naphthenes",
         "D": "Cyclization of paraffins"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2022_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q20",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -497,15 +517,16 @@
         "C": "PC: Direct, LC: Reverse, TC: Reverse",
         "D": "PC: Reverse, LC: Direct, TC: Direct"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2022_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q21",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -521,15 +542,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2022_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q22",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -545,15 +567,16 @@
         "C": "𝐺௙௙= 3 2 (5𝑠+ 1) (8𝑠+ 1) 𝑒ି ௦",
         "D": "𝐺௙௙= −3 2 (5𝑠+ 1) (8𝑠+ 1) 𝑒ି ௦"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2022_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q23",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -569,15 +592,16 @@
         "C": "I-C II-D III-E IV-A V-D",
         "D": "I-D II-C III-A IV-E V-C"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2022_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q24",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -593,15 +617,16 @@
         "C": "The sharpest decrease in TAC occurs as RR approaches RRmin from above",
         "D": "TAC increases with RR for RR >> RRmin"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2022_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q25",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -617,15 +642,16 @@
         "C": "3 2 ൗ",
         "D": "√2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2022_CH_q26.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q26",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -641,15 +667,16 @@
         "C": "No inhibition",
         "D": "Increasing [I] No inhibition iS) Page 20 UMIC: Graduate Aptitude Test in Engineering indan Instkule af Techiology Khansgour"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2022_CH_q27.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q27",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -660,15 +687,16 @@
       "subject": "Engineering Mathematics",
       "question": "The area of a circular field is 25 m'. The radius, r, is to be determined using the Newton-Raphson iterative method. For an initial guess of r = 2.500 m, the revised estimate of r after one iteration is m (rounded off' to three decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "2.830 to 2.850",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2022_CH_q28.webp",
       "neg_marks": 0,
       "id": "2022_CH_q28",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -679,15 +707,16 @@
       "subject": "Chemical Technology",
       "question": "s male drtizsid benenor nstes of tiguidroluenc ondninals of ton id duleme Q.29 he universal gas constant R = 8.314 J mol' K', the total entropy change is _ JK*' (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "178.7 to 180.7",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2022_CH_q29.webp",
       "neg_marks": 0,
       "id": "2022_CH_q29",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -698,15 +727,16 @@
       "subject": "Heat Transfer",
       "question": "A perfectly insulated double pipe heat exchanger is operating at steady state. Saturated steam enters the inner pipe at 100 °C and leaves as saturated water at 100 °C. Cooling water enters the outer pipe at 75 °C and exits at 95 °C. The overall heat transfer coefficient is 1 kW m2 K.l and the heat transfer area is 1 m. . The average specific heat capacity of water at constant pressure is 4.2 kJ kg' K-!. The kgs' (rounded off to two decimal required cooling water flow rate is places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.14 to 0.15",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2022_CH_q30.webp",
       "neg_marks": 0,
       "id": "2022_CH_q30",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -717,15 +747,16 @@
       "subject": "Mass Transfer",
       "question": "Consider steady-state diffusion in a binary A-B liquid at constant temperature and pressure. The mole-fraction of A at two different locations is 0.8 and 0.1. Let NA1 be the diffusive flux of A calculated assuming B to be non-diffusing, and Naz be the diffusive flux of A calculated assuming equimolar counter-diffusion. The quantity (NA1-NAZ) X 100 is _(rounded off to one decimal place). NA1 Page 21 Graduate Aptitude Test in Engineering Insan ysshuine of Tectnology Khangpur) UAIC",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "53.0 to 54.0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2022_CH_q31.webp",
       "neg_marks": 0,
       "id": "2022_CH_q31",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -736,15 +767,16 @@
       "subject": "Mass Transfer",
       "question": "Consider interphase mass transfer of a species S between two immiscible liquids A and B. The interfacial mass transfer coefficient of S in liquid A is twice of that in liquid B. The equilibrium distribution of S between the liquids is given by yS = 0.5y$, where ys and y'$ are the mole-fractions of S in A and B, respectively. The bulk phase mole-fraction of Sin A and B is 0.10 and 0.02, respectively. If the steady-state flux of S is estimated to be 10 kmol h'm?, , the mass transfer coefficient kmol h' m? (rounded off to one decimal place). of S in A is",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "221.0 to 223.0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2022_CH_q32.webp",
       "neg_marks": 0,
       "id": "2022_CH_q32",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -755,15 +787,16 @@
       "subject": "Mass Transfer",
       "question": "driet isol dayonaiei hecilical moisteure dbant orn masodis ndy said is Q.33 s1) is constant for the first 4 hours, and then decreases linearly to halt the initial value in the next l hour. At the end of s hours of drying, the percentage moisture content of the solid is % (w/w) (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "8.0 to 8.4",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2022_CH_q33.webp",
       "neg_marks": 0,
       "id": "2022_CH_q33",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -774,15 +807,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "A process described by the transfer function G, (8)= (10s+1) (5s +1) is forced by a unit step input at time t = 0. The output value immediately after the (rounded off to the nearest integer). step input (at t = 0t) is Page 22 UAIC Graduate Aptitude Test in Engineeringindien instuta of Techmology Khanagpur",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "2 to 2",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2022_CH_q34.webp",
       "neg_marks": 0,
       "id": "2022_CH_q34",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -793,15 +827,16 @@
       "subject": "Plant Design and Economics",
       "question": "A compressor with a life of 10 years costs Rs 10 lakhs. Its yearly operating cost is Q.35 Rs 0.5 lakh. If the annual compound interest rate is 8%, the amount needed at present to fund perpetual operation of the compressor is Rs lakhs (rounded to first decimal place). Page 23 MAIE Graduate Aptitude Test in EngineeringIndian tnstiute of Technology Kharagpur",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "24.7 to 25.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2022_CH_q35.webp",
       "neg_marks": 0,
       "id": "2022_CH_q35",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -817,15 +852,16 @@
         "C": "𝜋",
         "D": "1 𝑒 ൗ"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2022_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q36",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -841,15 +877,16 @@
         "C": "𝐶௉(𝑇ଶ−𝑇ଵ) + 𝐶௏(𝑇ଶ−𝑇ଵ)",
         "D": "𝑃ଶ𝑉ଶ−𝑃ଵ𝑉ଵ"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2022_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q37",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -865,15 +902,16 @@
         "C": "20",
         "D": "5"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2022_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q38",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -889,15 +927,16 @@
         "C": "0",
         "D": "ln( ) V a "
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2022_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q39",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -913,15 +952,16 @@
         "C": "0.10",
         "D": "0.01"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2022_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q40",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -937,15 +977,16 @@
         "C": "2",
         "D": "3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2022_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q41",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -961,15 +1002,16 @@
         "C": "3/4",
         "D": "3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2022_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q42",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -985,15 +1027,16 @@
         "C": "P-III, Q-IV, R-I, S-II",
         "D": "P-I, Q-IV, R-II, S-III Group-1 Group-2 P Nitric acid I Trona process Q Phosphoric acid II Twitchell process R Potassium chloride III Ostwald’s process S Stearic acid IV Haifa process"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2022_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q43",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1004,15 +1047,16 @@
       "subject": "Engineering Mathematics",
       "question": "The directional derivative of f(x,y,z)=4x'+2y + z at the point (1,1,1) in the direction of the vector v =Î-k is (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4.20 to 4.30",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2022_CH_q44.webp",
       "neg_marks": 0,
       "id": "2022_CH_q44",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1023,15 +1067,16 @@
       "subject": "Engineering Mathematics",
       "question": "Consider a sphere of radius 4, centered at the origin, with outward unit normal î 2xî+3ýj+4zk^ on its surface S. The value of the surface integral î dA is _ (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "191.9 to 192.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2022_CH_q45.webp",
       "neg_marks": 0,
       "id": "2022_CH_q45",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1042,15 +1087,16 @@
       "subject": "Engineering Mathematics",
       "question": "dy • = xy^ +2y+x-4.5 with the initial condition y(x =0) =1 is to be The equation dx solved using a predictor-corrector approach. Use a predictor based on the implicit Euler's method and a corrector based on the trapezoidal rule of integration, each with a full-step size of 0.5. Considering only positive values of y, the value of y at x = 0.5 is (rounded off to three decimal places). Page 30",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.860 to 0.880",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2022_CH_q46.webp",
       "neg_marks": 0,
       "id": "2022_CH_q46",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1061,15 +1107,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "A substance at 4 °C has a thermal expansion coefficient B = F (aT)p=OK\", an Q.47 =(ap). = 5 × 10-4 Pal and a molar isothermal compressibility, Kт = —- volume v = 18 x 10-° m? mol!. If s is the molar entropy, then at 4 °C, the quantity [° (ör) ,] evaluated for the substance is J mol' K (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0 to 0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2022_CH_q47.webp",
       "neg_marks": 0,
       "id": "2022_CH_q47",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1080,15 +1127,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "The molar excess Gibbs free energy (g*) of a liquid mixture of A and B is given by RT=хд×в[G+Cz(xA—хв)] RT where xa and xB are the mole fraction of A and B, respectively, the universal gas constant, R = 8.314 J K' mol', T is the temperature in K, and C1, Cz are temperature-dependent parameters. At 300 K, C1 = 0.45 and Cz = -0.018. If YA and yв are the activity coefficients of A and B, respectively, the value of S.'(*2) 2xa at 300 K and 1 bar is (rounded off to the nearest integer). Page 31",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0 to 0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 38,
       "image": "images/2022_CH_q48.webp",
       "neg_marks": 0,
       "id": "2022_CH_q48",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1099,15 +1147,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "In psat (bar) T (K) 0.693 350 1.386 370 Assume that the vapor phase behaves ideally, the molar volume of the liquid is negligible, and the latent heat of vaporization is constant over the given temperature range. The universal gas constant, R = 8.314 J K' mol'. From the above data, the f no one decimat phor yaporization at 360 K is kJ/mol (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "36.3 to 38.3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2022_CH_q49.webp",
       "neg_marks": 0,
       "id": "2022_CH_q49",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1118,15 +1167,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Consider the process flowsheet in the figure. An irreversible liquid-phase reaction A → B (reaction rate -ra = 164 x, kmolm\" h) occurs in a 1 m' continuous stirred tank reactor (CSTR), where Xa is the mole fraction of A. A small amount of inert, 1, is added to the reactor. The reactor effluent is separated in a perfect splitter to recover pure B product down the bottoms and a B-free distillate. A fraction of the distillate is purged and the rest is recycled back to the reactor. At a particular steady , the recycle rate is 200 kmol h' and the purge state, the product rate is 100 kmol h rate is 10 kmol h' . Given the above information, the inert feed rate into the process kmol h' (rounded off to two decimal places). is Recycle, 200 kmol h1 →Purge, 10 kmol h 1 Fresh A (No B) ? Inert / - 1 m Perfect Splitter A→B -rA=kXA k=164 kmolm3 h1 ure B Produr 00kmol h Page 32",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.95 to 1.05",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2022_CH_q50.webp",
       "neg_marks": 0,
       "id": "2022_CH_q50",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1137,15 +1187,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Two reservoirs located at the same altitude are connected by a straight horizontal pipe of length 120 m and inner diameter 0.5 m, as shown in the figure. A pump transfers the liquid of density 800 kg m3 at a flow rate of 1 m? §' from Reservoir-1 to Reservoir-2.The liquid levels in Reservoir-1 and Reservoir-2 are 2 m and 10 m, respectively. Assume that the reservoirs' cross-section areas are large enough to neglect the liquid velocity at the top of the reservoirs. All minor losses can be ignored. The acceleration due to gravity is 9.8 m s?. If the friction factor for kW (rounded the pipe-flow is 0.01, the required power of the pump is off to one decimal place). Reservoir-2 Reservoir-1 g 10 m 120 m 2 m Pump",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "87.0 to 88.0 OR 161.7 to 163.2",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2022_CH_q51.webp",
       "neg_marks": 0,
       "id": "2022_CH_q51",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1156,15 +1207,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "diameter 50 mm. Water (density 1000 kg m ') is flowing through the pipe. The pressure-drop measured across the venturi meter is 50 kPa. If the venturi throat ×103m s' diameter is 20 mm, the estimated flow rate of water is (rounded off to two decimal places). Page 33",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "3.10 to 3.17",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2022_CH_q52.webp",
       "neg_marks": 0,
       "id": "2022_CH_q52",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1175,15 +1227,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "and 240 mntaat makh aitd 2 ionop eratien, thlyollstemdfihe ea vel resisance 20 m4 Q.53 constant and the filter medium resistance to be negligible. If the pressure-drop across the cake is 10 kPa at 1 min, its value at 2 min is kPa (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "20 to 20",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2022_CH_q53.webp",
       "neg_marks": 0,
       "id": "2022_CH_q53",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1194,15 +1247,16 @@
       "subject": "Heat Transfer",
       "question": "A cylindrical fin of diameter 24 mm is attached horizontally to a vertical planar wall. The heat transfer rate from the fin to the surrounding air is 60% of the heat transfer rate if the entire fin were at the wall temperature. If the fin effectiveness is mm (rounded off to the nearest integer). 10, its length is",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "94 to 94",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2022_CH_q54.webp",
       "neg_marks": 0,
       "id": "2022_CH_q54",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1213,15 +1267,16 @@
       "subject": "Heat Transfer",
       "question": "A single-effect evaporator with a heat transfer area of 70 m' concentrates a salt solution using steam. The salt solution feed rate andtemperature are 10000 kg h and 40 °C, respectively. The saturated steam feed rate and temperature are 7500 kg h' and 150 °C, respectively. The boiling temperature of the solution in the evaporator is 80 °C. The average specific heat of the solution is 0.8 kcal kg' K* The latent heat of vaporization is 500 kcal kg. If the steam-economy is 0.8, the kcal h'm'K-' (rounded off to the overall heat transfer coefficient is nearest integer). Page 34",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "675 to 680",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2022_CH_q55.webp",
       "neg_marks": 0,
       "id": "2022_CH_q55",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1232,15 +1287,16 @@
       "subject": "Mass Transfer",
       "question": "An equimolar binary mixture is to be separated in a simple tray-distillation column. The feed rate is 50 kmol min. . The mole fractions of the more volatile component in the top and bottom products are 0.90 and 0.01, respectively. The feed as well as the reflux stream are saturated liquids. On application of the McCabe-Thiele method, the operating line for the stripping section is obtained as y = 1.5x - 0.005 aheri yuid pha aers, tespeclie riacihne oertie matire volatile componened othto apor decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.61 to 0.65",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2022_CH_q56.webp",
       "neg_marks": 0,
       "id": "2022_CH_q56",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1251,15 +1307,16 @@
       "subject": "Mass Transfer",
       "question": "The dry-bulb temperature of air in a room is 30 °C. The Antoine equation for water is given as 4000 In Psal =12.00-- T - 40 where T is the temperature in K and psar is the saturation vapor pressure in bar. The latent heat of vaporization of water is 2000 kJ kgl , the humid heat is 1.0 kJ kg' K-', and the molecular weights of air and water are 28 kg kmol' and 18 kg kmol', respectively. If the absolute humidity of air is Y'kg moisture per kg dry air, then for a wet-bulb depression of 9 °C, 1000 × Y' = (rounded off to one decimal place). Page 35",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "10.0 to 12.0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2022_CH_q57.webp",
       "neg_marks": 0,
       "id": "2022_CH_q57",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1270,15 +1327,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "In the block diagram shown in the figure, the transfer function G = - with (TS+1) K > 0 and t > 0. The maximum value of K below which the system remains (rounded off to two decimal places). stable is G G →У G G G",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.70 to 0.72",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2022_CH_q58.webp",
       "neg_marks": 0,
       "id": "2022_CH_q58",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1289,15 +1347,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "Consider the tank level control system shown in the figure, where the cross-section area of the tank is A. Assume perfect flow controllers (FC). The level controller (LC) is proportional-integral (PI). For an integral time, t1, the level controller gain, Kc, is tuned for critical damping. The value of KcTl is (rounded off to the nearest integer). -C isetpoint Page 36",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "-4 to -4 OR 4 to 4",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2022_CH_q59.webp",
       "neg_marks": 0,
       "id": "2022_CH_q59",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1308,15 +1367,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "Consider a single-input-single-output (SISO) system with the transfer function 2(s+1) G, (s) =- 2$+11 s+1) where the time constants are in minutes. The system is forced by a unit step input at time t = 0. The time at which the output response reaches the maximum is minutes (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.54 to 0.56",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2022_CH_q60.webp",
       "neg_marks": 0,
       "id": "2022_CH_q60",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1327,15 +1387,16 @@
       "subject": "Plant Design and Economics",
       "question": "Information for a proposed greenfield project is provided in the table. The discounted cash flow for the fourth year is Rs crores (rounded off to one decimal place). Fixed capital investment (excluding land) Rs 250 crores Salvage value Rs 0 Yearly revenue from product sales Rs 120 crores Yearly manufacturing cost (excluding Rs 30 crores depreciation) 10% compounded annually Interest rate 30% Annual taxation rate Double declining balance* Depreciation method over seven years 2 years after project initiation Plant start-up *dx =3,BVk-1 ki years post start-uup d: Depreciation amount BV: Book value Page 37 ИНІС: Graduate Aptitude Test in Engineering ndan inthuts of Technoogy Khasegpur",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "52.0 to 54.0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2022_CH_q61.webp",
       "neg_marks": 0,
       "id": "2022_CH_q61",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1346,15 +1407,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Consider the process in the figure. The liquid phase elementary reactions А + B→Р —Ґвı=k¡XдXв P + B → S -TB2=k2XpXB S + A → 2P -TS3 = K3XsXA occur in the continuous stirred tank reactor (CSTR), where x; is the mole fraction of the jt component (j= A,B,P,S) in the CSTR. It is given that kz = K3. All process feed, process exit and recycle streams are pure. At steady state, the net generation rate of the undesired product, S, in the CSTR is zero. As q = xa/XB is varied at constant reactor temperature, the reactor volume is adjusted to maintain a constant single-pass conversion of B. For a fixed product rate and 90% conversion of B in the reactor, the value of q that minimizes the sum of the molar flow rates of the A and S recycle streams is (round off to one decimal place). Recycle A Fresh A- Unreacted B Fresh B CSTR Separator → Product P A+ B →P P+B →S S + A → 2P Recycle S All fresh feeds, process exit streams and recycle streams are pure Page 38",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "3 to 3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2022_CH_q62.webp",
       "neg_marks": 0,
       "id": "2022_CH_q62",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1365,15 +1427,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "An elementary irreversible liquid-phase reaction, ZA → B, is carried out under isothermal conditions in a 1 m? ideal plug flow reactor (PFR) as shown in the figure. The volumetric flow rate of fresh A, v1 = 10 m'h! , and its concentration CA1 = 2 kmol m'. For a recycle ratio R =0, the conversion of A at location 2 with nver io of frish feed (locai (counded 50%, one decimal p the corresponding _% (rounded off to one decimal place). conversion of A is 1 m3 Fresh feed 01=10 m'h UR PFR CA1=2 kmol m-3 R=UR/U2",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "38.0 to 38.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2022_CH_q63.webp",
       "neg_marks": 0,
       "id": "2022_CH_q63",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1384,15 +1447,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "An elementary irreversible gas-phase reaction, A → B + C, is carried out at fixed Q.64 temperature and pressure in two separate ideal reactors: (i) a 10 m plug flow reactor (PFR), (ii) a 10 m? continuous-stirred tank reactor (CSTR). If pure A is fed at 5 m' h' to the PFR operating at 400 K, the conversion is 80%. If a mixture of 50 mol% of A and 50 mo1% of an inert is fed at 5 m'hto the CSTR operating at 425 K, the conversion is 80%. The universal gas constant R = 8.314 J molK* Assuming the Arrhenius rate law, the estimated activation energy is kJ mol' (rounded off to one decimal place). Page 39",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "47.0 to 49.0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2022_CH_q64.webp",
       "neg_marks": 0,
       "id": "2022_CH_q64",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1403,15 +1467,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "An elementary irreversible liquid-phase reaction, 2P →Q, where the rate constant k = 2 L mol' min', takes place in an isothermal non-ideal reactor. The E-curve in a tracer experiment is shown in the figure. Pure P (2 mol L-') is fed to the reactor. Using the segregated model, the percentage conversion of P at the exit % (rounded off to the nearest integer). of the reactor is min-1 Et, 1 0.5 t, min Page 40",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "50 to 50",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2022_CH_q65.webp",
       "neg_marks": 0,
       "id": "2022_CH_q65",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

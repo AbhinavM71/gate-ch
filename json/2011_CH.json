@@ -17,15 +17,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2011_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q1",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -41,15 +42,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2011_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q2",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "Approximate calorific values: producer gas ~5, water gas ~11, natural gas ~38 MJ/m3."
     },
     {
       "paper": "2011_CH",
@@ -65,15 +68,17 @@
         "C": "burner, catalytic converter, oleum absorption column, 98% sulphuric acid absorption tower",
         "D": "burner, oleum absorption column, catalytic converter, 98% sulphuric acid absorption tower"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2011_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q3",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "S is burned to SO2, converted to SO3 over catalyst, absorbed first in the oleum column, and the remaining SO3 is absorbed in the 98% H2SO4 tower."
     },
     {
       "paper": "2011_CH",
@@ -89,15 +94,16 @@
         "C": "improving octane number of gasoline",
         "D": "removal of sulphur and nitrogen from petroleum fractions Zeolite ZSM-5 is added to commercial FCC catalyst for"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2011_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q4",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -113,15 +119,16 @@
         "C": "improving tolerance to metal content in feed",
         "D": "enhancing Octane number CH 212 2011 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2011_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q5",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -137,15 +144,16 @@
         "C": "P - II, Q - III, R - I",
         "D": "P-II, Q-1, R-III"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 7,
       "image": "images/2011_CH_q7.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q7",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -161,15 +169,16 @@
         "C": "To ensure a smaller difference between maximum and minimum signal",
         "D": "To ensure compatibility with other instruments"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2011_CH_q8.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q8",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -185,15 +194,17 @@
         "C": "RTo|yIn yı + yzln yz]",
         "D": "RTo"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2011_CH_q9.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q9",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "For an ideal mixture f_i(mix) = y_i*f_pure,i, so W = -R*T0*[y1 ln y1 + y2 ln y2]."
     },
     {
       "paper": "2011_CH",
@@ -209,15 +220,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2011_CH_q10.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q10",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -233,15 +245,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2011_CH_q11.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q11",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -257,15 +270,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2011_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q12",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -281,15 +295,16 @@
         "C": "Negative y-direction for both the cases",
         "D": "Positive y-direction for Case I, negative y-direction for Case II 5124 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2011_CH_q15.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q15",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -305,15 +320,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2011_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q16",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -329,15 +345,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2011_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q17",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -353,15 +370,16 @@
         "C": "equal to local film thickness",
         "D": "independent of local film thickness Ammonia (component 1) is evaporating from a partially filled bottle into surrounding air"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2011_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q18",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -377,15 +395,17 @@
         "C": "NI+ N2= 0,J1 = constant, J2= 0",
         "D": "N, = constant, N2 = 0, J, = constant, J2 = 0"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2011_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q19",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Steady evaporation through stagnant air: N1 is constant and N2 = 0. Fluxes relative to the molar average velocity always sum to zero, J1 + J2 = 0 (J2 itself is not zero).",
+      "answer_source": "worked"
     },
     {
       "paper": "2011_CH",
@@ -401,15 +421,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2011_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q20",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -425,15 +446,16 @@
         "C": "k.=",
         "D": "K.=k+Km K+Km 2"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2011_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q21",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -449,15 +471,16 @@
         "C": "low temperature, high concentration of R",
         "D": "low temperature, low concentration of R"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2011_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q22",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -473,15 +496,16 @@
         "C": "-2.47",
         "D": "-5"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2011_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q23",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -497,15 +521,17 @@
         "C": "K2 will consume more power than K1",
         "D": "Cost of K2 will be more than that of K1 In a thin-walled cylindrical vessel of thickness t with inside radius r, the internal gauge pressure is"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2011_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q24",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "Inter-stage cooling brings compression closer to isothermal, so K2 consumes less power than K1; statement C is incorrect."
     },
     {
       "paper": "2011_CH",
@@ -521,15 +547,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2011_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q25",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -545,15 +572,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2011_CH_q26.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q26",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "At (4,0) grad F = (2x/(x^2+z^2), 2z/(x^2+z^2)) = (1/2, 0); dotted with (i-k)/sqrt2 gives 1/(2*sqrt2)."
     },
     {
       "paper": "2011_CH",
@@ -569,15 +598,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2011_CH_q27.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q27",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -593,15 +623,17 @@
         "C": "(5.15,0.10)",
         "D": "(5.15, 0.11) 8/24 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2011_CH_q29.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q29",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Mean = 9(0.15) + 10(5) = 51.35. Variance = 9(0.01^2) + 10(0.1^2) = 0.1009, so sigma = 0.32.",
+      "answer_source": "worked"
     },
     {
       "paper": "2011_CH",
@@ -617,15 +649,16 @@
         "C": "Option (C) — see figure",
         "D": "5 g(x) 4 4 g(x) 3 3 2 2 1 1 Xо* Xo* 0 0 0 1 2 5 0 2 1 3 5"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2011_CH_q30.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q30",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -641,15 +674,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2011_CH_q31.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q31",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -665,15 +699,16 @@
         "C": "80",
         "D": "83.3"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2011_CH_q32.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q32",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -689,15 +724,16 @@
         "C": "16",
         "D": "15"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2011_CH_q33.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q33",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -713,15 +749,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2011_CH_q34.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q34",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Annulus hydraulic diameter = 0.31 - 0.11 = 0.20 m. Re_P/Re_Q = (1000 x 1 x 0.20)/(800 x 2.5 x 0.10) = 1.",
+      "answer_source": "worked"
     },
     {
       "paper": "2011_CH",
@@ -737,15 +775,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2011_CH_q35.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q35",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Efficiency = total collected/total feed = 13.8/20.0 = 69%.",
+      "answer_source": "worked"
     },
     {
       "paper": "2011_CH",
@@ -761,15 +801,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2011_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q36",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "Parallel laminar branches with equal pressure drop and length: Q is proportional to D^4, so ratio = 2^4 = 16."
     },
     {
       "paper": "2011_CH",
@@ -785,15 +827,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2011_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q37",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -809,15 +852,16 @@
         "C": "Option (C) — see figure",
         "D": "h, h2 Fluid 2 Fluid 1 Solid slab Fluid 2 Fluid 1 Solid slab. CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 38,
       "image": "images/2011_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q38",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -833,15 +877,17 @@
         "C": "Option (C) — see figure",
         "D": "*. Liquid Gas Liquid Gas x;"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2011_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q40",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "For absorption P moves gas to liquid, so y > yi and xi > x. High solubility means the equilibrium gas mole fraction y* is very low, below yi."
     },
     {
       "paper": "2011_CH",
@@ -857,15 +903,16 @@
         "C": "0.6",
         "D": "2.31"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2011_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q41",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -881,15 +928,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2011_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q42",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -905,15 +953,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2011_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q43",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -929,15 +978,16 @@
         "C": "Changing the temperature controller set point affects the opening of BOTH V, and Vz",
         "D": "Changing the level controller set point affects the opening of BOTH V, and V2 15/24 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2011_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q44",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -953,15 +1003,17 @@
         "C": "0.527",
         "D": "0.887"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2011_CH_q45.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q45",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Straight line: (1 - 0.3)V/7 = 0.1V. Declining balance, year 2: f(1 - f)V. f(1 - f) = 0.1 gives f = 0.113 or 0.887; the minimum is 0.113.",
+      "answer_source": "worked"
     },
     {
       "paper": "2011_CH",
@@ -977,15 +1029,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2011_CH_q46.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q46",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1001,15 +1054,16 @@
         "C": "P - 1, Q - III, R - IV, S - II",
         "D": "P - 1, Q - II, R - III, S - IV CH 2011 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2011_CH_q47.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q47",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1025,15 +1079,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2011_CH_q48.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q48",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "Ratio = 150 mu (1-e)/(1.75 rho V0 phi dp) = 0.075/0.007 = 10.71."
     },
     {
       "paper": "2011_CH",
@@ -1049,15 +1105,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2011_CH_q49.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q49",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1073,15 +1130,16 @@
         "C": "0.66",
         "D": "0.6"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2011_CH_q50.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q50",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1097,15 +1155,17 @@
         "C": "superheated vapour",
         "D": "partially vapour"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2011_CH_q51.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q51",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "q-line passes through (0.5, 0.5) and (0.46, 0.66): slope = -4 = q/(q-1), q = 0.8. Since 0 < q < 1 the feed is partially vapour."
     },
     {
       "paper": "2011_CH",
@@ -1121,15 +1181,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2011_CH_q52.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q52",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1145,15 +1206,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2011_CH_q53.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q53",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1169,15 +1231,16 @@
         "C": "Option (C) — see figure",
         "D": "4s 4s"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2011_CH_q54.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q54",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1193,15 +1256,16 @@
         "C": "1005?-196s-25=0",
         "D": "240s3+8125+204s+1=0 2011 CH General Aptitude (GA) Questions Q. 56 - Q.60 carry one mark each."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2011_CH_q55.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q55",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1217,15 +1281,16 @@
         "C": "visiting",
         "D": "for a visit"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2011_CH_q56.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q56",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1241,15 +1306,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2011_CH_q57.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q57",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1265,15 +1331,16 @@
         "C": "Inextricable",
         "D": "Infallible"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2011_CH_q58.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q58",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1289,15 +1356,16 @@
         "C": "collect",
         "D": "separate"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2011_CH_q59.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q59",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1313,15 +1381,16 @@
         "C": "argumentative",
         "D": "indifferent"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2011_CH_q60.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q60",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1337,15 +1406,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2011_CH_q62.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q62",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1361,15 +1431,16 @@
         "C": "what the leading causes of death are",
         "D": "how to give support to a grieving friend"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2011_CH_q63.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q63",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -1385,15 +1456,16 @@
         "C": "7 litres",
         "D": "7.29 litres"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2011_CH_q64.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q64",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     }
   ]
 }

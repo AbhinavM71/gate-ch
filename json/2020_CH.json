@@ -25,7 +25,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q1",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -49,7 +50,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q2",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -73,7 +75,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q3",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -97,7 +100,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q4",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -121,7 +125,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q5",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -145,7 +150,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q6",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -169,7 +175,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q7",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -193,7 +200,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q8",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -217,7 +225,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q9",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -241,7 +250,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q10",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -265,7 +275,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q11",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -289,7 +300,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q12",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -313,7 +325,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q13",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -337,7 +350,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q14",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -361,7 +375,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q15",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -385,7 +400,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q16",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -409,7 +425,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q17",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -433,7 +450,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q18",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -457,7 +475,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q19",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -481,7 +500,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q20",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -505,7 +525,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q21",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -529,7 +550,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q22",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -553,7 +575,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q23",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -577,7 +600,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q24",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -601,7 +625,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q25",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -625,7 +650,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q26",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -649,7 +675,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q27",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -673,7 +700,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q28",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -697,7 +725,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q29",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -721,7 +750,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q30",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -740,7 +770,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q31",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -759,7 +790,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q32",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -778,7 +810,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q33",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -797,7 +830,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q34",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -816,7 +850,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q35",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -840,7 +875,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q36",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -864,7 +900,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q37",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -888,7 +925,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q38",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -912,7 +950,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q39",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -936,7 +975,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q40",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -960,7 +1000,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q41",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -984,7 +1025,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q42",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1008,7 +1050,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q43",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1032,7 +1075,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q44",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1056,7 +1100,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q45",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1080,7 +1125,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q46",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1104,7 +1150,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q47",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1128,7 +1175,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q48",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1152,7 +1200,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q49",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1176,7 +1225,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q50",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1195,7 +1245,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q51",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1214,7 +1265,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q52",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1233,7 +1285,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q53",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1252,7 +1305,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q54",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1271,7 +1325,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q55",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1290,7 +1345,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q56",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1309,7 +1365,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q57",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1328,7 +1385,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q58",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1347,7 +1405,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q59",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1366,7 +1425,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q60",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1385,7 +1445,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q61",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1404,7 +1465,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q62",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1423,7 +1485,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q63",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1442,7 +1505,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q64",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1461,7 +1525,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q65",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

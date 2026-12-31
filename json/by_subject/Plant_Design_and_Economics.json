@@ -16,15 +16,17 @@
         "C": "21257",
         "D": "37600 In a double pipe heat exchanger the ID and OD of the inner pipe are 4cm and 5cm"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 65,
       "image": "images/2007_CH_q65.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q65",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Rate = 2/10 = 0.2; value = 40000*(0.8)^6 = Rs 10486.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -40,15 +42,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2008_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2008_CH_q18",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Payback period = (capital - scrap)/annual cash flow = 10/2 = 5 years.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -64,15 +68,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2008_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2008_CH_q19",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Capital rate of return ratio = net present value / maximum cumulative expenditure = NPV/MCE.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -88,15 +94,17 @@
         "C": "52,500",
         "D": "10,500"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 66,
       "image": "images/2008_CH_q66.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q66",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Capitalized cost=50000+(50000-10000)/(1.05^10-1)=1,13,604, i.e. about 1,13,600.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -112,15 +120,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2009_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q18",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Annualized cost = fixed cost x rate of return + operating cost = 10(0.15) + 2.0 = 3.5 lakhs.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -136,15 +146,17 @@
         "C": "1.64",
         "D": "2.05"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2009_CH_q45.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q45",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Double declining rate = 2/10 = 0.2; book value = 5(0.8)^5 = 1.64 lakhs.",
+      "answer_source": "worked"
     },
     {
       "paper": "2010_CH",
@@ -160,15 +172,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2010_CH_q49.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q49",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -184,15 +197,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2010_CH_q51.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q51",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -208,15 +222,17 @@
         "C": "0.527",
         "D": "0.887"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2011_CH_q45.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q45",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Straight line: (1 - 0.3)V/7 = 0.1V. Declining balance, year 2: f(1 - f)V. f(1 - f) = 0.1 gives f = 0.113 or 0.887; the minimum is 0.113.",
+      "answer_source": "worked"
     },
     {
       "paper": "2013_CH",
@@ -227,15 +243,16 @@
       "subject": "Plant Design and Economics",
       "question": "46 The purchase cost of a heat exchanger of 20 m' area was Rs. 500000 in 2006. What will be the Q.46 estimated cost (in Rs. to the nearest integer) of a similar heat exchanger of 50 m? area in the year 2013? Assume the six-tenths factor rule for scaling and the cost index for 2006 as 430.2. The projected cost index for the year 2013 is 512.6._",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1010000 to 1050000",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2013_CH_q46.webp",
       "neg_marks": 0,
       "id": "2013_CH_q46",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -246,15 +263,16 @@
       "subject": "Plant Design and Economics",
       "question": "A plant manufactures compressors at the rate of N units/day. The daily fixed charges are Rs. 20000 ad the variable cost per compressor is Rs. 500 + 0.2 Nl3. The selling price per compressor is Rs. 1000. The number of compressors to be manufactured, to the nearest integer, in order to maximize the daily profit is A reverse osmosis unit treats feed water (F) containing fluoride and its output consists of a permeate stream (P) and a reject stream (R). Let CF, Cp, and Cr denote the fluoride concentrations in the feed, permeate, and reject streams, respectively. Under steady state conditions, the volumetric flow rate of the reject is 60 % of the volumetric flow rate of the inlet stream, and Cp = 2 mg/L and Cp = 0.1 mg/L.",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "215 to 220",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2013_CH_q47.webp",
       "neg_marks": 0,
       "id": "2013_CH_q47",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2014_CH",
@@ -273,7 +291,8 @@
       "neg_marks": 0,
       "id": "2014_CH_q53",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -292,7 +311,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q64",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -316,7 +336,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q32",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -335,7 +356,8 @@
       "neg_marks": 0,
       "id": "2017_CH_q22",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -359,7 +381,8 @@
       "neg_marks": 0.67,
       "id": "2018_CH_q38",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2019_CH",
@@ -370,15 +393,16 @@
       "subject": "Plant Design and Economics",
       "question": ".54 Consider two competing equipment A and B. For a compound interest rate of 10% per Q.54 annum, in order for equipment B to be the economically cheaper option, its minimum life (in years) is (rounded off to the next higher integer). Equipment Capital Cost Yearly Operating Equipment Life (Rs) Cost (Rs) (Years) 80,000 A 20,000 4 15,000 1,60,000 ?",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "8 to 8",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2019_CH_q64.webp",
       "neg_marks": 0,
       "id": "2019_CH_q64",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -389,15 +413,16 @@
       "subject": "Plant Design and Economics",
       "question": "A taxi-car is bought for Rs 10 lakhs. Its salvage value is zero. The expected yearly income after paying all expenses and applicable taxes is Rs 3 lakhs. The compound interest rate is 9% per annum. The discounted payback period (in years), is (rounded off to the next higher integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "5 to 5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2019_CH_q65.webp",
       "neg_marks": 0,
       "id": "2019_CH_q65",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2020_CH",
@@ -421,7 +446,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q25",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -437,15 +463,16 @@
         "C": "Average selling price of the product",
         "D": "Gross annual sales Average selling price of the product"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2021_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q23",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -461,15 +488,16 @@
         "C": "equal to the amount obtained when using an effective interest rate of 27.18%",
         "D": "- .. GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2021_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q24",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -480,15 +508,16 @@
       "subject": "Plant Design and Economics",
       "question": "A company invests in a recovery unit to separate valuable metals from effluent streams. The total initial capital investment of this unit is Rs. 10 lakhs. The recovered metals are worth Rs. 4 lakhs per year. If the annual return on this investment is 15%, the annual operating costs should be _lakhs of rupees (correct to 1 decimal place). --- - - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "2.5 to 2.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2021_CH_q35.webp",
       "neg_marks": 0,
       "id": "2021_CH_q35",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -499,15 +528,16 @@
       "subject": "Plant Design and Economics",
       "question": "A compressor with a life of 10 years costs Rs 10 lakhs. Its yearly operating cost is Q.35 Rs 0.5 lakh. If the annual compound interest rate is 8%, the amount needed at present to fund perpetual operation of the compressor is Rs lakhs (rounded to first decimal place). Page 23 MAIE Graduate Aptitude Test in EngineeringIndian tnstiute of Technology Kharagpur",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "24.7 to 25.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2022_CH_q35.webp",
       "neg_marks": 0,
       "id": "2022_CH_q35",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -518,15 +548,16 @@
       "subject": "Plant Design and Economics",
       "question": "Information for a proposed greenfield project is provided in the table. The discounted cash flow for the fourth year is Rs crores (rounded off to one decimal place). Fixed capital investment (excluding land) Rs 250 crores Salvage value Rs 0 Yearly revenue from product sales Rs 120 crores Yearly manufacturing cost (excluding Rs 30 crores depreciation) 10% compounded annually Interest rate 30% Annual taxation rate Double declining balance* Depreciation method over seven years 2 years after project initiation Plant start-up *dx =3,BVk-1 ki years post start-uup d: Depreciation amount BV: Book value Page 37 ИНІС: Graduate Aptitude Test in Engineering ndan inthuts of Technoogy Khasegpur",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "52.0 to 54.0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2022_CH_q61.webp",
       "neg_marks": 0,
       "id": "2022_CH_q61",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -537,15 +568,16 @@
       "subject": "Plant Design and Economics",
       "question": "A design engineer needs to purchase a membrane module (M) for a plant. Details about the two available options, M1 and M2, are given in the table below. The overall plant has an expected life of 7 years. If the interest rate is 8 % per annum, compounded annually, the difference in the net present value (NPV) of these two options, in lakhs of rupees, is ______ (rounded off to one decimal place). M1 M2 Purchase cost (in lakhs of rupees) 10 5 Expected life (years) 5 3",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "-4.8 to -4.6 OR 4.6 to 4.8",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2023_CH_q63.webp",
       "neg_marks": 0,
       "id": "2023_CH_q63",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -556,15 +588,16 @@
       "subject": "Plant Design and Economics",
       "question": "The purchase cost of a new distillation column is Rs. 10 lakhs with an installation factor of 5.8. The cost of the capital is to be annualized over a period of 6 years at a fixed rate of interest of 5 % per annum, compounded annually. The annual cost (in lakhs of rupees) of the installed capital is _______ (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "11.0 to 11.8",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2023_CH_q64.webp",
       "neg_marks": 0,
       "id": "2023_CH_q64",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -575,15 +608,16 @@
       "subject": "Plant Design and Economics",
       "question": "Pumps 𝐴 and 𝐵 are being considered for purchase in a chemical plant. Cost details for these two pumps are given in the table below. The interest rate is 10 % per annum, compounded annually. For both the pumps to have the same capitalized cost, the salvage value (in Rs.) of pump B should be ______ (rounded off to the nearest integer). Item Pump 𝑨 Pump 𝑩 Installed cost (Rs.) 16000 32000 Uniform end of year maintenance (Rs.) 2400 1600 Salvage value (Rs.) 1000 ? Service life (year(s)) 1 2 END OF QUESTION PAPER",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "2080 to 2300",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2023_CH_q65.webp",
       "neg_marks": 0,
       "id": "2023_CH_q65",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -594,15 +628,16 @@
       "subject": "Plant Design and Economics",
       "question": "The capital cost of a distillation column is Rs. 90 lakhs. The cost is to be fully depreciated (salvage value is zero) using the double-declining balance method over 10 years. At the end of two years of continuous operation, the book-value of the column, in lakhs of rupees, rounded off to 1 decimal place, is _______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "57.5 to 57.7",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2024_CH_q35.webp",
       "neg_marks": 0,
       "id": "2024_CH_q35",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -618,15 +653,16 @@
         "C": "R, Q, P",
         "D": "Q, R, P"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2024_CH_q49.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q49",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -637,15 +673,16 @@
       "subject": "Plant Design and Economics",
       "question": "It is proposed to install thermal insulation in a residence to save on the summer-monsoon season air-conditioning costs. The estimated yearly saving is 20 thousand rupees. The cost of installation of the insulation is 150 thousand rupees. The life of the insulation is 12 years. For a compound interest rate of 9% per annum, the minimum salvage value of the insulation for which the proposal is competitive, is ____ thousand rupees (rounded off to nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "18 to 20",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2025_CH_q63.webp",
       "neg_marks": 0,
       "id": "2025_CH_q63",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

@@ -17,15 +17,17 @@
         "C": "- i+3j",
         "D": "-Î -3 } 1+i"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2009_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q1",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "grad(xy^3 - x^2) = (y^3 - 2x) i + 3xy^2 j; at (1,1) this is -i + 3j.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -41,15 +43,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2009_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q2",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "|1+i| = sqrt(2), so the modulus is sqrt(2)/sqrt(2) = 1.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -65,15 +69,17 @@
         "C": "rank of A < n",
         "D": "A is an identity matrix"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2009_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q3",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "A homogeneous system has a non-trivial solution only if A is singular, i.e. rank(A) < n.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -89,15 +95,17 @@
         "C": "BOTH water and air are tie components",
         "D": "There are NO tie components"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "medium",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2009_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q4",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "A tie component enters in one stream and leaves in only one. All air leaves in dry air and, since removal is complete, all water leaves in the water stream, so both are tie components.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -113,15 +121,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "medium",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2009_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q5",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Unknowns: ethane feed rate, 3 exit component flows and the extent of reaction = 5. Species balances = 3. Degrees of freedom = 5 - 3 = 2 (feed rate is not specified).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -137,15 +147,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 6,
       "image": "images/2009_CH_q6.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q6",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "For an ideal gas U depends only on T, so U1 = U2. At constant T, G2 - G1 = nRT ln(P2/P1) > 0, so G1 < G2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -161,15 +173,17 @@
         "C": "V 3/2",
         "D": "V 2"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 7,
       "image": "images/2009_CH_q7.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q7",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "In turbulent flow the inertial (Burke-Plummer) term of the Ergun equation dominates, so pressure drop varies as V^2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -185,15 +199,17 @@
         "C": "Re",
         "D": "Re"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2009_CH_q8.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q8",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "In the laminar regime power P is proportional to mu N^2 D^3, so Np = P/(rho N^3 D^5) varies as 1/Re.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -209,15 +225,17 @@
         "C": "significant thermal resistance within the object",
         "D": "significant temperature gradient within the object"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2009_CH_q9.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q9",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Bi = hL/k -> 0 means internal conduction resistance is negligible compared with surface convection, so the solid temperature is uniform.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -233,15 +251,17 @@
         "C": "conductive resistance to convective resistance",
         "D": "thermal diffusivity to kinematic viscosity"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2009_CH_q10.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q10",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Pr = Cp mu/k = nu/alpha = momentum diffusivity / thermal diffusivity.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -257,15 +277,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2009_CH_q11.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q11",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Penetration theory: k = 2 sqrt(D/(pi t)), so k varies as D^(1/2).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -281,15 +303,17 @@
         "C": "The concentration of the absorbed species increases in the exit liquid stream",
         "D": "The operating line does not shift"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2009_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q12",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Raising L/G steepens the absorber operating line, which moves away from the equilibrium curve (larger driving force, more dilute exit liquid).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -305,15 +329,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2009_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q13",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "The rate of formation of j per unit volume is r_j = (1/V) dN_j/dt; it equals dC_j/dt only at constant volume.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -329,15 +355,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2009_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q14",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "k = ln 2 / t_half = 0.693/0.5 min = 1.386 per min.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -353,15 +381,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2009_CH_q15.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q15",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Thiele modulus = L sqrt(k/De) for first order, i.e. the square root of (intrinsic reaction rate / diffusion rate).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -377,15 +407,17 @@
         "C": "Resistance temperature detector",
         "D": "Pyrometer"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2009_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q16",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Above 1800 C contact sensors (type J, thermistor, RTD) are unsuitable; a non-contact radiation pyrometer is used.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -401,15 +433,17 @@
         "C": "real, positive and unequal",
         "D": "complex conjugates The total fixed cost of a chemical plant is Rs. 10.0 lakhs; the internal rate of return is 15%, and th"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2009_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q17",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Underdamped means damping ratio < 1, so the discriminant is negative and the roots are complex conjugates.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -425,15 +459,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2009_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q18",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Annualized cost = fixed cost x rate of return + operating cost = 10(0.15) + 2.0 = 3.5 lakhs.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -449,15 +485,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2009_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q19",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Catalytic reforming dehydrogenates naphthenes and dehydrocyclizes paraffins to aromatics.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -473,15 +511,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2009_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q20",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Steam reforming of methane uses a supported nickel catalyst (Ni on alumina).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -497,15 +537,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2009_CH_q21.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q21",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Let u = x - pi/2; cos x = -sin u, so the ratio tends to -u/u^3 = -1/u^2, which goes to minus infinity from both sides.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -521,15 +563,17 @@
         "C": "C,e\" +C,e'x",
         "D": "C,es* +C,e'*"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2009_CH_q22.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q22",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Characteristic equation m^2 - m - 6 = (m - 3)(m + 2) = 0, so y = C1 e^(3x) + C2 e^(-2x).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -545,15 +589,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2009_CH_q23.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q23",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "The pole z = 4 lies inside |z| = 8 with residue 8 - 28 = -20; integral = 2 pi i(-20) = -40 pi i.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -569,15 +615,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2009_CH_q24.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q24",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Divergence = 2 - 2 + 5 = 5; volume = (4/3) pi 3^3 = 36 pi; integral = 180 pi.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -593,15 +641,17 @@
         "C": "2.0",
         "D": "2.1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2009_CH_q25.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q25",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "h = pi/4: integral = (pi/4)[0 + 0.7071 + 1 + 0.7071 + 0] = 1.896, about 1.9.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -617,15 +667,17 @@
         "C": "-- and",
         "D": "• and - 5 - 7 7 5"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2009_CH_q26.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q26",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Eigenvalues map as -2(lambda) + 3: for 5 gives -7, for -1 gives 5.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -641,15 +693,17 @@
         "C": "P(S/ R) =1",
         "D": "P(S / R) = 0"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2009_CH_q27.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q27",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "S = {1,3,5} is contained in R = {1,...,5}, so P(R/S) = 1 (P(S/R) = 3/5).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -665,15 +719,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2009_CH_q28.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q28",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Per kg feed: W = 0.75, effluent = 0.25 at 0.05/0.25 = 20% salt. Mixing point: 0.05 + 0.2R = 0.1(1 + R), so R = 0.5.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -689,15 +745,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2009_CH_q29.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q29",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Gibbs-Duhem: x1(2 - 2x1) + (1 - x1) d(ln g2)/dx1 = 0, so d(ln g2)/dx1 = -2x1 and ln g2 = -x1^2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -713,15 +771,17 @@
         "C": "8",
         "D": "16"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2009_CH_q30.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q30",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Laminar flow with the same head and length: Q varies as D^4, so D1/D2 = 16^(1/4) = 2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -737,15 +797,17 @@
         "C": "2x+3z",
         "D": "-2x-3z"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2009_CH_q31.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q31",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Continuity: 2 + 3 + dvz/dz = 0; with vz = 0 at z = 0, vz = -5z.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -761,15 +823,17 @@
         "C": "245.3",
         "D": "490.5"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2009_CH_q32.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q32",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Stokes law: mu = d^2 (rho_p - rho) g/(18 v) = (0.006^2)(1000)(9.81)/(18 x 1e-4) = 196.2 Pa.s.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -785,15 +849,17 @@
         "C": "2/3",
         "D": "3/4"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2009_CH_q33.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q33",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "F12 = 1; reciprocity F21 = A1/A2 = pi r^2/(2 pi r^2) = 1/2, so F22 = 1 - 1/2 = 1/2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -809,15 +875,17 @@
         "C": "1.085",
         "D": "1.25 For the composite wall shown below (Case I), the steady state interface temperature is 180 °C. If the"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2009_CH_q34.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q34",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Hot outlet = 160 - 4(20) = 80 C. LMTD co-current = (140 - 40)/ln 3.5 = 79.8; counter-current = (120 - 60)/ln 2 = 86.6. Area ratio = 86.6/79.8 = 1.085.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -833,15 +901,17 @@
         "C": "50%",
         "D": "70%"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2009_CH_q35.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q35",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Resistances are in the ratio P:Q = 320:160 = 2:1. Doubling P gives total 5 instead of 3, so the rate falls to 3/5, a 40% reduction.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -857,15 +927,17 @@
         "C": "9",
         "D": "27"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2009_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q36",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Steady state: flux x r^2 is constant, so flux at 9 cm = 27(3/9)^2 = 3 mol/cm2.s.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -881,15 +953,17 @@
         "C": "0.6",
         "D": "1.5"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2009_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q37",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "q = 0.6, so slope = q/(q - 1) = 0.6/(-0.4) = -1.5.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -905,15 +979,17 @@
         "C": "P-1, Q- 4, R-2, S-3",
         "D": "P-1, Q-2, R-4, S-3"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 38,
       "image": "images/2009_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q38",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Region 1 = equilibrium moisture, 3 = bound (up to 100% RH), 4 = unbound (beyond it), 2 = free (total minus equilibrium): P-1, Q-3, R-4, S-2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -929,15 +1005,17 @@
         "C": "600",
         "D": "700"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2009_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q39",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Adiabatic rise at full conversion = 4(120000)/(1200 x 2) = 200 K (kJ basis), so maximum feed temperature = 800 - 200 = 600 K.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -953,15 +1031,17 @@
         "C": "10.0",
         "D": "15.0 1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2009_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q40",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "E(t) is uniform between 5 and 10 min, so the mean residence time = (5 + 10)/2 = 7.5 min.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -977,15 +1057,17 @@
         "C": "é\" - 2e1/2",
         "D": "é' - e1/2"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2009_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q41",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "1/((2s+1)(s+1)) = 1/(s+1/2) - 1/(s+1), whose inverse is e^(-t/2) - e^(-t).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1001,15 +1083,17 @@
         "C": "25/3",
         "D": "20/3"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2009_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q42",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Routh limit: 19 x 8 = 12(1 + Kc), so Kc = 152/12 - 1 = 35/3.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1025,15 +1109,17 @@
         "C": "0.4",
         "D": "0.5 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2009_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q43",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Open-loop steady gain = 2 x 2 = 4; offset = 1/(1 + 4) = 0.2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1049,15 +1135,17 @@
         "C": "Option (C) — see figure",
         "D": "300 s+1 400 s+1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2009_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q44",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Linearize: dQo/dH = 3/(2 sqrt(36)) = 1/4. 100 dH/dt = Qi - H/4 gives H/Qi = 4/(400s + 1).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1073,15 +1161,17 @@
         "C": "1.64",
         "D": "2.05"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2009_CH_q45.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q45",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Double declining rate = 2/10 = 0.2; book value = 5(0.8)^5 = 1.64 lakhs.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1097,15 +1187,17 @@
         "C": "R",
         "D": "S"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2009_CH_q46.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q46",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Adjacent relative volatilities: 1/2 = 2, 2/3 = 1.2, 3/4 = 2.27. The hardest split (2/3) goes last and the easiest (3/4) first, which is scheme P.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1121,15 +1213,17 @@
         "C": "P-1, Q-3, R-4",
         "D": "P-4, Q-3, R-1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2009_CH_q47.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q47",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Centrifugal pump - volute, distillation column - tray, heat exchanger - baffle: P-4, Q-3, R-1.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1145,15 +1239,17 @@
         "C": "P-3, Q-4, R-2",
         "D": "P-2, Q-1, R-3"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2009_CH_q48.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q48",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Sodium carbonate - Solvay, ammonia - Haber, sulphuric acid - Contact: P-2, Q-1, R-4.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1169,15 +1265,17 @@
         "C": "P-3, Q-1, R-4",
         "D": "P-3, Q-2, R-4"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2009_CH_q49.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q49",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Ethylene from naphtha cracking, methanol from synthesis gas, phthalic anhydride from naphthalene oxidation: P-3, Q-2, R-4.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1193,15 +1291,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2009_CH_q51.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q51",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Closed system: gas work = Cv dT = 1.5(8.314)(300) = 3.74 kJ/mol; with 50% mechanical efficiency the work required = 3.74/0.5 = 7.48 kJ/mol.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1217,15 +1317,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2009_CH_q52.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q52",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "The mechanical loss is outside the gas, so the gas path is reversible adiabatic: P2/P1 = (T2/T1)^(Cp/R) = 2^(5/2) bar.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1241,15 +1343,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2009_CH_q53.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q53",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "k T'' = -S with dT/dx = 0 at x = 0 gives T = T0 + S(L^2 - x^2)/(2k), which is maximum at x = 0.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1265,15 +1369,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2009_CH_q54.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q54",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "All heat generated leaves at x = L (other side insulated): flux = S L.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1289,15 +1395,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2009_CH_q55.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q55",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Balance: 0.5 = 0.5y + 0.5x with y = 4x gives x = 0.2, y = 0.8.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1313,15 +1421,17 @@
         "C": "23.2",
         "D": "27.1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 57,
       "image": "images/2009_CH_q57.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q57",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Bernoulli from tip to A (both atmospheric): v^2 = 18^2 + 2(9.81)(21) = 736, so v = 27.1 m/s.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1337,15 +1447,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 58,
       "image": "images/2009_CH_q58.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q58",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "vB = 27.1(75/225)^2 = 3.01 m/s; P_B = 1000[(27.1^2 - 3.01^2)/2 + 9.81(0.5)] = 367.6 kPa.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1361,15 +1473,17 @@
         "C": "0.4 gmol",
         "D": "0.4 liter .min\" .min\" liter gmol"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 59,
       "image": "images/2009_CH_q59.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q59",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "CSTR: 5 = (8 - 4)/(k sqrt 4), so k = 0.4 with units (gmol/liter)^0.5 per min.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -1385,15 +1499,17 @@
         "C": "2.0",
         "D": "2.5 END OF THE QUESTION PAPER"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 60,
       "image": "images/2009_CH_q60.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q60",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "PFR with the same space time: 2(sqrt 4 - sqrt C) = 0.4(5) = 2, so sqrt C = 1 and C = 1.0 gmol/liter.",
+      "answer_source": "worked"
     }
   ]
 }

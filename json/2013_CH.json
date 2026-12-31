@@ -17,15 +17,16 @@
         "C": "13 and 12.5, respectively",
         "D": "12.5 and 18, respectively"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2013_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q1",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -36,15 +37,16 @@
       "subject": "Engineering Mathematics",
       "question": "For two rolls of a fair die, the probability of getting a 4 in the first roll and a number less than 4 in the second roll, up to 3 digits after the decimal point, is _",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.082 to 0.084",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2013_CH_q2.webp",
       "neg_marks": 0,
       "id": "2013_CH_q2",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -60,15 +62,16 @@
         "C": "Q and R only",
         "D": "P and S only"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2013_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q3",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -84,39 +87,36 @@
         "C": "ln 1        x x e C e",
         "D": "  ln 1 x e C   "
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2013_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q4",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 5,
       "page_no": 4,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Process Calculations and Thermodynamics",
       "question": "A gaseous system contains H2, I2, and HI, which participate in the gas-phase reaction Q.5 2HI≥H,+I At a state of reaction equilibrium, the number of thermodynamic degrees of freedom is",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2013_CH_q5.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2013_CH_q5",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -132,15 +132,16 @@
         "C": "(Q −W) is path-independent",
         "D": "(Q + W) is path-independent 2013 CHEMICAL ENGG. – CH"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 6,
       "image": "images/2013_CH_q6.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q6",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -156,15 +157,16 @@
         "C": "2 2 0, 0 p p v v      ",
         "D": "2 2 0, 0 p p v v      "
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 7,
       "image": "images/2013_CH_q7.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q7",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -180,39 +182,36 @@
         "C": "m3 Pa-1",
         "D": "m-3 Pa-1"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2013_CH_q8.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q8",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 9,
       "page_no": 5,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Process Calculations and Thermodynamics",
       "question": "An open tank contains two immiscible liquids of densities (800 kg/m? and 1000 kg/m') as shown in Q.9 e figure. If g = 10 m/s?, under static conditions, the gauge pressure at the bottom of the tank in Pa is Air p2=800 kg/m3 2m p,=1000 kg/m3 1 m",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "26000",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2013_CH_q9.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2013_CH_q9",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -228,15 +227,16 @@
         "C": "pseudoplastic",
         "D": "thixotropic"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2013_CH_q10.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q10",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -252,15 +252,16 @@
         "C": "0 V t              ",
         "D": "  0 V t         2013 CHEMICAL ENGG. – CH"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2013_CH_q11.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q11",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -276,15 +277,16 @@
         "C": "    1 1 2 1 r R R R R   ",
         "D": "    1 2 2 1 r R R R R    R1 R2 r W R1 ≤ r ≤ R2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2013_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q12",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -300,15 +302,16 @@
         "C": "16 Re",
         "D": "24 Re"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2013_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q13",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -324,39 +327,36 @@
         "C": "the clear opening is unchanged",
         "D": "the wire diameter increases"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2013_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q14",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 15,
       "page_no": 6,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Taking the acceleration due to gravity to be 10 m/s, the separation factor of a cyclone 0.5 m in diameter and having a tangential velocity of 20 m/s near the wall is",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "160",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2013_CH_q15.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2013_CH_q15",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -372,15 +372,16 @@
         "C": "actual exit temperature attained by the hot fluid minimum exit temperature attainable by the hot fluid",
         "D": "actual heat transfer rate maximum possible heat transfer rate from hot fluid to cold fluid"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2013_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q16",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -396,15 +397,16 @@
         "C": "Q, R, P, S",
         "D": "P, S, R, Q"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2013_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q17",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -415,15 +417,16 @@
       "subject": "Heat Transfer",
       "question": "A hole of area 1 cm' is opened on the surface of a large spherical cavity whose inside temperature is maintained at 727 °C. The value of Stefan-Boltzmann constant is 5.67x108 W/m'-K*. Assuming black body radiation, the rate at which the energy is emitted (in W) by the cavity through the hole, up to 3 digits after the decimal point, is _",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "5.6 to 5.8",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2013_CH_q18.webp",
       "neg_marks": 0,
       "id": "2013_CH_q18",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -439,15 +442,16 @@
         "C": "have the same rate of absorption of the solute from the gas stream",
         "D": "have a lower height of transfer unit"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2013_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q19",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -463,15 +467,16 @@
         "C": "free moisture content",
         "D": "equilibrium moisture content 2013 CHEMICAL ENGG. – CH"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2013_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q20",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -482,63 +487,56 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The exit age distribution for a reactor is given by E(t) = S(t -4), where t is in seconds. A first order Q.21 liquid phase reaction (k = 0.25 s') is carried out in this reactor under steady state and isothermal conditions. The mean conversion of the reactant at the exit of the reactor, up to 2 digits after the decimal point, is",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.62 to 0.64",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2013_CH_q21.webp",
       "neg_marks": 0,
       "id": "2013_CH_q21",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 22,
       "page_no": 8,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Chemical Reaction Engineering",
       "question": "An isothermal liquid phase zero order reaction A → B (k = 0.5 mol/m'-s) is carried out in a batch Q.22 reactor. The initial concentration of A is 2 mol/m?. At 3 seconds from the start of the reaction, the concentration of A in mol/m' is",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "0.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2013_CH_q22.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2013_CH_q22",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 23,
       "page_no": 8,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Chemical Reaction Engineering",
       "question": "2.23 The overall rates of an isothermal catalytic reaction using spherical catalyst particles of diameters Q.23 1 mm and 2 mm are rxı and ra2 (in mol (kg-catalyst)' hi'), respectively. The other physical properties of the catalyst particles are identical. If pore diffusion resistance is very high, the ratio TA2/TAI iS",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "0.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2013_CH_q23.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2013_CH_q23",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -554,15 +552,16 @@
         "C": "increase the overall conversion by providing inter-stage cooling",
         "D": "decrease the overall conversion by removing sulphur trioxide between stages"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2013_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q24",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -578,39 +577,36 @@
         "C": "P-3, Q-4, R-1, S-2",
         "D": "P-4, Q-3, R-2, S-1"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2013_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q25",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 26,
       "page_no": 8,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Engineering Mathematics",
       "question": "For the function 1 f (z) =. (2-z)(z+2) the residue at z = 2 is",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "-0.25",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2013_CH_q26.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2013_CH_q26",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -626,15 +622,16 @@
         "C": "  2 1 1 x ",
         "D": "3 1 3 x "
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2013_CH_q27.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q27",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -650,15 +647,16 @@
         "C": "0.5x xe",
         "D": "0.5x xe "
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2013_CH_q28.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q28",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -669,15 +667,16 @@
       "subject": "Engineering Mathematics",
       "question": "The value of the integral J0.5e-xdx evaluated by Simpson's rule using 4 subintervals (up to 3 digits after the decimal point) is _",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.38 to 0.39",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2013_CH_q29.webp",
       "neg_marks": 0,
       "id": "2013_CH_q29",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -693,15 +692,16 @@
         "C": "ΔSE = 2, ΔSF < -2",
         "D": "ΔSE = 2, ΔSF > -2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2013_CH_q30.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q30",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -712,39 +712,36 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "A binary liquid mixture is in equilibrium with its vapor at a temperature T = 300 K. The liquid mole fraction x, of species 1 is 0.4 and the molar excess Gibbs free energy is 200 J/mol. The value of the universal gas constant is 8.314 J/mol-K, and yi denotes the liquid-phase activity coefficient of species i. If In(yı) = 0.09, then the value of In(y2), up to 2 digits after the decimal point, is",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.06 to 0.08",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2013_CH_q31.webp",
       "neg_marks": 0,
       "id": "2013_CH_q31",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 32,
       "page_no": 10,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Water (density 1000 kg/m') is flowing through a nozzle, as shown below and exiting to the Q.32 atmosphere. The relationship between the diameters of the nozzle at locations 1 and 2 is D, = 4 Dz. The average velocity of the stream at location 2 is 16 m/s and the frictional loss between location 1 and location 2 is 10000 Pa. Assuming steady state and turbulent flow, the gauge pressure in Pa, at location 1 is Exiting to the atmosphere → Vz = 16 m/s i1",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "137500",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2013_CH_q32.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2013_CH_q32",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -760,15 +757,16 @@
         "C": "the very fine crystals will be carried upward and the coarse crystals will settle",
         "D": "the coarse crystals will be carried upward and the very fine crystals will settle"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2013_CH_q33.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q33",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -779,15 +777,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "100 ton/h of a rock feed, of which 80% passed through a mesh size of 2.54 mm, were reduced in size such that 80% of the crushed product passed through a mesh size of 1.27 mm. The power consumption was 100 kW. If 100 ton/h of the same material is similarly crushed from a mesh size of 5.08 mm to a mesh size of 2.54 mm, the power consumption (in kW, to the nearest integer) using Bond's law, is",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "69 to 72",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2013_CH_q34.webp",
       "neg_marks": 0,
       "id": "2013_CH_q34",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -798,15 +797,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Calculate the heat required (in kJ, up to 1 digit after the decimal point) to raise the temperature of Q.35 1 mole of a solid material from 100 °C to 1000 °C. The specific heat (Cp) of the material (in J/mol-K) is expressed as Cp = 20 + 0.005T, where T is in K. Assume no phase change. _",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "21 to 22",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2013_CH_q35.webp",
       "neg_marks": 0,
       "id": "2013_CH_q35",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -822,15 +822,16 @@
         "C": "40",
         "D": "indeterminate 2013 CHEMICAL ENGG. – CH"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2013_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q36",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -841,15 +842,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "The vapor-liquid equilibrium curve of a binary mixture A-B, may be approximated by a linear equation over a narrow range of liquid mole fractions ( 0.2 < *4 < 0.3) as follows YA=1.325xA + 0.121 Here y is the mole fraction of A in the vapor. 100 moles of a feed (xA,F = 0.28) is batch distilled to a final residue (*A.W = 0.2). Using the Rayleigh equation, the number of moles of the residue left behind in the distillation unit, up to 2 digits after the decimal point, is _",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "66 to 67",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2013_CH_q37.webp",
       "neg_marks": 0,
       "id": "2013_CH_q37",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -865,15 +867,16 @@
         "C": "1             N NE mS",
         "D": "1             N mE NS"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 38,
       "image": "images/2013_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q38",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -884,39 +887,36 @@
       "subject": "Mass Transfer",
       "question": "A study was conducted in which water was pumped through cylindrical pipes made of a sparingly soluble solid. For a given pipe and certain flow conditions, the mass transfer coefficient k, has been calculated as 1 mm/s using the correlation Sh = 0.025 Re0° ScM33 If the velocity of the fluid and the diameter of the pipe are both doubled, what is the new value of kc in mm/s, up to 2 digits after the decimal point?",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1.14 to 1.16",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2013_CH_q39.webp",
       "neg_marks": 0,
       "id": "2013_CH_q39",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 40,
       "page_no": 12,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Process Calculations and Thermodynamics",
       "question": "0 The gas phase decomposition of azomethane to give ethane and nitrogen takes place according to Q.40 the following sequence of elementary reactions. K1 (CH3)2N2 +(CH3)2N2 (CH3)2N2 + [(CH3)2N2l* KCH,)N*+ (CH.).N,3 (CH.,).N2 + (CH.).N2 [(CH3)2N2]* → C2H6 + N2 Using the pseudo-steady-state-approximation for |(CHz)2N,l*, the order with respect to azomethane in the rate expression for the formation of ethane, in the limit of high concentrations of azomethane,",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2013_CH_q40.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2013_CH_q40",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -927,15 +927,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "A first order liquid phase reaction is carried out isothermally at a steady state in a CSTR and 90% conversion is attained. With the same inlet conditions and for the same overall conversion, if the CSTR is replaced by two smaller and identical isothermal CSTRs in series, the % reduction in total volume, to the nearest integer, is",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "51 to 53",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2013_CH_q41.webp",
       "neg_marks": 0,
       "id": "2013_CH_q41",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -951,15 +952,16 @@
         "C": "P-1, Q-3, R-2, S-4",
         "D": "P-3, Q-4, R-2, S-1"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2013_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q42",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -975,15 +977,16 @@
         "C": "Q and R only",
         "D": "P and S only"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2013_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q43",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -999,15 +1002,16 @@
         "C": "2 1 0.021 0.1176 1 s s  ",
         "D": "2 1 0.1176 0.021 1 s s   2013 CHEMICAL ENGG. – CH"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2013_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q44",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1018,15 +1022,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "A control valve, with a turndown ratio of 50, follows equal percentage characteristics. The flow rate of a liquid through the valve at 40% stem position is 1 m'/h. What will be the flow rate in m/h at 50% stem position, if the pressure drop across the valve remains unchanged? (Up to 2 digits after the decimal point.)",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1.47 to 1.49",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2013_CH_q45.webp",
       "neg_marks": 0,
       "id": "2013_CH_q45",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1037,15 +1042,16 @@
       "subject": "Plant Design and Economics",
       "question": "46 The purchase cost of a heat exchanger of 20 m' area was Rs. 500000 in 2006. What will be the Q.46 estimated cost (in Rs. to the nearest integer) of a similar heat exchanger of 50 m? area in the year 2013? Assume the six-tenths factor rule for scaling and the cost index for 2006 as 430.2. The projected cost index for the year 2013 is 512.6._",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1010000 to 1050000",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2013_CH_q46.webp",
       "neg_marks": 0,
       "id": "2013_CH_q46",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1056,15 +1062,16 @@
       "subject": "Plant Design and Economics",
       "question": "A plant manufactures compressors at the rate of N units/day. The daily fixed charges are Rs. 20000 ad the variable cost per compressor is Rs. 500 + 0.2 Nl3. The selling price per compressor is Rs. 1000. The number of compressors to be manufactured, to the nearest integer, in order to maximize the daily profit is A reverse osmosis unit treats feed water (F) containing fluoride and its output consists of a permeate stream (P) and a reject stream (R). Let CF, Cp, and Cr denote the fluoride concentrations in the feed, permeate, and reject streams, respectively. Under steady state conditions, the volumetric flow rate of the reject is 60 % of the volumetric flow rate of the inlet stream, and Cp = 2 mg/L and Cp = 0.1 mg/L.",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "215 to 220",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2013_CH_q47.webp",
       "neg_marks": 0,
       "id": "2013_CH_q47",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1075,15 +1082,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "The value of CR in mg/L, up to one digit after the decimal point, is _________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "3.2 to 3.4",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2013_CH_q48.webp",
       "neg_marks": 0,
       "id": "2013_CH_q48",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1094,15 +1102,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "A fraction f of the feed is bypassed and mixed with the permeate to obtain treated water having a fluoride concentration of 1 mg/L. Here also the flow rate of the reject stream is 60% of the flow rate entering the reverse osmosis unit (after the bypass). The value of f, up to 2 digits after the decimal point, is Liquid reactant A decomposes as follows \"R =K,C3 k1 = 0.5 m/mol-s A > R kz=15 rs =kzCA A → S An aqueous feed of composition Cso = 30 mol/m?, CRo = 2 mol/m, and Cso= 1 mol/m\" enters a CSTR in ich the above reactions occur. Assume isothermal and steady state conditions.",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.25 to 0.27",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2013_CH_q49.webp",
       "neg_marks": 0,
       "id": "2013_CH_q49",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1113,15 +1122,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "If the conversion of A is 80 %, the concentration of R in the exit stream in mol/m\", to the nearest integer, is CH 2013 CHEMICAL ENGG.- CH",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "20",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2013_CH_q50.webp",
       "neg_marks": 0,
       "id": "2013_CH_q50",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1132,15 +1142,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "What is the % conversion of A, to the nearest integer, so that the concentration of S in the exit stream is 11.8 mol/m?? The vapor liquid equilibrium relation for an ideal binary system is given by dABXA УÀ= 1+ (aAB - 1)XA Here Xa and yÃ are the mole fractions of species A in the liquid and vapor, respectively. The relative volatility (aдв) is greater than unity.",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "90",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2013_CH_q51.webp",
       "neg_marks": 0,
       "id": "2013_CH_q51",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1156,15 +1167,16 @@
         "C": "଴.ହ (ඥఈಲಳାଵ)",
         "D": "଴.଻ହ (ඥఈಲಳାଵ)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2013_CH_q52.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q52",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1180,15 +1192,16 @@
         "C": "0.67",
         "D": "0.74 Statement for Linked Answer Questions 54 and 55: Consider the following transfer function    4 5 2 1 p G s s   (Note: The unit of the process time constant is in seconds.)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2013_CH_q53.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q53",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1204,15 +1217,16 @@
         "C": "0.5",
         "D": "0.05"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2013_CH_q54.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q54",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1228,15 +1242,16 @@
         "C": "4 and 1.25, respectively",
         "D": " and 1.25, respectively 2013 CHEMICAL ENGG. – CH General Aptitude (GA) Questions Q. 56 – Q. 60 carry one mark each."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2013_CH_q55.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q55",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1252,15 +1267,16 @@
         "C": "ଷ ଵଵ≤ ௑ ௒≤଼ହ",
         "D": "ଷ ହ≤ ௑ ௒≤଼ଵଵ"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2013_CH_q56.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q56",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1276,15 +1292,16 @@
         "C": "want",
         "D": "was wanting"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2013_CH_q57.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q57",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1300,15 +1317,16 @@
         "C": "he displayed modesty in his interactions.",
         "D": "he was a fine human being."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2013_CH_q58.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q58",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1324,15 +1342,16 @@
         "C": "III",
         "D": "IV"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2013_CH_q59.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q59",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1348,15 +1367,16 @@
         "C": "sea: beach",
         "D": "music: instrument"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2013_CH_q60.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q60",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1372,15 +1392,16 @@
         "C": "(1/2, 3/2)",
         "D": "(1, 3) 2013 CHEMICAL ENGG. – CH"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2013_CH_q61.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q61",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1396,15 +1417,16 @@
         "C": "0.5",
         "D": "0.4"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2013_CH_q62.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q62",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1420,15 +1442,16 @@
         "C": "England and France",
         "D": "Japan and Australia"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2013_CH_q63.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q63",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1444,15 +1467,16 @@
         "C": "-42",
         "D": "42"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2013_CH_q64.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q64",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1468,15 +1492,16 @@
         "C": "Some researchers are scientists",
         "D": "No conclusion follows"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2013_CH_q65.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q65",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     }
   ]
 }

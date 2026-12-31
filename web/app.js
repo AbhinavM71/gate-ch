@@ -288,7 +288,7 @@ function populateDropdowns() {
     ["UNSOLVED", "Unsolved"],
     ["SOLVED", "Practiced / Solved"],
     ["BOOKMARKED", "Bookmarked Only"],
-    ["HAS_ANSWER", "Has Official Key"],
+    ["HAS_ANSWER", "Has Answer"],
   ]
     .map(([v, t]) => `<div class="custom-select-option" role="option" data-value="${v}">${t}</div>`)
     .join("");
@@ -507,7 +507,7 @@ function renderPapersGrid() {
           <div class="paper-title">${escapeHtml(p.paper)}</div>
           <div class="paper-meta">
             <span>${p.total_questions} Questions</span>
-            <span>${p.has_answers > 0 ? `<span class="badge badge-green">${p.has_answers} Keys</span>` : '<span class="badge">Self-check</span>'}</span>
+            <span>${p.has_answers > 0 ? `<span class="badge badge-green">${p.has_answers} Answers</span>` : '<span class="badge">Self-check</span>'}</span>
           </div>
         </div>
         <button class="btn btn-sm btn-primary" onclick="startPaperMock('${p.id}')">Start Mock (180m)</button>
@@ -538,7 +538,7 @@ function startCustomMock() {
     if (subj !== "ALL" && q.subject !== subj) return false;
     if (yrMode === "RECENT5" && (q.year || 0) < 2022) return false;
     if (yrMode === "RECENT10" && (q.year || 0) < 2017) return false;
-    if (yrMode === "WITH_KEYS" && !q.answer) return false;
+    if (yrMode === "WITH_KEYS" && (!q.answer || q.answer_source === "worked")) return false;
     return true;
   });
 
@@ -629,6 +629,21 @@ function renderBankPage() {
   listEl.innerHTML = slice.map((q) => renderQuestionCardHtml(q, null)).join("");
 }
 
+function isMarksToAll(answer) {
+  return /^(mta|marks to all)$/i.test(String(answer || "").trim());
+}
+
+function answerLabel(q) {
+  if (q.answer_source === "worked") return "Worked Answer (not official)";
+  if (q.answer_source === "published_copy") return "Answer (published key copy)";
+  return q.answer ? "Official Answer" : "Answer";
+}
+
+function answerText(q) {
+  if (isMarksToAll(q.answer)) return "Marks to all";
+  return q.answer || "Not available yet";
+}
+
 function renderQuestionCardHtml(q, examResp) {
   const isBm = state.activity.bookmarks.includes(q.id);
   const prac = state.activity.practice[q.id] || {};
@@ -653,7 +668,7 @@ function renderQuestionCardHtml(q, examResp) {
             const ansTokens = String(q.answer)
               .split(/\s+OR\s+|\/|[,;]/i)
               .map((s) => s.trim().toUpperCase());
-            if (ansTokens.includes(k.toUpperCase())) cls += " correct";
+            if (isMarksToAll(q.answer) ? isSel : ansTokens.includes(k.toUpperCase())) cls += " correct";
             else if (isSel) cls += " wrong";
           }
           const clickAttr = examResp ? "" : `onclick="selectBankOption('${q.id}', '${k}')"`;
@@ -672,7 +687,7 @@ function renderQuestionCardHtml(q, examResp) {
     const grade = gradeQuestion(q, examResp.value);
     if (grade.status === "CORRECT") statusBadge = `<span class="badge badge-green">Correct (+${grade.score})</span>`;
     else if (grade.status === "WRONG") statusBadge = `<span class="badge badge-red">Incorrect (${grade.score})</span>`;
-    else if (grade.status === "UNGRADED") statusBadge = `<span class="badge badge-amber">No Official Key</span>`;
+    else if (grade.status === "UNGRADED") statusBadge = `<span class="badge badge-amber">No Answer Available</span>`;
     else statusBadge = `<span class="badge">Unattempted (0)</span>`;
   }
 
@@ -683,8 +698,8 @@ function renderQuestionCardHtml(q, examResp) {
     showAnswerNow
       ? `<div class="q-answer-box">
           ${examResp ? `<div><strong>Your Response:</strong> ${escapeHtml(userAns || "Not Attempted")}</div>` : ""}
-          <div><strong>Official Answer:</strong> ${escapeHtml(q.answer || "Not included in PDF (check image / standard key)")}</div>
-          ${q.explanation ? `<div style="margin-top:4px;"><strong>Explanation:</strong> ${escapeHtml(q.explanation)}</div>` : ""}
+          <div><strong>${answerLabel(q)}:</strong> ${escapeHtml(answerText(q))}</div>
+          ${q.explanation ? `<div style="margin-top:4px;"><strong>Working:</strong> ${escapeHtml(q.explanation)}</div>` : ""}
         </div>`
       : "";
 
@@ -1084,7 +1099,7 @@ function gradeQuestion(q, userVal) {
   const ansStr = String(q.answer).trim();
   const uStr = String(userVal).trim();
 
-  if (ansStr.toLowerCase().includes("marks to all")) {
+  if (isMarksToAll(ansStr)) {
     return { status: "CORRECT", score: q.marks };
   }
 

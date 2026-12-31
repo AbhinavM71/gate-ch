@@ -16,15 +16,17 @@
         "C": "4",
         "D": "does not exist"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2007_CH_q21.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q21",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "z*zbar = x^2 + y^2. Cauchy-Riemann requires 2x = 0 and 2y = 0, so it is differentiable only at z = 0; the derivative at 2+i does not exist.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -40,15 +42,17 @@
         "C": "r ≤3",
         "D": "r=3"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "medium",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2007_CH_q22.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q22",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "det A = -8 - 16 + 24 = 0 and rank A = 2, so AB = 0 with B non-zero gives rank B <= 1, i.e. r < 3. The paper prints B = 0 (probably meant B not equal to 0); r < 3 holds either way and is the tightest true option.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -64,15 +68,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2007_CH_q23.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q23",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Linear ODE y' + (x - 1/x)y = 2x^2, integrating factor e^(x^2/2)/x. Then y e^(x^2/2)/x = 2e^(x^2/2) + c, so y = 2x + c x e^(-x^2/2).",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -88,15 +94,17 @@
         "C": "1/2",
         "D": "n/2 CH- 6/36"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2007_CH_q25.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q25",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Green's theorem: double integral of n(x^(n-1) y + x y^(n-1)) over 0<y<x<1 = n/(2(n+2)) + 1/(n+2) = 1/2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -112,15 +120,17 @@
         "C": "y +* = c,",
         "D": "y° -* = c,"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2007_CH_q26.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q26",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "For xy = c, dy/dx = -y/x; the orthogonal family has dy/dx = x/y, giving y^2 - x^2 = c1.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -136,15 +146,17 @@
         "C": "105 um, 11 um\"",
         "D": "109.39 um, 33.83 um?"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2007_CH_q28.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q28",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Mean = 600 ln(1.2) = 109.39. E[x^2] = 600*20 = 12000, variance = 12000 - 109.39^2 = 33.8 (using the rounded mean; 33.2 unrounded).",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -160,15 +172,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2008_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2008_CH_q1",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "1/x^2 gives d(y/x), 1/y^2 gives -d(x/y), 1/(xy) gives d ln(y/x), all exact.\n1/(x+y): d/dx[x/(x+y)] = y/(x+y)^2 but d/dy[-y/(x+y)] = -x/(x+y)^2, not equal, so not an integrating factor.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -184,15 +198,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2008_CH_q21.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q21",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Bernoulli equation with n = 3: u = y^(1-n) = y^-2.\nThen du/dx - 2B u = 2A, which is linear.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -208,15 +224,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2008_CH_q22.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q22",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "L{t f(t)} = -dF/ds with F = 1/(s^2+1), giving 2s/(s^2+1)^2.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -232,15 +250,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2008_CH_q23.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q23",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Divergence theorem: div(x i + y j) = 2, so the integral = 2 x volume = 2a^3.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -256,15 +276,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2008_CH_q24.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q24",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "cos x is even with derivatives 1, 0, -1, 0, 1... at 0: 1 - x^2/2! + x^4/4! - x^6/6!.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -280,15 +302,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2008_CH_q25.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q25",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Eigenvalues of A: (1-L)^2 = 4, L = 3, -1. Eigenvalues of A^3 are the cubes: 27, -1.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -304,15 +328,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2008_CH_q26.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q26",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "i/z = i(x - iy)/(x^2+y^2) = (y + ix)/(x^2+y^2), whose real part is y/(x^2+y^2).\n1/(iz) = -i/z has the opposite sign.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -328,15 +354,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2008_CH_q27.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q27",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "f'' is proportional to [(x-mu)^2/sigma^2 - 1] f = 0, so x = mu + sigma and mu - sigma.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -352,15 +380,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2008_CH_q28.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q28",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "h = pi/16; I = (h/3)[f0 + 4f1 + 2f2 + 4f3 + f4] with f = sin x/cos^3 x, f4 = 2.\nI = 0.5016 (exact value 0.5).",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -376,15 +406,17 @@
         "C": "1.000",
         "D": "1.100"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2008_CH_q29.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q29",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "y1 = y0 + h(x0^2 y0 - 1.2 y0) = 1 + 0.1(0 - 1.2) = 0.880.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -400,15 +432,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2008_CH_q30.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q30",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "First moment about the origin = mean = sum of r P(r) = m.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -424,15 +458,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2009_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q2",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "|1+i| = sqrt(2), so the modulus is sqrt(2)/sqrt(2) = 1.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -448,15 +484,17 @@
         "C": "rank of A < n",
         "D": "A is an identity matrix"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2009_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q3",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "A homogeneous system has a non-trivial solution only if A is singular, i.e. rank(A) < n.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -472,15 +510,17 @@
         "C": "C,e\" +C,e'x",
         "D": "C,es* +C,e'*"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2009_CH_q22.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q22",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Characteristic equation m^2 - m - 6 = (m - 3)(m + 2) = 0, so y = C1 e^(3x) + C2 e^(-2x).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -496,15 +536,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2009_CH_q23.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q23",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "The pole z = 4 lies inside |z| = 8 with residue 8 - 28 = -20; integral = 2 pi i(-20) = -40 pi i.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -520,15 +562,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2009_CH_q24.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q24",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Divergence = 2 - 2 + 5 = 5; volume = (4/3) pi 3^3 = 36 pi; integral = 180 pi.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -544,15 +588,17 @@
         "C": "2.0",
         "D": "2.1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2009_CH_q25.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q25",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "h = pi/4: integral = (pi/4)[0 + 0.7071 + 1 + 0.7071 + 0] = 1.896, about 1.9.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -568,15 +614,17 @@
         "C": "-- and",
         "D": "• and - 5 - 7 7 5"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2009_CH_q26.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q26",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Eigenvalues map as -2(lambda) + 3: for 5 gives -7, for -1 gives 5.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -592,15 +640,17 @@
         "C": "P(S/ R) =1",
         "D": "P(S / R) = 0"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2009_CH_q27.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q27",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "S = {1,3,5} is contained in R = {1,...,5}, so P(R/S) = 1 (P(S/R) = 3/5).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -616,15 +666,17 @@
         "C": "2x+3z",
         "D": "-2x-3z"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2009_CH_q31.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q31",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Continuity: 2 + 3 + dvz/dz = 0; with vz = 0 at z = 0, vz = -5z.",
+      "answer_source": "worked"
     },
     {
       "paper": "2010_CH",
@@ -640,15 +692,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2010_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q19",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -664,15 +717,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2010_CH_q27.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q27",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -688,15 +742,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2010_CH_q28.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q28",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -712,15 +767,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2010_CH_q29.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q29",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -736,15 +792,16 @@
         "C": "To ensure a smaller difference between maximum and minimum signal",
         "D": "To ensure compatibility with other instruments"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2011_CH_q8.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q8",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -760,15 +817,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2011_CH_q10.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q10",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -784,15 +842,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2011_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q12",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -808,15 +867,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2011_CH_q27.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q27",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2012_CH",
@@ -840,7 +900,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q2",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -864,7 +925,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q3",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -888,7 +950,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q5",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -912,7 +975,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q27",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -936,7 +1000,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q29",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2013_CH",
@@ -947,15 +1012,16 @@
       "subject": "Engineering Mathematics",
       "question": "For two rolls of a fair die, the probability of getting a 4 in the first roll and a number less than 4 in the second roll, up to 3 digits after the decimal point, is _",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.082 to 0.084",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2013_CH_q2.webp",
       "neg_marks": 0,
       "id": "2013_CH_q2",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -971,39 +1037,36 @@
         "C": "Q and R only",
         "D": "P and S only"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2013_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2013_CH_q3",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
       "question_no": 26,
       "page_no": 8,
       "marks": 2,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Engineering Mathematics",
       "question": "For the function 1 f (z) =. (2-z)(z+2) the residue at z = 2 is",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "low",
+      "options": null,
+      "answer": "-0.25",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2013_CH_q26.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2013_CH_q26",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1019,15 +1082,16 @@
         "C": "  2 1 1 x ",
         "D": "3 1 3 x "
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2013_CH_q27.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q27",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1043,15 +1107,16 @@
         "C": "0.5x xe",
         "D": "0.5x xe "
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2013_CH_q28.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q28",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -1062,15 +1127,16 @@
       "subject": "Engineering Mathematics",
       "question": "The value of the integral J0.5e-xdx evaluated by Simpson's rule using 4 subintervals (up to 3 digits after the decimal point) is _",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.38 to 0.39",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2013_CH_q29.webp",
       "neg_marks": 0,
       "id": "2013_CH_q29",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2014_CH",
@@ -1094,7 +1160,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q11",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1118,7 +1185,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q13",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1142,7 +1210,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q14",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1166,7 +1235,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q19",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1185,7 +1255,8 @@
       "neg_marks": 0,
       "id": "2014_CH_q36",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1209,7 +1280,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q37",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1233,7 +1305,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q38",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1257,7 +1330,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q39",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -1276,7 +1350,8 @@
       "neg_marks": 0,
       "id": "2014_CH_q40",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1295,7 +1370,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q12",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1311,15 +1387,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2015_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q13",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1335,15 +1412,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2015_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q14",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1362,7 +1440,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q37",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1378,15 +1457,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2015_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2015_CH_q38",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -1405,7 +1485,8 @@
       "neg_marks": 0,
       "id": "2015_CH_q39",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1429,7 +1510,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q13",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1448,7 +1530,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q36",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1472,7 +1555,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q37",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1491,7 +1575,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q40",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1515,7 +1600,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q4",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1539,7 +1625,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q5",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1563,7 +1650,8 @@
       "neg_marks": 0.67,
       "id": "2017_CH_q28",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1582,7 +1670,8 @@
       "neg_marks": 0,
       "id": "2017_CH_q29",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1606,7 +1695,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q12",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1630,7 +1720,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q13",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1654,7 +1745,8 @@
       "neg_marks": 0.67,
       "id": "2018_CH_q41",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1673,7 +1765,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q57",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1684,7 +1777,7 @@
       "subject": "Engineering Mathematics",
       "question": "The volume of liquid filled in a spherical storage tank of radius R is computed from height of liquid, h, in the outside tube (neglecting the volume of liquid in the outside tube) as V=тh(3R-h) R h The estimate of liquid height (in m) to store V = 30 m' of water in R = 3 m tank, after performing ONE iteration of Secant method, using 1 m and 3 m as two initial guesses of (rounded off to second decimal place). liquid height is",
       "options": null,
-      "answer": "1.80  to 2.00",
+      "answer": "1.80 to 2.00",
       "confidence": "high",
       "section": "CH",
       "section_qno": 49,
@@ -1692,7 +1785,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q59",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2019_CH",
@@ -1708,15 +1802,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2019_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q36",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1732,15 +1827,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2019_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q37",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1751,15 +1847,16 @@
       "subject": "Engineering Mathematics",
       "question": "Two unbiased dice are thrown. Each dice can show any number between 1 and 6. The probability that the sum of the outcomes of the two dice is divisible by 4 is (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.24 to 0.26",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2019_CH_q45.webp",
       "neg_marks": 0,
       "id": "2019_CH_q45",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1770,15 +1867,16 @@
       "subject": "Engineering Mathematics",
       "question": "36 The Newton-Raphson method is used to determine the root of the equation f(x)=e*-x. If the initial guess for the root is 0, the estimate of the root after two iterations is (rounded off to three decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.565 to 0.567",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2019_CH_q46.webp",
       "neg_marks": 0,
       "id": "2019_CH_q46",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2020_CH",
@@ -1802,7 +1900,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q11",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1826,7 +1925,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q13",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1845,7 +1945,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q35",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1869,7 +1970,8 @@
       "neg_marks": 0.67,
       "id": "2020_CH_q36",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1888,7 +1990,8 @@
       "neg_marks": 0,
       "id": "2020_CH_q65",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1904,15 +2007,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2021_CH_q11.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q11",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1928,39 +2032,36 @@
         "C": "a= 0, b = 0.5, c= 0, d = 0.042",
         "D": "a=-0.5, b = 0, c = 0.042, d=0"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2021_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q18",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
       "question_no": 30,
       "page_no": 18,
       "marks": 1,
-      "type": "MCQ",
+      "type": "NAT",
       "subject": "Engineering Mathematics",
       "question": "A, B, C and D are vectors of length 4. A = B = [b1 [C1 Cz C3 C4] D = d1dz dz del It is known that B is not a scalar multiple of A. Also, C is linearly independent of A and B. Fuuther, D = 3 A + 2 B + C. аз а4] a2 ba ba is b1 bz The rank of the matrix C4 C1 C2 C3 dz dal",
-      "options": {
-        "A": "Option (A) — see image",
-        "B": "Option (B) — see image",
-        "C": "Option (C) — see image",
-        "D": "Option (D) — see image"
-      },
-      "answer": null,
-      "confidence": "ocr",
+      "options": null,
+      "answer": "3 to 3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2021_CH_q30.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2021_CH_q30",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1976,15 +2077,16 @@
         "C": "n! (n!)2",
         "D": "Option (D) — see figure"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2021_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q36",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1995,15 +2097,16 @@
       "subject": "Engineering Mathematics",
       "question": "The probability distribution function of a random variable X is shown in the following figure. f(x) 0.5--- 1 3 From this distribution, random samples with sample size n = 68 are taken. r X is the sample mean, the standard deviation of the probability distribution of X, ie. Ox is (round off to 3 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.069 to 0.071",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2021_CH_q45.webp",
       "neg_marks": 0,
       "id": "2021_CH_q45",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2019,15 +2122,16 @@
         "C": "(2,2)",
         "D": "(2,1)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2022_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q12",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2038,15 +2142,16 @@
       "subject": "Engineering Mathematics",
       "question": "The area of a circular field is 25 m'. The radius, r, is to be determined using the Newton-Raphson iterative method. For an initial guess of r = 2.500 m, the revised estimate of r after one iteration is m (rounded off' to three decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "2.830 to 2.850",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2022_CH_q28.webp",
       "neg_marks": 0,
       "id": "2022_CH_q28",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2062,15 +2167,16 @@
         "C": "𝜋",
         "D": "1 𝑒 ൗ"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2022_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q36",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2081,15 +2187,16 @@
       "subject": "Engineering Mathematics",
       "question": "The directional derivative of f(x,y,z)=4x'+2y + z at the point (1,1,1) in the direction of the vector v =Î-k is (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4.20 to 4.30",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2022_CH_q44.webp",
       "neg_marks": 0,
       "id": "2022_CH_q44",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2100,15 +2207,16 @@
       "subject": "Engineering Mathematics",
       "question": "Consider a sphere of radius 4, centered at the origin, with outward unit normal î 2xî+3ýj+4zk^ on its surface S. The value of the surface integral î dA is _ (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "191.9 to 192.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2022_CH_q45.webp",
       "neg_marks": 0,
       "id": "2022_CH_q45",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -2119,15 +2227,16 @@
       "subject": "Engineering Mathematics",
       "question": "dy • = xy^ +2y+x-4.5 with the initial condition y(x =0) =1 is to be The equation dx solved using a predictor-corrector approach. Use a predictor based on the implicit Euler's method and a corrector based on the trapezoidal rule of integration, each with a full-step size of 0.5. Considering only positive values of y, the value of y at x = 0.5 is (rounded off to three decimal places). Page 30",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.860 to 0.880",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2022_CH_q46.webp",
       "neg_marks": 0,
       "id": "2022_CH_q46",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2143,15 +2252,16 @@
         "C": "14",
         "D": "13"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2023_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q12",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2167,15 +2277,16 @@
         "C": "2 9",
         "D": "7 9"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2023_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q36",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2191,15 +2302,16 @@
         "C": "1 3 + 1 √3",
         "D": "1 3 −2 √3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2023_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q37",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -2210,15 +2322,16 @@
       "subject": "Engineering Mathematics",
       "question": "If a matrix 𝑀 is defined as 𝑀= [10 6 6 10], the sum of all the eigenvalues of 𝑀3 is equal to __________ (in integer).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4160 to 4160",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2023_CH_q47.webp",
       "neg_marks": 0,
       "id": "2023_CH_q47",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2234,15 +2347,16 @@
         "C": "𝑥2 2",
         "D": "− 𝑥2 2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2024_CH_q11.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q11",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2258,22 +2372,23 @@
         "C": "(3, 4)",
         "D": "(−3, 4)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2024_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q12",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
       "question_no": 26,
       "page_no": 19,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Engineering Mathematics",
       "question": "Consider a linear homogeneous system of equations Ax = 0, where A is an 𝑛× 𝑛 matrix, x is an 𝑛× 1 vector and 0 is an 𝑛× 1 null vector. Let 𝑟 be the rank of A. For a non-trivial solution to exist, which of the following conditions is/are satisfied?",
       "options": {
@@ -2282,15 +2397,16 @@
         "C": "𝑟< 𝑛",
         "D": "Determinant of A ≠ 0"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A,C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2024_CH_q26.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2024_CH_q26",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2301,15 +2417,16 @@
       "subject": "Engineering Mathematics",
       "question": "Consider a matrix A = [−5 𝑎 −2 −2], where 𝑎 is a constant. If the eigenvalues of A are −1 and −6, then the value of 𝑎, rounded off to the nearest integer, is ____________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "-2 to -2",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2024_CH_q30.webp",
       "neg_marks": 0,
       "id": "2024_CH_q30",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2320,15 +2437,16 @@
       "subject": "Engineering Mathematics",
       "question": "The Newton-Raphson method is used to solve 𝑓(𝑥) = 0, where 𝑓(𝑥) = 𝑒𝑥−5𝑥. If the initial guess 𝑥(0) = 1.0, the value of the next iterate, 𝑥(1), rounded off to 2 decimal places, is ______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "-0.01 to 0.01",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2024_CH_q50.webp",
       "neg_marks": 0,
       "id": "2024_CH_q50",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2339,15 +2457,16 @@
       "subject": "Engineering Mathematics",
       "question": "Consider the line integral ∫ 𝑭(𝒓) ⋅𝑑𝒓 𝐶 , with 𝑭(𝒓) = 𝑥 𝒊̂ + 𝑦 𝒋̂ + 𝑧 𝒌̂, where 𝒊̂, 𝒋̂ and 𝒌̂ are unit vectors in the (𝑥, 𝑦, 𝑧) Cartesian coordinate system. The path C is given by 𝒓(𝑡) = cos(𝑡) 𝒊̂ + sin(𝑡) 𝒋̂ + 𝑡 𝒌̂, where 0 ≤𝑡 ≤ 𝜋. The value of the integral, rounded off to 2 decimal places, is _________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4.91 to 4.95",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2024_CH_q51.webp",
       "neg_marks": 0,
       "id": "2024_CH_q51",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -2358,15 +2477,16 @@
       "subject": "Engineering Mathematics",
       "question": "Consider the ordinary differential equation 𝑥2 𝑑2𝑦 𝑑𝑥2 −𝑥 𝑑𝑦 𝑑𝑥−3𝑦= 0, with the boundary conditions 𝑦(𝑥= 1) = 2 and 𝑦(𝑥= 2) = 17 2 ⁄ . The solution 𝑦(𝑥) at 𝑥= 3 2 ⁄ , rounded off to 2 decimal places, is ___________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4.00 to 4.08",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2024_CH_q52.webp",
       "neg_marks": 0,
       "id": "2024_CH_q52",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2382,15 +2502,16 @@
         "C": "(i) lignin, (ii) wood, (iii) cellulose fibers",
         "D": "(i) wood, (ii) lignin, (iii) cellulose fibers"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2025_CH_q11.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q11",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2406,15 +2527,16 @@
         "C": "−1",
         "D": "2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2025_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q12",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2430,15 +2552,16 @@
         "C": "𝜋 2",
         "D": "𝜋"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2025_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q13",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2454,15 +2577,16 @@
         "C": "10C3 × 10C7 10C2",
         "D": "3C1 × 7C1 10C2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2025_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q14",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2478,15 +2602,16 @@
         "C": "𝑎> 𝑏",
         "D": "𝑎+ 𝑏= 0"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2025_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q36",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2502,22 +2627,23 @@
         "C": "2𝑎2 3",
         "D": "2𝑎3 3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2025_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2025_CH_q37",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
       "question_no": 44,
       "page_no": 29,
       "marks": 2,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Engineering Mathematics",
       "question": "Consider the differential equation 𝑑𝑦 𝑑𝑥+ 𝑦 𝑥= 0 Choose the CORRECT option(s) for the solution 𝑦.",
       "options": {
@@ -2526,15 +2652,16 @@
         "C": "𝑦= −𝑥+ 𝑐 ; 𝑐 is a constant",
         "D": "𝑦= 0"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B,D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2025_CH_q44.webp",
-      "neg_marks": 0.67,
+      "neg_marks": 0,
       "id": "2025_CH_q44",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2545,15 +2672,16 @@
       "subject": "Engineering Mathematics",
       "question": "Consider the matrix 𝑨= [2 3 1 2] The eigenvalues of the matrix are 0.27 and ____ (rounded off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "3.68 to 3.78",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2025_CH_q45.webp",
       "neg_marks": 0,
       "id": "2025_CH_q45",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -2564,15 +2692,16 @@
       "subject": "Engineering Mathematics",
       "question": "The Newton-Raphson method is used to find the root of 𝑓(𝑥) ≡𝑥2 −𝑥−1 = 0 Starting with an initial guess 𝑥(0) = 1, the second iterate 𝑥(2) is ____ (rounded off to 2 decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1.65 to 1.69",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2025_CH_q46.webp",
       "neg_marks": 0,
       "id": "2025_CH_q46",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

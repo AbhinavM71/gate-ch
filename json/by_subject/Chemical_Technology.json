@@ -16,15 +16,17 @@
         "C": "P.+ D 80",
         "D": "P.+ D"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2007_CH_q10.webp",
       "neg_marks": 0.33,
       "id": "2007_CH_q10",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "A soap film has two surfaces: dP = 2*(4 sigma/D) = 8 sigma/D, so P = Po + 8 sigma/D.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -40,15 +42,17 @@
         "C": "Naphthenic Acid",
         "D": "Paraffins"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2007_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2007_CH_q19",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Aromatics raise the octane number of gasoline but lower the smoke point of kerosene, giving a smoky flame.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -64,15 +68,17 @@
         "C": "284 kPa",
         "D": "355 kPa CH- 9/36 S/121 Food/06-CH-2A"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2007_CH_q35.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q35",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "V1 = 0.28/0.012 = 23.33 m/s. Bernoulli 1-3 gives V3 = 24.89 m/s, continuity gives V2 = 22.55 m/s, Bernoulli 1-2 gives P2 = 284 kPa.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -88,15 +94,17 @@
         "C": "8",
         "D": "6"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2007_CH_q51.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q51",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Gs = 9.48, Y1 = 0.05485, Y2 = 0.005025, Ls = 9.5, so A = L/(mG) is about 1; N = (Y1-Y2)/Y2 = 9.9, about 10.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -112,15 +120,17 @@
         "C": "P-4, Q-1, R-3",
         "D": "P-4, Q-3, R-1 CH- 25/36"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 67,
       "image": "images/2007_CH_q67.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q67",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Emulsion SBR recipe: styrene is monomer, tert-dodecyl mercaptan is modifier (chain transfer agent), potassium pyrophosphate is buffer.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -136,15 +146,17 @@
         "C": "P-3, Q-1, R-3",
         "D": "P-3, Q-3, R-4"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 69,
       "image": "images/2007_CH_q69.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q69",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Rayon - cellulose; Orlon - acrylic; Dacron - polyester.",
+      "answer_source": "worked"
     },
     {
       "paper": "2007_CH",
@@ -160,15 +172,17 @@
         "C": "P-3, Q-4, R-3",
         "D": "P-4, Q-1, R-4 CH- 26/36 Common Data Questions Common Data for Questions 71,72,73:"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 70,
       "image": "images/2007_CH_q70.webp",
       "neg_marks": 0.67,
       "id": "2007_CH_q70",
       "year": 2007,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Acrylonitrile from propylene (ammoxidation); ammonia from methane (steam reforming); dodecene from propylene (tetramer).",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -184,15 +198,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2008_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2008_CH_q20",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Crude oil consists mainly of paraffins, naphthenes and aromatics; olefins are formed in cracking and are not a major constituent.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -208,15 +224,17 @@
         "C": "P-4,Q-2,R-1",
         "D": "P-4,Q-3,R-1"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 68,
       "image": "images/2008_CH_q68.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q68",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Saponification-soaps, calcination-cement, alkylation-petroleum refining.",
+      "answer_source": "worked"
     },
     {
       "paper": "2008_CH",
@@ -232,15 +250,17 @@
         "C": "Hot KzCO; cycle → Steam reforming → Desulphurization",
         "D": "Hot KzCO, cycle → Desulphurization → Steam reforming"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 69,
       "image": "images/2008_CH_q69.webp",
       "neg_marks": 0.67,
       "id": "2008_CH_q69",
       "year": 2008,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Sulphur is removed first to protect the reforming catalyst, then steam reforming, then CO2 removal by hot K2CO3.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -256,15 +276,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2009_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q19",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Catalytic reforming dehydrogenates naphthenes and dehydrocyclizes paraffins to aromatics.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -280,15 +302,17 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2009_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2009_CH_q20",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Steam reforming of methane uses a supported nickel catalyst (Ni on alumina).",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -304,15 +328,17 @@
         "C": "P-3, Q-4, R-2",
         "D": "P-2, Q-1, R-3"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2009_CH_q48.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q48",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Sodium carbonate - Solvay, ammonia - Haber, sulphuric acid - Contact: P-2, Q-1, R-4.",
+      "answer_source": "worked"
     },
     {
       "paper": "2009_CH",
@@ -328,15 +354,17 @@
         "C": "P-3, Q-1, R-4",
         "D": "P-3, Q-2, R-4"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2009_CH_q49.webp",
       "neg_marks": 0.67,
       "id": "2009_CH_q49",
       "year": 2009,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Ethylene from naphtha cracking, methanol from synthesis gas, phthalic anhydride from naphthalene oxidation: P-3, Q-2, R-4.",
+      "answer_source": "worked"
     },
     {
       "paper": "2010_CH",
@@ -352,15 +380,16 @@
         "C": "The membrane cel) CAN produce concentraled NaOH solution, but CANNOT lolerate calcium and magnesiun ions in lhe feed brine.",
         "D": "The membrane cell CAN produce concentrated NaOH solution, and CAN lolerate calcium and magnesium ions in the feed brine."
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2010_CH_q8.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q8",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -376,15 +405,16 @@
         "C": "the process produces non-hygroscopic superphospate",
         "D": "the process produces superphosphate having higher phosphorus conlent than the sulphuric acid process"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2010_CH_q9.webp",
       "neg_marks": 0.33,
       "id": "2010_CH_q9",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -400,15 +430,16 @@
         "C": "P - II, Q - 111, R -IV. S-1",
         "D": "P - II. Q - III, R - I, S - TV"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2010_CH_q46.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q46",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2010_CH",
@@ -424,15 +455,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2010_CH_q47.webp",
       "neg_marks": 0.67,
       "id": "2010_CH_q47",
       "year": 2010,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -448,15 +480,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2011_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q1",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -472,15 +505,17 @@
         "C": "burner, catalytic converter, oleum absorption column, 98% sulphuric acid absorption tower",
         "D": "burner, oleum absorption column, catalytic converter, 98% sulphuric acid absorption tower"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2011_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q3",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "worked",
+      "explanation": "S is burned to SO2, converted to SO3 over catalyst, absorbed first in the oleum column, and the remaining SO3 is absorbed in the 98% H2SO4 tower."
     },
     {
       "paper": "2011_CH",
@@ -496,15 +531,16 @@
         "C": "improving octane number of gasoline",
         "D": "removal of sulphur and nitrogen from petroleum fractions Zeolite ZSM-5 is added to commercial FCC catalyst for"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2011_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q4",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -520,15 +556,16 @@
         "C": "improving tolerance to metal content in feed",
         "D": "enhancing Octane number CH 212 2011 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2011_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q5",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2011_CH",
@@ -544,15 +581,17 @@
         "C": "NI+ N2= 0,J1 = constant, J2= 0",
         "D": "N, = constant, N2 = 0, J, = constant, J2 = 0"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2011_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2011_CH_q19",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "explanation": "Steady evaporation through stagnant air: N1 is constant and N2 = 0. Fluxes relative to the molar average velocity always sum to zero, J1 + J2 = 0 (J2 itself is not zero).",
+      "answer_source": "worked"
     },
     {
       "paper": "2011_CH",
@@ -568,15 +607,16 @@
         "C": "16",
         "D": "15"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2011_CH_q33.webp",
       "neg_marks": 0.67,
       "id": "2011_CH_q33",
       "year": 2011,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2012_CH",
@@ -600,7 +640,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q21",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -624,7 +665,8 @@
       "neg_marks": 0.33,
       "id": "2012_CH_q23",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2012_CH",
@@ -648,7 +690,8 @@
       "neg_marks": 0.67,
       "id": "2012_CH_q47",
       "year": 2012,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2013_CH",
@@ -664,15 +707,16 @@
         "C": "P-1, Q-3, R-2, S-4",
         "D": "P-3, Q-4, R-2, S-1"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2013_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q42",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2013_CH",
@@ -688,15 +732,16 @@
         "C": "Q and R only",
         "D": "P and S only"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2013_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2013_CH_q43",
       "year": 2013,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2014_CH",
@@ -720,7 +765,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q26",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -744,7 +790,8 @@
       "neg_marks": 0.33,
       "id": "2014_CH_q34",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -763,7 +810,8 @@
       "neg_marks": 0,
       "id": "2014_CH_q54",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2014_CH",
@@ -787,7 +835,8 @@
       "neg_marks": 0.67,
       "id": "2014_CH_q65",
       "year": 2014,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -803,15 +852,16 @@
         "C": "I-Q, II-P, III-S, IV-R",
         "D": "I-S, II-R, III-P, IV-Q Options : 1.х A 2. × B 3.V c 4. % D"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2015_CH_q33.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q33",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -827,15 +877,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2015_CH_q34.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q34",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2015_CH",
@@ -851,15 +902,16 @@
         "C": "I-R, II-S, II-P, IV-Q",
         "D": "I-S, II-R, III-P, IV-Q 1. 2. & B 3. VC 4. % D"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2015_CH_q35.webp",
       "neg_marks": 0.33,
       "id": "2015_CH_q35",
       "year": 2015,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -878,7 +930,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q18",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -897,7 +950,8 @@
       "neg_marks": 0,
       "id": "2016_CH_q21",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -921,7 +975,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q33",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -945,7 +1000,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q34",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -969,7 +1025,8 @@
       "neg_marks": 0.33,
       "id": "2016_CH_q35",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -993,7 +1050,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q64",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2016_CH",
@@ -1017,7 +1075,8 @@
       "neg_marks": 0.67,
       "id": "2016_CH_q65",
       "year": 2016,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1041,7 +1100,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q23",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2017_CH",
@@ -1065,7 +1125,8 @@
       "neg_marks": 0.33,
       "id": "2017_CH_q24",
       "year": 2017,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1089,7 +1150,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q17",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1113,7 +1175,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q19",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1137,7 +1200,8 @@
       "neg_marks": 0.33,
       "id": "2018_CH_q26",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2018_CH",
@@ -1156,7 +1220,8 @@
       "neg_marks": 0,
       "id": "2018_CH_q62",
       "year": 2018,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2019_CH",
@@ -1172,15 +1237,16 @@
         "C": "passing steam through red hot coke",
         "D": "passing air and steam through red hot coke"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2019_CH_q27.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q27",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1196,15 +1262,16 @@
         "C": "quick lime, salt cake and dimethyl sulphide",
         "D": "baking soda, sodium sulphide and mercaptans"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2019_CH_q28.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q28",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1220,15 +1287,16 @@
         "C": "P-III, Q-II, R-I",
         "D": "P-II, Q-II, R-I"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2019_CH_q31.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q31",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1244,15 +1312,16 @@
         "C": "P-IV, Q-I, R-II, S-III",
         "D": "P-II, Q-1, R-IV, S-III"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2019_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q43",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2020_CH",
@@ -1276,7 +1345,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q20",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1300,7 +1370,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q21",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1324,7 +1395,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q22",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1348,7 +1420,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q23",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2020_CH",
@@ -1372,7 +1445,8 @@
       "neg_marks": 0.33,
       "id": "2020_CH_q24",
       "year": 2020,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1388,15 +1462,16 @@
         "C": "P-II, Q - III, R-I",
         "D": "P-II, Q-1,R-II - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2021_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2021_CH_q25",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2021_CH",
@@ -1412,15 +1487,16 @@
         "C": "P-III, Q - IV, R - II, S - I",
         "D": "P-I, Q-IV,R-III, S-II"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2021_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2021_CH_q43",
       "year": 2021,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1436,15 +1512,16 @@
         "C": "Fatty acids only",
         "D": "Glycerol and paraffins"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2022_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q18",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1460,15 +1537,16 @@
         "C": "Na2HPO4.2H2O",
         "D": "Na2SO4.10H2O"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2022_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q19",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1484,15 +1562,16 @@
         "C": "Isomerization of naphthenes",
         "D": "Cyclization of paraffins"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2022_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2022_CH_q20",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1503,15 +1582,16 @@
       "subject": "Chemical Technology",
       "question": "s male drtizsid benenor nstes of tiguidroluenc ondninals of ton id duleme Q.29 he universal gas constant R = 8.314 J mol' K', the total entropy change is _ JK*' (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "178.7 to 180.7",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2022_CH_q29.webp",
       "neg_marks": 0,
       "id": "2022_CH_q29",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2022_CH",
@@ -1527,15 +1607,16 @@
         "C": "P-III, Q-IV, R-I, S-II",
         "D": "P-I, Q-IV, R-II, S-III Group-1 Group-2 P Nitric acid I Trona process Q Phosphoric acid II Twitchell process R Potassium chloride III Ostwald’s process S Stearic acid IV Haifa process"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2022_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2022_CH_q43",
       "year": 2022,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -1551,15 +1632,16 @@
         "C": "Catalytic reforming of hydrocarbons increases their octane number.",
         "D": "Gasoline quality is measured in terms of octane number."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2023_CH_q15.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q15",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -1575,15 +1657,16 @@
         "C": "Sulfuric acid and hydrochloric acid",
         "D": "Sulfuric acid and sulfur trioxide"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 6,
       "image": "images/2023_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q16",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -1599,15 +1682,16 @@
         "C": "Butadiene and styrene",
         "D": "Butadiene and isoprene"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2023_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2023_CH_q18",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2023_CH",
@@ -1623,15 +1707,16 @@
         "C": "P-IV, Q-I, R-II, S-III",
         "D": "P-I, Q-IV, R-II, S-III"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2023_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2023_CH_q38",
       "year": 2023,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1647,22 +1732,23 @@
         "C": "S, P, Q, R, T",
         "D": "P, S, T, Q, R"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2024_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q25",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
       "question_no": 28,
       "page_no": 20,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Chemical Technology",
       "question": "For the electrolytic cell in a chlor-alkali plant, which of the following statements is/are correct?",
       "options": {
@@ -1671,22 +1757,23 @@
         "C": "Hydrogen gas is produced at the cathode.",
         "D": "The caustic product stream exits the cathode compartment."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A,C,D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2024_CH_q28.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2024_CH_q28",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
       "question_no": 29,
       "page_no": 20,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Chemical Technology",
       "question": "Which of the following statements with reference to the petroleum/petrochemical industry is/are correct?",
       "options": {
@@ -1695,15 +1782,16 @@
         "C": "Cumene is manufactured by the catalytic alkylation of benzene with propylene.",
         "D": "Vinyl acetate is manufactured by reacting methane with acetic acid over a palladium catalyst."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A,B,C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2024_CH_q29.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2024_CH_q29",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1719,15 +1807,16 @@
         "C": "Hydrogenation followed by Chlorination",
         "D": "Dehydrochlorination followed by Hydrogenation"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2025_CH_q27.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q27",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2025_CH",
@@ -1743,15 +1832,16 @@
         "C": "Exothermic and irreversible",
         "D": "Endothermic and irreversible"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2025_CH_q28.webp",
       "neg_marks": 0.33,
       "id": "2025_CH_q28",
       "year": 2025,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }

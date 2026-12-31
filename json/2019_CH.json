@@ -17,15 +17,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2019_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q2",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -41,15 +42,16 @@
         "C": "3",
         "D": "6"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2019_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q3",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -65,15 +67,16 @@
         "C": "6000",
         "D": "12000"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2019_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q4",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -89,15 +92,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2019_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q5",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -113,15 +117,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2019_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q6",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -137,15 +142,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2019_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q7",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -161,15 +167,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2019_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q10",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -185,15 +192,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2019_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q12",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -209,15 +217,16 @@
         "C": "Sg = sp (equality of specific entropy)",
         "D": "9g = 9, (equality of specific Gibbs free energy) 1/16 CH"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2019_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q14",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -233,15 +242,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2019_CH_q15.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q15",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -257,15 +267,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 7,
       "image": "images/2019_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q17",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -281,15 +292,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2019_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q18",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -305,15 +317,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2019_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q19",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -329,15 +342,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2019_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q20",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -353,15 +367,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2019_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q22",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -377,15 +392,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2019_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q23",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -401,15 +417,16 @@
         "C": "the falling rate period only",
         "D": "both the initial adjustment and constant rate periods"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2019_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q24",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -425,15 +442,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2019_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q25",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -449,15 +467,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2019_CH_q26.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q26",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -473,15 +492,16 @@
         "C": "passing steam through red hot coke",
         "D": "passing air and steam through red hot coke"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2019_CH_q27.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q27",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -497,15 +517,16 @@
         "C": "quick lime, salt cake and dimethyl sulphide",
         "D": "baking soda, sodium sulphide and mercaptans"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2019_CH_q28.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q28",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -521,15 +542,16 @@
         "C": "Pt",
         "D": "Ag GATE 2019 Chemical Engineering"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2019_CH_q29.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q29",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -545,15 +567,16 @@
         "C": "P-III, Q-II, R-I",
         "D": "P-II, Q-II, R-I"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2019_CH_q31.webp",
       "neg_marks": 0.33,
       "id": "2019_CH_q31",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -564,15 +587,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "The product of the rigenvaltes of the manix (3 3) is Q.22 (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "13.9 to 14.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2019_CH_q32.webp",
       "neg_marks": 0,
       "id": "2019_CH_q32",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -583,15 +607,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "For a hydraulic lift with dimensions shown in figure, assuming g = 10m/s?, the maximum diameter Dop (in m) that lifts a vehicle of mass 1000 kg using a force of 100 N is _(rounded offf to two decimal places). 1g Diameter] Dieft 2 m",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.19 to 0.21",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2019_CH_q33.webp",
       "neg_marks": 0,
       "id": "2019_CH_q33",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -607,15 +632,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2019_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q36",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -631,15 +657,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2019_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q37",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -655,15 +682,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2019_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q38",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -679,15 +707,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2019_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q39",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -703,15 +732,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2019_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q40",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -727,15 +757,16 @@
         "C": "P -IV, Q- III; R -II, S-I",
         "D": "P-III, Q - II; R - IV, S - I"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2019_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q41",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -751,15 +782,16 @@
         "C": "Option (C) — see image",
         "D": "Option (D) — see image"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2019_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q42",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -775,15 +807,16 @@
         "C": "P-IV, Q-I, R-II, S-III",
         "D": "P-II, Q-1, R-IV, S-III"
       },
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2019_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2019_CH_q43",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -794,15 +827,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "If x, y and z are directions in a Cartesian coordinate system and i, j and k are the respective unit vectors, the directional derivative of the function u(x,y,z)=x'-3yz at the point (2,0,-4) in the direction (i+j-2k)/V6 is (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "6.52 to 6.54",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2019_CH_q44.webp",
       "neg_marks": 0,
       "id": "2019_CH_q44",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -813,15 +847,16 @@
       "subject": "Engineering Mathematics",
       "question": "Two unbiased dice are thrown. Each dice can show any number between 1 and 6. The probability that the sum of the outcomes of the two dice is divisible by 4 is (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.24 to 0.26",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2019_CH_q45.webp",
       "neg_marks": 0,
       "id": "2019_CH_q45",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -832,15 +867,16 @@
       "subject": "Engineering Mathematics",
       "question": "36 The Newton-Raphson method is used to determine the root of the equation f(x)=e*-x. If the initial guess for the root is 0, the estimate of the root after two iterations is (rounded off to three decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.565 to 0.567",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2019_CH_q46.webp",
       "neg_marks": 0,
       "id": "2019_CH_q46",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -851,15 +887,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Carbon monoxide (CO) reacts with hydrogen sulphide (H2S) at a constant temperature of 800 K and a constant pressure of 2 bar as: CO + H2S = COS + H2 The Gibbs free energy of the reaction Ag®rxn = 22972.3 J/mol and universal gas constant R=8.314 J/(mol K). Both the reactants and products can be assumed to be ideal gases. If initially only 4 mol of H2S and 1 mol of CO are present, the extent of the reaction (in mol) at equilibrium is (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.27 to 0.30",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2019_CH_q47.webp",
       "neg_marks": 0,
       "id": "2019_CH_q47",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -870,15 +907,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "38 For a given binary system at constant temperature and pressure, the molar volume (in mmol) is given by: 0=30x_+20xg+xxX8 (15xg- 7xg), where x, and xp are the mole actions of components A and B, respectively. The volume change of mixing AUme (in m/mol) at x, = 0.5 is (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.9 to 1.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 38,
       "image": "images/2019_CH_q48.webp",
       "neg_marks": 0,
       "id": "2019_CH_q48",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -889,15 +927,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Consider a vessel containing steam at 180 °C The initial steam quality is 0.5 and the initial volume of the vessel is 1 m'. The vessel loses heat at a constant rate q under isobaric conditions so that the quality of steam reduces to 0.1 after 10 hours. The thermodynamic properties of water at 180 °Care (subscript g: vapor phase; subscript f: liquid phase): Vp= 0.001127 m/kg; Vg= 0.19405 m/kg, specific volume: specific internal energy: Uf=762.08 kJ/kg; Ug= 2583.7 kJ/kg, hg= 2778.2 kJ/kg, specific enthalpy: hy=763.21 kJ/kg. (rounded off to the nearest integer). The rate of heat loss g (in kJ/hour) is",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "810 to 840",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2019_CH_q49.webp",
       "neg_marks": 0,
       "id": "2019_CH_q49",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -908,15 +947,16 @@
       "subject": "Heat Transfer",
       "question": "A fractionator recovers 95 mol % n-propane as the distillate from an equimolar mixture of n-propane and n-butane. The condensate is a saturated liquid at 55 °C. The Antoine equation is of the form, in(psat [in bar]) = 4- ,, and the constants are provided below: TinK+C C A 1872.46 -25.16 9.1058 n-propane 2154.90 9.0580 n-butane -34.42 (rounded off Assuming Raoult's law, the condenser pressure (in bar) is to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "17.5 to 18.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2019_CH_q50.webp",
       "neg_marks": 0,
       "id": "2019_CH_q50",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -927,15 +967,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "A centrifugal pump is used to pump water (density 1000 kg/m') from an inlet pressure of 10° Pa to an exit pressure of 2x10° Pa. The exit is at an elevation of 10 m above the pump. The average velocity of the fluid is 10 m/s. The cross-sectional area of the pipes at the pump inlet and outlet is 10-3 m? and acceleration due to gravity is g =10 m/s'. Neglecting losses in the system, the power (in Watts) delivered by the pump is (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "1990 to 2010",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2019_CH_q51.webp",
       "neg_marks": 0,
       "id": "2019_CH_q51",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -946,15 +987,16 @@
       "subject": "Heat Transfer",
       "question": "A solid sphere of radius 1 cm and initial temperature of 25 °Cis exposed to a gas stream at 100 °C For the solid sphere, the density is 104 kg/m' and the specific heat capacity is 500 J/(kg K). The density of the gas is 0.6 kg/m? and its specific heat capacity is 103 J/(kg K). is approximated as a lumped system (Biot number The solid sphere «1) and all specific heats are constant. If the heat transfer coefficient between the solid and gas is 50 W/(m' K), the time (in seconds) needed for the sphere to reach 95 °C is (rounded off to the nearest integer)",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "900 to 905",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2019_CH_q52.webp",
       "neg_marks": 0,
       "id": "2019_CH_q52",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -965,15 +1007,16 @@
       "subject": "Heat Transfer",
       "question": "Stream A with specific heat capacity Cpx= 2000 J/(kg K) is cooled from 90 °Cto 45 °C in a concentric double pipe counter current heat exchanger having a heat transfer area of 8 m? The cold stream B of specific heat capacity CpB = 1000 J/(kg K) enters the exchanger at a flow rate 1 kg/s and 40 °C. The overall heat transfer coefficient U = 250 W/(m' K). Assume that the mean driving force is based on the arithmetic mean temperature difference, that is, Ism tIsou where Tim and Tiaw referto the temperature of Tai +Ta,out LAT LAMTD 2 2 the i* stream (i = A, B) at the inlet and exit, respectively. The mass flow rate of stream A (in kg/s), is (rounded off to two decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.30 to 0.32",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2019_CH_q53.webp",
       "neg_marks": 0,
       "id": "2019_CH_q53",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -984,15 +1027,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "A 20 cm diameter cylindrical solid pellet of a nuclear fuel with density 6000 kg/m? and conductivity of 300 W/(m K) generates heat by nuclear fission at a spatially uniform rate of 104 W/kg. The heat from the fuel pellet is transferred to the surrounding coolant by convection such that the pellet wall temperature remains constant at 300 °C Neglecting the axial and azimuthal dependence, the maximum temperature (in °C) in the pellet at steady state (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "799 to 801",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2019_CH_q54.webp",
       "neg_marks": 0,
       "id": "2019_CH_q54",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1003,15 +1047,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The elementary, irreversible, liquid-phase, parallel reactions, 2A → D and 2A → U, take place in an isothermal non-ideal reactor. The C-curve measured in a tracer experiment is shown in the figure, where C(t) is the concentration of the tracer in g/m? at the reactor exit at tıme t (ın min). 5 D 2A C(t) g/m? *U 0 - 6 0 1 t, min — → he rate constants are k1 = 0.2 Liter/(mol min) and Kz = 0.3 Liter/(mol min). Pure A is fe ) the reactor at a concentration of 2 mol/Liter. Using the segregated model. the percentag _ (rounded off to the nearest integer). conversion in the reactor is",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "63 to 67",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2019_CH_q55.webp",
       "neg_marks": 0,
       "id": "2019_CH_q55",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1022,15 +1067,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "A first-order inreversible liquid phase reaction A → B (k = 0.1 min 1) is carried out under isothermal, steady state conditions in the following reactor arrangement comprising an ideal CSTR (Continuous-Stirred Tank Reactor) and two ideal PFRs (Plug Flow Reactors). From the information in the figure, the volume of the CSTR (in Liters) is (rounded off to the nearest integer). CA = 0.5 mol/Liter CSTR CAo = 1 molLiter 100 Liter/min PFR-1 40 Liter PFR-2 60 Liter CA = 0.5 mol/Liter",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "850 to 860",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2019_CH_q56.webp",
       "neg_marks": 0,
       "id": "2019_CH_q56",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1041,15 +1087,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The elementary liquid-phase irreversible reactions kj = 0.4 min-' Kg = 0.1 min 1 >B- >C take place in an isothermal ideal CSTR (Continuous-Stirred Tank Reactor). Pure A is fed to the reactor at a concentration of 2 mol/Liter. For the residence time that maximizes the exit concentration of B, the percentage yield of B, defined as (net fommation rate ofBx100 , is x100 , is consumption rate of A _ (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "65 to 68",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2019_CH_q57.webp",
       "neg_marks": 0,
       "id": "2019_CH_q57",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1060,15 +1107,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "The elementary irreversible gas-phase reaction A → B + C is carried out adiabatically in an ideal CSTR (Continuous-Stirred Tank Reactor) operating at 10 atm. Pure A enters the CSTR at a flow rate of 10 mol/s and a temperature of 450 K. Assume A, B and C to be ideal gases. The specific heat capacity at constant pressure (C) and heat of formation (H,), of component i (i = A, B, C), are: СрА = 30 J(mol I) Сpв = 10 J (mol k) Сpс = 20J(mol K) H; =-90 kJ/mol Hg = -54 kJ/mol Hc = -45 kJ/mol The reaction rate constant k (per second) = 0.133exp (F (450 - ÷)}. where E = 31.4 kJ/mol and universal gas constant R=0.082 L atm/(mol K) = 8.314 J/(mol K). The shaft work may be neglected in the analysis, and specific heat capacities do not vary with temperature. All heats of formation are referenced to 273 K. The reactor volume (in Liters) for 75% conversion is (rounded off to the nearest integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "131 to 138",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2019_CH_q58.webp",
       "neg_marks": 0,
       "id": "2019_CH_q58",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1079,15 +1127,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "For the closed loop system shown in figure, the phase margin (in degrees) is (rounded off to one decimal place). eo.ls Y(s) YsP(s) K=5 0.5s +1",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "45.3 to 45.5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2019_CH_q59.webp",
       "neg_marks": 0,
       "id": "2019_CH_q59",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1098,15 +1147,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "Two spherical camphor particles of radii 20 cm and 5 cm, far away from each other, are dergoing sublimation in a stream of air. The mass transfer coefficient is proportional to 1/Vr(t) , where r (f) is the radius of the sphere at time t. Assume that the partial pressure of camphor far away from the surface of the particle is zero. Also, assume quasi-steady state, identical ambient conditions, and negligible heat effects. If t, and t, are the times required or complete sublimation of the 20 cm and 5 cm camphor particles, respectively, the ratio rounded off to one decimal place). t,/t2 is",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "7.9 to 8.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2019_CH_q60.webp",
       "neg_marks": 0,
       "id": "2019_CH_q60",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1117,15 +1167,16 @@
       "subject": "Mass Transfer",
       "question": "A countercurrent absorption tower is designed to remove 95% of component A from an incoming binary gas mixture using pure solvent B. The mole ratio of A in the inlet gas is 0.02. The carrier gas flow rate is 50 kmol/h. The equilibrium relation is given by Y = 2X, where Y and X are the mole ratios of A in the gas and liquid phases, respectively. If the tower is operated at twice the minimum solvent flow rate, the mole ratio of A in the exit liquid stream is (rounded off to three decimal places).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.004 to 0.006",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2019_CH_q61.webp",
       "neg_marks": 0,
       "id": "2019_CH_q61",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1136,15 +1187,16 @@
       "subject": "Mass Transfer",
       "question": "A binary mixture with components A and B is to be separated in a distillation column to obtain 95 mol% A as the top product. The binary mixture has a constant relative volatility dAB = 2. The column feed is a saturated liquid containing 50 mo1% A. Under the usual simplifying assumptions such as constant molal overflow, negligible heat loss, ideal trays, the minimum reflux ratio for this separation is (rounded off to one decimal place).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "1.6 to 1.8",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2019_CH_q62.webp",
       "neg_marks": 0,
       "id": "2019_CH_q62",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1155,15 +1207,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Consider the reactor-separator-recycle process operating under steady state conditions as shown in the figure. The reactor is an ideal Continuous-Stirred Tank Reactor (CSTR), where the reaction A + B →C occurs. Assume that there is no impurity in the product and recycle streams. Other relevant information are provided in the figure. The mole fraction of B (xg) in the reactor that minimizes the recycle rate is (rounded off to two decimal places). Pure A- Recycle AB Pure B• CSTR Holdup 10 m A+B →C т = 10ºхдxв kmol/(h m?) •Product C 100 kmol/h",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "0.09 to 0.11",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2019_CH_q63.webp",
       "neg_marks": 0,
       "id": "2019_CH_q63",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1174,15 +1227,16 @@
       "subject": "Plant Design and Economics",
       "question": ".54 Consider two competing equipment A and B. For a compound interest rate of 10% per Q.54 annum, in order for equipment B to be the economically cheaper option, its minimum life (in years) is (rounded off to the next higher integer). Equipment Capital Cost Yearly Operating Equipment Life (Rs) Cost (Rs) (Years) 80,000 A 20,000 4 15,000 1,60,000 ?",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "8 to 8",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2019_CH_q64.webp",
       "neg_marks": 0,
       "id": "2019_CH_q64",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     },
     {
       "paper": "2019_CH",
@@ -1193,15 +1247,16 @@
       "subject": "Plant Design and Economics",
       "question": "A taxi-car is bought for Rs 10 lakhs. Its salvage value is zero. The expected yearly income after paying all expenses and applicable taxes is Rs 3 lakhs. The compound interest rate is 9% per annum. The discounted payback period (in years), is (rounded off to the next higher integer).",
       "options": null,
-      "answer": null,
-      "confidence": "ocr",
+      "answer": "5 to 5",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2019_CH_q65.webp",
       "neg_marks": 0,
       "id": "2019_CH_q65",
       "year": 2019,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "published_copy"
     }
   ]
 }

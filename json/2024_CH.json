@@ -17,15 +17,16 @@
         "C": "fracture",
         "D": "fissure"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 1,
       "image": "images/2024_CH_q1.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q1",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -41,15 +42,16 @@
         "C": "54",
         "D": "26"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 2,
       "image": "images/2024_CH_q2.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q2",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -65,15 +67,16 @@
         "C": "√𝑞= √𝑝",
         "D": "√𝑞 𝑝 = √𝑝 𝑞"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 3,
       "image": "images/2024_CH_q3.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q3",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -89,15 +92,16 @@
         "C": "45",
         "D": "31"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 4,
       "image": "images/2024_CH_q4.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q4",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -113,15 +117,16 @@
         "C": "50",
         "D": "55"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 5,
       "image": "images/2024_CH_q5.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q5",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -137,15 +142,16 @@
         "C": "(i) hold (ii) wait (iii) culminate (iv) pivots",
         "D": "(i) holds (ii) waits (iii) culminate (iv) pivots"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 6,
       "image": "images/2024_CH_q6.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q6",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -161,15 +167,16 @@
         "C": "10",
         "D": "28"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 7,
       "image": "images/2024_CH_q7.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q7",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -185,15 +192,16 @@
         "C": "T3",
         "D": "T4 0 5 10 15 20 25 30 35 40 45 50 55 60 65 70 0 1000 2000 3000 4000 5000 6000 7000 8000 9000 10000 11000 12000 13000 14000 T1 T2 T3 T4 Installed Capacity (MW) Electricity Generation (MWh) Power Generation Technology Installed Capacity…"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 8,
       "image": "images/2024_CH_q8.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q8",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -209,15 +217,16 @@
         "C": "2",
         "D": "3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 9,
       "image": "images/2024_CH_q9.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q9",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -233,15 +242,16 @@
         "C": "238",
         "D": "283"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "GA",
       "section_qno": 10,
       "image": "images/2024_CH_q10.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q10",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -257,15 +267,16 @@
         "C": "𝑥2 2",
         "D": "− 𝑥2 2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 1,
       "image": "images/2024_CH_q11.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q11",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -281,15 +292,16 @@
         "C": "(3, 4)",
         "D": "(−3, 4)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 2,
       "image": "images/2024_CH_q12.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q12",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -305,15 +317,16 @@
         "C": "𝜋 2",
         "D": "𝜋 3"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 3,
       "image": "images/2024_CH_q13.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q13",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -329,15 +342,16 @@
         "C": "5",
         "D": "6"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 4,
       "image": "images/2024_CH_q14.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q14",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -353,15 +367,16 @@
         "C": "𝛾 𝑅",
         "D": "4𝛾 𝑅"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 5,
       "image": "images/2024_CH_q15.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q15",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -377,15 +392,16 @@
         "C": "𝛼𝑦2 2",
         "D": "𝛼𝑥𝑦 2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 6,
       "image": "images/2024_CH_q16.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q16",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -401,15 +417,16 @@
         "C": "3 × 10−6",
         "D": "3 × 10−4"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 7,
       "image": "images/2024_CH_q17.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q17",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -425,15 +442,16 @@
         "C": "2.0",
         "D": "1.5"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 8,
       "image": "images/2024_CH_q18.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q18",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -449,15 +467,16 @@
         "C": "1.502",
         "D": "1.000 Chemical Engineering (CH)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 9,
       "image": "images/2024_CH_q19.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q19",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -473,15 +492,16 @@
         "C": "100",
         "D": "50"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 10,
       "image": "images/2024_CH_q20.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q20",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -497,15 +517,16 @@
         "C": "0.50, 0.25",
         "D": "0.36, 0.18"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 11,
       "image": "images/2024_CH_q21.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q21",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -521,15 +542,16 @@
         "C": "(−2, 2)",
         "D": "(2, 0.5)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 12,
       "image": "images/2024_CH_q22.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q22",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -545,15 +567,16 @@
         "C": "positive, positive",
         "D": "positive, negative"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 13,
       "image": "images/2024_CH_q23.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q23",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -569,15 +592,16 @@
         "C": "For a given liquid flow rate, the gas flow rate in the loading region is greater than that in the flooding region.",
         "D": "Flooding can never occur for counter-current contact."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 14,
       "image": "images/2024_CH_q24.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q24",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -593,22 +617,23 @@
         "C": "S, P, Q, R, T",
         "D": "P, S, T, Q, R"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 15,
       "image": "images/2024_CH_q25.webp",
       "neg_marks": 0.33,
       "id": "2024_CH_q25",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
       "question_no": 26,
       "page_no": 19,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Engineering Mathematics",
       "question": "Consider a linear homogeneous system of equations Ax = 0, where A is an 𝑛× 𝑛 matrix, x is an 𝑛× 1 vector and 0 is an 𝑛× 1 null vector. Let 𝑟 be the rank of A. For a non-trivial solution to exist, which of the following conditions is/are satisfied?",
       "options": {
@@ -617,22 +642,23 @@
         "C": "𝑟< 𝑛",
         "D": "Determinant of A ≠ 0"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A,C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 16,
       "image": "images/2024_CH_q26.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2024_CH_q26",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
       "question_no": 27,
       "page_no": 19,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Heat Transfer",
       "question": "If the Prandtl number Pr = 0.01, which of the following statements is/are correct?",
       "options": {
@@ -641,22 +667,23 @@
         "C": "The thickness of the momentum boundary layer is much larger than that of the thermal boundary layer.",
         "D": "The momentum diffusivity is much smaller than the thermal diffusivity."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B,D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 17,
       "image": "images/2024_CH_q27.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2024_CH_q27",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
       "question_no": 28,
       "page_no": 20,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Chemical Technology",
       "question": "For the electrolytic cell in a chlor-alkali plant, which of the following statements is/are correct?",
       "options": {
@@ -665,22 +692,23 @@
         "C": "Hydrogen gas is produced at the cathode.",
         "D": "The caustic product stream exits the cathode compartment."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A,C,D",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 18,
       "image": "images/2024_CH_q28.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2024_CH_q28",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
       "question_no": 29,
       "page_no": 20,
       "marks": 1,
-      "type": "MCQ",
+      "type": "MSQ",
       "subject": "Chemical Technology",
       "question": "Which of the following statements with reference to the petroleum/petrochemical industry is/are correct?",
       "options": {
@@ -689,15 +717,16 @@
         "C": "Cumene is manufactured by the catalytic alkylation of benzene with propylene.",
         "D": "Vinyl acetate is manufactured by reacting methane with acetic acid over a palladium catalyst."
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A,B,C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 19,
       "image": "images/2024_CH_q29.webp",
-      "neg_marks": 0.33,
+      "neg_marks": 0,
       "id": "2024_CH_q29",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -708,15 +737,16 @@
       "subject": "Engineering Mathematics",
       "question": "Consider a matrix A = [−5 𝑎 −2 −2], where 𝑎 is a constant. If the eigenvalues of A are −1 and −6, then the value of 𝑎, rounded off to the nearest integer, is ____________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "-2 to -2",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 20,
       "image": "images/2024_CH_q30.webp",
       "neg_marks": 0,
       "id": "2024_CH_q30",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -727,15 +757,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Consider the reaction 𝑁2(𝑔) + 3𝐻2(𝑔) ⇌2𝑁𝐻3(𝑔) in a continuous flow reactor under steady-state conditions. The component flow rates at the reactor inlet are 𝐹𝑁2 0 = 100 mol s−1, 𝐹𝐻2 0 = 300 mol s−1, 𝐹inert 0 = 1 mol s−1. If the fractional conversion of 𝐻2 is 0.60, the outlet flow rate of 𝑁2, in mol s−1, rounded off to the nearest integer, is _________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "40 to 40",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 21,
       "image": "images/2024_CH_q31.webp",
       "neg_marks": 0,
       "id": "2024_CH_q31",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -746,15 +777,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Consider a binary mixture of components 𝐴 and 𝐵 at temperature 𝑇 and pressure 𝑃. Let 𝑉̅𝐴 and 𝑉̅𝐵 be the partial molar volumes of 𝐴 and 𝐵, respectively. At a certain mole fraction of 𝐴, 𝑥𝐴 (𝜕𝑉̅𝐴 𝜕𝑥𝐴 ) 𝑇,𝑃 = 22 cm3 mol−1 and (𝜕𝑉̅𝐵 𝜕𝑥𝐴 ) 𝑇,𝑃 = −18 cm3 mol−1 The value of 𝑥𝐴, rounded off to 2 decimal places, is ________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.44 to 0.46",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 22,
       "image": "images/2024_CH_q32.webp",
       "neg_marks": 0,
       "id": "2024_CH_q32",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -765,15 +797,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Consider the steady, uni-directional, fully-developed, pressure-driven laminar flow of an incompressible Newtonian fluid through a circular pipe of inner radius 5.0 cm. The magnitude of shear stress at the inner wall of the pipe is 0.1 N m−2. At a radial distance of 1.0 cm from the pipe axis, the magnitude of the shear stress, in N m−2, rounded off to 3 decimal places, is ______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.019 to 0.021",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 23,
       "image": "images/2024_CH_q33.webp",
       "neg_marks": 0,
       "id": "2024_CH_q33",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -784,15 +817,16 @@
       "subject": "Heat Transfer",
       "question": "The opposite faces of a metal slab of thickness 5 cm and thermal conductivity 400 W m−1 ℃−1 are maintained at 500 ℃ and 200 ℃. The area of each face is 0.02 m2. Assume that the heat transfer is steady and occurs only in the direction perpendicular to the faces. The magnitude of the heat transfer rate, in kW, rounded off to the nearest integer, is _______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "48 to 48",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 24,
       "image": "images/2024_CH_q34.webp",
       "neg_marks": 0,
       "id": "2024_CH_q34",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -803,15 +837,16 @@
       "subject": "Plant Design and Economics",
       "question": "The capital cost of a distillation column is Rs. 90 lakhs. The cost is to be fully depreciated (salvage value is zero) using the double-declining balance method over 10 years. At the end of two years of continuous operation, the book-value of the column, in lakhs of rupees, rounded off to 1 decimal place, is _______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "57.5 to 57.7",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 25,
       "image": "images/2024_CH_q35.webp",
       "neg_marks": 0,
       "id": "2024_CH_q35",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -827,15 +862,16 @@
         "C": "∆𝑃 𝐿 𝐻2 2𝜇 (𝑦2 𝐻2 − 1) −𝑉 2 (𝑦 𝐻−1)",
         "D": "∆𝑃 𝐿 𝐻2 2𝜇 (1 −𝑦2 𝐻2) −𝑉 2 (𝑦 𝐻−1)"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 26,
       "image": "images/2024_CH_q36.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q36",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -851,15 +887,16 @@
         "C": "659",
         "D": "859"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 27,
       "image": "images/2024_CH_q37.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q37",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -875,15 +912,16 @@
         "C": "5.2",
         "D": "35.2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 28,
       "image": "images/2024_CH_q38.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q38",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -899,15 +937,16 @@
         "C": "4",
         "D": "1 2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 29,
       "image": "images/2024_CH_q39.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q39",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -923,15 +962,16 @@
         "C": "0.0428",
         "D": "0.0316"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 30,
       "image": "images/2024_CH_q40.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q40",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -947,15 +987,16 @@
         "C": "0.085",
         "D": "0.057"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 31,
       "image": "images/2024_CH_q41.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q41",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -971,15 +1012,16 @@
         "C": "1.2",
         "D": "1.1"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 32,
       "image": "images/2024_CH_q42.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q42",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -995,15 +1037,16 @@
         "C": "3.22",
         "D": "5.13"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 33,
       "image": "images/2024_CH_q43.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q43",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1019,15 +1062,16 @@
         "C": "0.022",
         "D": "0.005"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "B",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 34,
       "image": "images/2024_CH_q44.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q44",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1043,15 +1087,16 @@
         "C": "7.28",
         "D": "1.98"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 35,
       "image": "images/2024_CH_q45.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q45",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1067,15 +1112,16 @@
         "C": "1.902",
         "D": "0.502"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 36,
       "image": "images/2024_CH_q46.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q46",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1091,15 +1137,16 @@
         "C": "3𝜋𝑎2",
         "D": "2𝜋𝑎2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "A",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 37,
       "image": "images/2024_CH_q47.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q47",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1115,15 +1162,16 @@
         "C": "−𝐺𝑝1𝐺𝑐2 1 + 𝐺𝑐2𝐺𝑝2 + 𝐺𝑐1𝐺𝑐2𝐺𝑝1",
         "D": "1 1 + 𝐺𝑐2𝐺𝑝2 + 𝐺𝑐1𝐺𝑐2𝐺𝑝1𝐺𝑝2"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 38,
       "image": "images/2024_CH_q48.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q48",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1139,15 +1187,16 @@
         "C": "R, Q, P",
         "D": "Q, R, P"
       },
-      "answer": null,
-      "confidence": "low",
+      "answer": "C",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 39,
       "image": "images/2024_CH_q49.webp",
       "neg_marks": 0.67,
       "id": "2024_CH_q49",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1158,15 +1207,16 @@
       "subject": "Engineering Mathematics",
       "question": "The Newton-Raphson method is used to solve 𝑓(𝑥) = 0, where 𝑓(𝑥) = 𝑒𝑥−5𝑥. If the initial guess 𝑥(0) = 1.0, the value of the next iterate, 𝑥(1), rounded off to 2 decimal places, is ______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "-0.01 to 0.01",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 40,
       "image": "images/2024_CH_q50.webp",
       "neg_marks": 0,
       "id": "2024_CH_q50",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1177,15 +1227,16 @@
       "subject": "Engineering Mathematics",
       "question": "Consider the line integral ∫ 𝑭(𝒓) ⋅𝑑𝒓 𝐶 , with 𝑭(𝒓) = 𝑥 𝒊̂ + 𝑦 𝒋̂ + 𝑧 𝒌̂, where 𝒊̂, 𝒋̂ and 𝒌̂ are unit vectors in the (𝑥, 𝑦, 𝑧) Cartesian coordinate system. The path C is given by 𝒓(𝑡) = cos(𝑡) 𝒊̂ + sin(𝑡) 𝒋̂ + 𝑡 𝒌̂, where 0 ≤𝑡 ≤ 𝜋. The value of the integral, rounded off to 2 decimal places, is _________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4.91 to 4.95",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 41,
       "image": "images/2024_CH_q51.webp",
       "neg_marks": 0,
       "id": "2024_CH_q51",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1196,15 +1247,16 @@
       "subject": "Engineering Mathematics",
       "question": "Consider the ordinary differential equation 𝑥2 𝑑2𝑦 𝑑𝑥2 −𝑥 𝑑𝑦 𝑑𝑥−3𝑦= 0, with the boundary conditions 𝑦(𝑥= 1) = 2 and 𝑦(𝑥= 2) = 17 2 ⁄ . The solution 𝑦(𝑥) at 𝑥= 3 2 ⁄ , rounded off to 2 decimal places, is ___________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4.00 to 4.08",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 42,
       "image": "images/2024_CH_q52.webp",
       "neg_marks": 0,
       "id": "2024_CH_q52",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1215,15 +1267,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Consider the function 𝑓(𝑥, 𝑦, 𝑧) = 𝑥4 + 2 𝑦3 + 𝑧2. The directional derivative of the function at the point 𝑃 (−1, 1, −1) along (𝒊̂ + 𝒋̂), where 𝒊̂ and 𝒋̂ are unit vectors in the x and y directions, respectively, rounded off to 2 decimal places, is _______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1.39 to 1.43",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 43,
       "image": "images/2024_CH_q53.webp",
       "neg_marks": 0,
       "id": "2024_CH_q53",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1234,15 +1287,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "Consider the process in the figure for manufacturing B. The feed to the process is 90 mol% 𝐴 and a close-boiling inert component I. At a particular steady-state: • 𝐵 product rate is 100 kmol h−1 • Single-pass conversion of A in the reactor is 50% • Recycle-to-purge stream flow ratio is 10 The flow rate of A in the purge stream in kmol h−1, rounded off to 1 decimal place, is _____",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "18.1 to 18.3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 44,
       "image": "images/2024_CH_q54.webp",
       "neg_marks": 0,
       "id": "2024_CH_q54",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1253,15 +1307,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Methane combusts with air in a furnace as 𝐶𝐻4 + 2𝑂2 → 𝐶𝑂2 + 2𝐻2𝑂. The heat of reaction 𝛥𝐻𝑟𝑥𝑛 = −880 kJ per mol 𝐶𝐻4 and is assumed to be constant. The furnace is well-insulated and no other side reactions occur. All components behave as ideal gases with a constant molar heat capacity of 44 J mol−1 ℃−1. Air may be considered as 20 mol% 𝑂2 and 80 mol% 𝑁2. The air-fuel mixture enters the furnace at 50 °C. The methane conversion 𝑋 varies with the air-to-methane mole ratio, 𝑟, as 𝑋= 1 −0.1 𝑒−2(𝑟−𝑟𝑠) with 0.9 𝑟𝑠≤𝑟≤1.1 𝑟𝑠 where 𝑟𝑠 is the stoichiometric air-to-methane mole ratio. For 𝑟= 1.05 𝑟𝑠, the exit flue gas temperature in ℃, rounded off to 1 decimal place, is ______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "1719.0 to 1730.0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 45,
       "image": "images/2024_CH_q55.webp",
       "neg_marks": 0,
       "id": "2024_CH_q55",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1272,15 +1327,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "An isolated system consists of two perfectly sealed cuboidal compartments 𝐴 and 𝐵 separated by a movable rigid wall of cross-sectional area 0.1 m2 as shown in the figure. Initially, the movable wall is held in place by latches 𝐿1 and 𝐿2 such that the volume of compartment 𝐴 is 0.1 m3. Compartment 𝐴 contains a monoatomic ideal gas at 5 bar and 400 K. Compartment 𝐵 is perfectly evacuated and contains a massless Hookean spring of force constant 0.3 N m−1 at its equilibrium length (stored elastic energy is zero). The latches 𝐿1 and 𝐿2 are released, the wall moves to the right by 0.2 m, where it is held at the new position by latches 𝐿3 and 𝐿4. Assume all the walls and latches are massless. The final equilibrium temperature, in K, of the gas in compartment 𝐴, rounded off to 1 decimal place, is _________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "396.6 to 397.0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 46,
       "image": "images/2024_CH_q56.webp",
       "neg_marks": 0,
       "id": "2024_CH_q56",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1291,15 +1347,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Ethylene obeys the truncated virial equation-of-state 𝑃𝑉 𝑅𝑇= 1 + 𝐵𝑃 𝑅𝑇 where P is the pressure, V is the molar volume, T is the absolute temperature and B is the second virial coefficient. The universal gas constant 𝑅= 83.14 bar cm3 mol−1K−1. At 340 K, the slope of the compressibility factor vs. pressure curve is −3.538 × 10−3 bar−1. Let 𝐺𝑅 denote the molar residual Gibbs free energy. At these conditions, the value of ( 𝜕𝐺𝑅 𝜕𝑃) 𝑇 , in cm3 mol−1, rounded off to 1 decimal place, is ___________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "-101.0 to -99.0",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 47,
       "image": "images/2024_CH_q57.webp",
       "neg_marks": 0,
       "id": "2024_CH_q57",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1310,15 +1367,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "A metallic spherical particle of density 7001 kg m−3 and diameter 1 mm is settling steadily due to gravity in a stagnant gas of density 1 kg m−3 and viscosity 10−5 kg m−1 s−1. Take 𝑔= 9.8 m s−2. Assume that the settling occurs in the regime where the drag coefficient 𝐶𝐷 is independent of the Reynolds number, and equals 0.44. The terminal settling velocity of the particle, in m s−1, rounded off to 2 decimal places, is ____",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "14.30 to 14.60",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 48,
       "image": "images/2024_CH_q58.webp",
       "neg_marks": 0,
       "id": "2024_CH_q58",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1329,15 +1387,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "Water of density 1000 kg m−3 is pumped at a volumetric flow rate of 3.14 × 10−2 m3 s−1, through a pipe of inner diameter 10 cm and length 100 m, from a large Reservoir 1 to another large Reservoir 2 at a height 50 m above Reservoir 1, as shown in the figure. The flow in the pipe is in the turbulent regime with a Darcy friction factor 𝑓= 0.06, and a kinetic energy correction factor 𝛼= 1. Take 𝑔= 9.8 m s−2. If all minor losses are negligible, and the pump efficiency is 100%, the pump power, in kW, rounded off to 2 decimal places, is ______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "30.40 to 30.50",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 49,
       "image": "images/2024_CH_q59.webp",
       "neg_marks": 0,
       "id": "2024_CH_q59",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1348,15 +1407,16 @@
       "subject": "Fluid Mechanics and Mechanical Operations",
       "question": "A Venturi meter with a throat diameter 𝑑= 2 cm measures the flow rate in a pipe of diameter 𝐷= 6 cm, as shown in the figure. A U-tube manometer is connected to measure the pressure drop. Assume the discharge coefficient is independent of the Reynolds number and geometric ratios. If the volumetric flow rate through the pipe is doubled 𝑄2 = 2𝑄1, the corresponding ratio of the manometer readings ∆ℎ2 ∆ℎ1 ⁄ , rounded off to the nearest integer, is _______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "4 to 4",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 50,
       "image": "images/2024_CH_q60.webp",
       "neg_marks": 0,
       "id": "2024_CH_q60",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1367,15 +1427,16 @@
       "subject": "Process Calculations and Thermodynamics",
       "question": "Heat is available at a rate of 2 kW from a thermal reservoir at 400 K. A two-stage process harnesses this heat to produce power. Stages 1 and 2 reject heat at 360 K and 300 K, respectively. Stage 2 is driven by the heat rejected by Stage 1. If the overall process efficiency is 50% of the corresponding Carnot efficiency, the power delivered by the process, in kW, rounded off to 2 decimal places, is ______",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.24 to 0.26",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 51,
       "image": "images/2024_CH_q61.webp",
       "neg_marks": 0,
       "id": "2024_CH_q61",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1386,15 +1447,16 @@
       "subject": "Chemical Reaction Engineering",
       "question": "A chemostat with cell recycle is shown in the figure. The feed flow rate and culture volume are 𝐹 = 75 L h−1 and 𝑉 = 200 L, respectively. The glucose concentration in the feed CS0 = 15 g L−1. Assume Monod kinetics with specific cell growth rate 𝜇𝑔= 1 CC 𝑑CC 𝑑𝑡= 𝜇𝑚 CS 𝐾𝑆+CS, where 𝜇𝑚= 0.25 h−1 and 𝐾𝑠= 1 g L−1. Assume maintenance and death rates to be zero, input feed to be sterile (CC0 = 0) and steady- state operation. The glucose concentration in the recycle stream, CS1, in g L−1, rounded off to 1 decimal place, is _________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "2.9 to 3.1",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 52,
       "image": "images/2024_CH_q62.webp",
       "neg_marks": 0,
       "id": "2024_CH_q62",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1405,15 +1467,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "Consider the surge drum in the figure. Initially the system is at steady-state with a hold-up 𝑉̅ = 5 m3, which is 50% of full tank capacity, 𝑉𝑓𝑢𝑙𝑙 , and volumetric flow rates 𝐹̅𝑖𝑛= 𝐹̅𝑜𝑢𝑡= 1 m3 h−1. The high hold-up alarm limit 𝑉ℎ𝑖𝑔ℎ= 0.8 𝑉𝑓𝑢𝑙𝑙 while the low hold-up alarm limit 𝑉𝑙𝑜𝑤= 0.2 𝑉𝑓𝑢𝑙𝑙. A proportional (P-only) controller manipulates the outflow to regulate the hold-up 𝑉 as 𝐹𝑜𝑢𝑡= 𝐾𝑐(𝑉−𝑉̅) + 𝐹̅𝑜𝑢𝑡. At 𝑡= 0, 𝐹𝑖𝑛 increases as a step from 1 m3 h−1 to 2 m3 h−1. Assume linear control valves and instantaneous valve dynamics. Let 𝐾𝑐 𝑚𝑖𝑛 be the minimum controller gain that ensures 𝑉 never exceeds 𝑉ℎ𝑖𝑔ℎ. The value of 𝐾𝑐 𝑚𝑖𝑛 , in ℎ−1, rounded off to 2 decimal places, is _________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "0.32 to 0.34",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 53,
       "image": "images/2024_CH_q63.webp",
       "neg_marks": 0,
       "id": "2024_CH_q63",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1424,15 +1487,16 @@
       "subject": "Instrumentation and Process Control",
       "question": "A PD controller with transfer function 𝐺𝑐 is used to stabilize an open-loop unstable process with transfer function 𝐺𝑝, where 𝐺𝑐= 𝐾𝑐 𝜏𝐷𝑠+ 1 (𝜏𝐷 20) 𝑠+ 1 , 𝐺𝑝= 1 (𝑠−1)(10𝑠+ 1) and time is in minutes. From the necessary conditions for closed-loop stability, the maximum feasible value of 𝜏𝐷, in minutes, rounded off to 1 decimal place, is ____________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "22.1 to 22.3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 54,
       "image": "images/2024_CH_q64.webp",
       "neg_marks": 0,
       "id": "2024_CH_q64",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     },
     {
       "paper": "2024_CH",
@@ -1443,15 +1507,16 @@
       "subject": "Mass Transfer",
       "question": "Consider a tray-column of diameter 120 cm. Each downcomer has a cross-sectional area of 575 cm2. For a tray, the percentage column cross-sectional area not available for vapour flow due to the downcomers, rounded off to 1 decimal place, is _____________",
       "options": null,
-      "answer": null,
-      "confidence": "low",
+      "answer": "10.0 to 10.3",
+      "confidence": "high",
       "section": "CH",
       "section_qno": 55,
       "image": "images/2024_CH_q65.webp",
       "neg_marks": 0,
       "id": "2024_CH_q65",
       "year": 2024,
-      "slot": "CH"
+      "slot": "CH",
+      "answer_source": "official"
     }
   ]
 }
