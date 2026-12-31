@@ -274,7 +274,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "(A) 0.06",
+      "question": "Refer to the question image below.",
       "options": {
         "A": "Option (A) — see image",
         "B": "Option (B) — see image",
@@ -811,7 +811,7 @@
         "A": "P - II, Q - III, R - I, S - IV",
         "B": "P-II, Q - IV, R - I, S - II",
         "C": "P-III, Q - IV, R - II, S - I",
-        "D": "P-I, Q-IV,R-III, S-II CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH) Q.34 - Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative marks)."
+        "D": "P-I, Q-IV,R-III, S-II"
       },
       "answer": null,
       "confidence": "ocr",

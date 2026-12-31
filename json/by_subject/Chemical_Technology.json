@@ -1410,7 +1410,7 @@
         "A": "P - II, Q - III, R - I, S - IV",
         "B": "P-II, Q - IV, R - I, S - II",
         "C": "P-III, Q - IV, R - II, S - I",
-        "D": "P-I, Q-IV,R-III, S-II CH - GATE Graduate Aptitude Test in Engineering 2021 2021 Organising Institute - IIT Bombay Chemical Engineering (CH) Q.34 - Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative marks)."
+        "D": "P-I, Q-IV,R-III, S-II"
       },
       "answer": null,
       "confidence": "ocr",
@@ -1568,7 +1568,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "",
+      "question": "Which one of the following options represents the major components of oleum?",
       "options": {
         "A": "Sulfuric acid and nitric acid",
         "B": "Concentrated sulfuric acid and petroleum jelly",
@@ -1616,7 +1616,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "",
+      "question": "Match the products in Group 1 with the manufacturing processes in Group 2 listed in the table below. Group 1 Group 2 P) Acetaldehyde I) Sulfate process Q) Sulfuric acid II) Electric furnace process R) Pulp III) Wacker process S) Phosphorus IV) Contact process",
       "options": {
         "A": "P-III, Q-IV, R-I, S-II",
         "B": "P-III, Q-I, R-IV, S-II",
@@ -1640,7 +1640,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "",
+      "question": "In an ammonia manufacturing facility, the necessary hydrogen is generated from methane. The facility consists of the following process units - P: Methanator, Q: CO shift convertor, R: CO2 stripper, S: Reformer, T: Ammonia convertor The correct order of these units, starting from methane feed is",
       "options": {
         "A": "S, Q, R, P, T",
         "B": "P, Q, R, S, T",
@@ -1688,7 +1688,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "",
+      "question": "Which of the following statements with reference to the petroleum/petrochemical industry is/are correct?",
       "options": {
         "A": "Catalytic hydrocracking converts heavier hydrocarbons to lighter hydrocarbons.",
         "B": "Catalytic reforming converts straight-chain hydrocarbons to aromatics.",
@@ -1712,7 +1712,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "",
+      "question": "In the production of polyvinyl chloride (PVC) from ethylene and chlorine, the sequential order of reactions is",
       "options": {
         "A": "Chlorination followed by Dehydrochlorination",
         "B": "Dehydrochlorination followed by Chlorination",
@@ -1736,7 +1736,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "",
+      "question": "In the CONTACT PROCESS for manufacturing sulphuric acid, the reaction converting SO2 to SO3 is",
       "options": {
         "A": "Exothermic and reversible",
         "B": "Endothermic and reversible",

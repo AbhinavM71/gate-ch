@@ -567,7 +567,7 @@
         "A": "I-E II-C III-D IV-B V-A",
         "B": "I-C II-D III-A IV-B V-C",
         "C": "I-C II-D III-E IV-A V-D",
-        "D": "I-D II-C III-A IV-E V-C S No Measurement Device S No Measured Quantity I Bourdon Gauge A Temperature II Orifice Plate meter B Concentration III Pyrometer C Pressure IV Colorimeter D Flow rate V Pirani Gauge E Liquid level"
+        "D": "I-D II-C III-A IV-E V-C"
       },
       "answer": null,
       "confidence": "low",
