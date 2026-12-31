@@ -133,10 +133,18 @@ async function init() {
   applyTheme(prefs.theme || "light");
 
   const [allRes, papersRes, meRes, authCfg] = await Promise.all([
-    fetch("/api/questions").then((r) => r.json()).catch(() => fetch("/json/all_questions.json").then((r) => r.json())),
-    fetch("/api/papers").then((r) => r.json()),
-    fetch("/api/auth/me", { headers: authHeaders() }).then((r) => r.json()).catch(() => ({ user: null, activity: null })),
-    fetch("/api/auth/config").then((r) => r.json()).catch(() => ({ google_client_id: "" })),
+    fetch("api/questions")
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .catch(() => fetch("json/all_questions.json").then((r) => r.json())),
+    fetch("api/papers")
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .catch(() => null),
+    fetch("api/auth/me", { headers: authHeaders() })
+      .then((r) => (r.ok ? r.json() : { user: null, activity: null }))
+      .catch(() => ({ user: null, activity: null })),
+    fetch("api/auth/config")
+      .then((r) => (r.ok ? r.json() : { google_client_id: "" }))
+      .catch(() => ({ google_client_id: "" })),
   ]);
   state.googleClientId = authCfg?.google_client_id || "";
 
@@ -144,7 +152,21 @@ async function init() {
   state.allQuestions.forEach((q) => {
     state.byId[q.id] = q;
   });
-  state.papers = papersRes.papers || [];
+  if (papersRes && Array.isArray(papersRes.papers)) {
+    state.papers = papersRes.papers;
+  } else {
+    const pmap = {};
+    state.allQuestions.forEach((q) => {
+      const pid = q.paper;
+      if (!pid) return;
+      if (!pmap[pid]) {
+        pmap[pid] = { id: pid, paper: pid.replace("_", " "), year: q.year || 0, total_questions: 0, has_answers: 0 };
+      }
+      pmap[pid].total_questions += 1;
+      if (q.answer) pmap[pid].has_answers += 1;
+    });
+    state.papers = Object.values(pmap).sort((a, b) => (a.year - b.year) || a.id.localeCompare(b.id));
+  }
   state.subjects = Object.keys(allRes.subjects || {}).sort();
 
   if (meRes && meRes.user) {
@@ -637,7 +659,7 @@ function renderQuestionCardHtml(q, examResp) {
   }
 
   const imgHtml = q.image
-    ? `<img class="q-card-img" src="/${q.image}" alt="${q.id}" loading="lazy" onclick="openLightbox('/${q.image}')" />`
+    ? `<img class="q-card-img" src="${q.image}" alt="${q.id}" loading="lazy" onclick="openLightbox('${q.image}')" />`
     : "";
 
   let statusBadge = "";
@@ -884,7 +906,7 @@ function renderExamQuestion() {
 
   if (q.image) {
     $("exam-q-image-wrap").classList.remove("hidden");
-    $("exam-q-image").src = `/${q.image}`;
+    $("exam-q-image").src = `${q.image}`;
     $("exam-q-image").classList.toggle("hidden", !state.showExamImg);
     $("btn-toggle-img").textContent = state.showExamImg ? "Hide Image" : "Show Image";
   } else {
