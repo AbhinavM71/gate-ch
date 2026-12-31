@@ -184,12 +184,12 @@ def create_user(email: str, password: str, name: str = "", db=None) -> tuple[Opt
     if db is None:
         db = get_db()
     email_norm = (email or "").strip().lower()
-    if not email_norm or "@" not in email_norm:
-        return None, "Please enter a valid email address."
+    if not email_norm or len(email_norm) < 3 or " " in email_norm:
+        return None, "Please enter a valid user ID or email (at least 3 characters, no spaces)."
     if not password or len(password) < 3:
         return None, "Password must be at least 3 characters."
     if db.users.find_one({"email": email_norm}):
-        return None, "An account with this email already exists."
+        return None, "An account with this user ID / email already exists."
 
     now = utc_now_iso()
     user_id = f"usr-{uuid.uuid4().hex[:10]}"
@@ -306,10 +306,10 @@ def update_user_settings(
         updates["name"] = name.strip()
     if email is not None and email.strip():
         email_norm = email.strip().lower()
-        if "@" not in email_norm:
-            return None, "Invalid email format."
+        if len(email_norm) < 3 or " " in email_norm:
+            return None, "Invalid user ID or email format."
         if email_norm != user["email"] and db.users.find_one({"email": email_norm}):
-            return None, "That email is already registered to another account."
+            return None, "That user ID / email is already registered to another account."
         updates["email"] = email_norm
     if new_password is not None and new_password != "":
         if len(new_password) < 3:

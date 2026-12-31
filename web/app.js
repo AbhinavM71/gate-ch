@@ -189,7 +189,6 @@ async function init() {
   }
 
   syncAuthUI();
-  initGoogleSignIn();
   populateDropdowns();
   restoreBankPrefs();
   bindEvents();
@@ -1355,7 +1354,6 @@ function openAuthModal(mode = "login", reason = "") {
   }
   $("auth-error").classList.add("hidden");
   $("auth-modal").classList.remove("hidden");
-  initGoogleSignIn();
 }
 
 function bindAuthAndSettingsEvents() {

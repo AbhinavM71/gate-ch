@@ -36,7 +36,6 @@
     }
   }
   </script>
-  <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
 <body>
   <!-- Top App Header (hidden during active exam mode) -->
@@ -375,8 +374,8 @@
             <input type="text" id="set-name" placeholder="Your name" />
           </div>
           <div class="form-group">
-            <label for="set-email">Account Email</label>
-            <input type="email" id="set-email" required placeholder="you@example.com" />
+            <label for="set-email">User ID / Email</label>
+            <input type="text" id="set-email" required placeholder="your-user-id or email" />
           </div>
           <div class="form-actions">
             <span class="form-msg" id="settings-profile-msg"></span>
@@ -454,14 +453,7 @@
         <p id="auth-reason" class="auth-sub">Sync mock scores, bookmarks &amp; subject filters.</p>
       </div>
 
-      <div id="google-signin-wrap" class="google-signin-wrap">
-        <div id="google-btn-container" class="google-btn-container"></div>
-        <div id="google-not-configured" class="auth-hint hidden">
-          Google Sign-In is not configured yet (<code>GOOGLE_CLIENT_ID</code> missing).
-        </div>
-      </div>
-
-      <div id="email-auth-section" class="email-auth-section hidden">
+      <div id="email-auth-section" class="email-auth-section">
         <div class="auth-tabs">
           <button type="button" class="auth-tab active" data-auth-mode="login" id="tab-auth-login">Sign In</button>
           <button type="button" class="auth-tab" data-auth-mode="signup" id="tab-auth-signup">Create Account</button>
@@ -472,12 +464,12 @@
             <input type="text" id="auth-name" placeholder="Your name" />
           </div>
           <div class="form-group">
-            <label for="auth-email">Email</label>
-            <input type="email" id="auth-email" required placeholder="admin@example.com" />
+            <label for="auth-email">User ID / Email</label>
+            <input type="text" id="auth-email" autocomplete="username" required placeholder="Enter user ID or email" />
           </div>
           <div class="form-group">
             <label for="auth-password">Password</label>
-            <input type="password" id="auth-password" required placeholder="Password" />
+            <input type="password" id="auth-password" autocomplete="current-password" required placeholder="Password" />
           </div>
           <button type="submit" class="btn btn-primary" id="auth-submit-btn" style="width:100%;">Sign In</button>
         </form>
@@ -486,8 +478,6 @@
       <div class="auth-error hidden" id="auth-error"></div>
 
       <div class="auth-footer-links">
-        <button type="button" class="auth-link-btn" id="btn-toggle-email-auth">Admin login</button>
-        <span>·</span>
         <a href="web/terms.html" target="_blank" rel="noopener noreferrer">Terms</a>
         <span>·</span>
         <a href="web/privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a>
@@ -538,6 +528,6 @@
     <a href="web/terms.html">Terms of Service</a>
   </footer>
 
-  <script src="web/app.js?v=5"></script>
+  <script src="web/app.js?v=6"></script>
 </body>
 </html>
