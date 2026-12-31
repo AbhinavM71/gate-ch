@@ -10,7 +10,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "Given i = V-1, the ratio is given by",
+      "question": "Given i = v-T , the ratio {+3) is given by",
       "options": {
         "A": "i",
         "B": "- 2",
@@ -34,7 +34,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "The value of \"a\" for which the following set of equations y+2z =0 2x+y+z =0 ax+2y =0 have non-trivial solution, is",
+      "question": "The value of \"a\" for which the following set of equations Q.2 y+2z=0 2x+y+z=0 ax+2y =0 have non-trivial solution, is",
       "options": {
         "A": "0",
         "B": "8",
@@ -58,8 +58,13 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "The initial condition for which the following equation Q.3 (x° +2x)dy -= 2(x+1)y; y(xo)= y has infinitely many solutions, is (A)y(x=0)=5 B) 1x=0)=1 (C) y(x=2)=1 (D) y(x=-2)= 0",
-      "options": null,
+      "question": "The initial condition for which the following equation Q.3 (s+2x)8=2(x+N)y: M(x)=% has infinitely many solutions, is",
+      "options": {
+        "A": "y(x =0)= 5",
+        "B": "y(x=0)= 1",
+        "C": "y(x=2)=1",
+        "D": "y(x=-2)=0"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -77,8 +82,13 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Instrumentation and Process Control",
-      "question": "Given that the Laplace transform of the function below over a single period 0 <1 < 2 •(1-e\")\", the Laplace transform of the periodic function over 0 < 1 < ∞o is J(1)| →t (A) -(1- e) )-(1-) (0)=(-e) (D) - tanh 5 CH- 2/36 S/121 Food/06-CH-1B",
-      "options": null,
+      "question": "Given that the Laplace transform of the function below over a single period 0 <1 <2 Q.4 is → (1-e**), the Laplace transform of the periodic function over 0 < 1 < oo is 1()| 2 (A)-(1-e (1-)) (0)=(+e) (D) \"tạnh ?",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -96,7 +106,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "If Ta and Te are theboiling points of pure A and pure B respectively and TAB is that of a non-homogeneous immiscible mixture of A and B, then",
+      "question": "If Ta and Te are the boiling points of pure A and pure B respectively and TAB is that Q.5 of a non-homogeneous immiscible mixture of A and B, then",
       "options": {
         "A": "ТАв < Ta and TB",
         "B": "Tав > Ta and Tв",
@@ -120,7 +130,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "The state of an ideal gas is changed from (Ti, Pi) to (T2, Pz) in a constant volume process. To calculate the change in enthalpy, Ah, ALL of the following properties/variables are required.",
+      "question": "The state of an ideal gas is changed from (Ti, Pi) to (T2, Pz) in a constant volume Q.6 process. To calculate the change in enthalpy, Ah, ALL of the following properties/variables are required. (A) Cr,PI, P2 (B) Cp, T1, T2 (C)Cp, Tı, T2, Pı,P2 (D) Cr, Pı, P2, Ti, T2",
       "options": {
         "A": "Cv, PI, P2",
         "B": "Cр, T1, T2",
@@ -144,7 +154,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "The change in entropy of the system, ASsys, undergoing a cyclic irreversible process is",
+      "question": "The change in entropy of the system, ASsys, undergoing a cyclie irreversible process is",
       "options": {
         "A": "greater than 0",
         "B": "equal to zero",
@@ -168,7 +178,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "Parameters \"a' and 'b' in the van der Waals and other cubic equations of state Q.8 represent",
+      "question": "Parameters \"a\" and \"b' in the van der Waals and other cubic equations of state Q.8 represent",
       "options": {
         "A": "a - molecular weight b - molecular polarity",
         "B": "a -- molecular size b -- molecular attraction",
@@ -192,7 +202,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "If m,, m,, m\",, m, are molar, partial molar, residual and excess properties respectively for a pure species \"i\", the mixture property M of a binary non-ideal mixture of components 1 and 2, is given by",
+      "question": "If m,, m,, m,, m, are molar, partial molar, residual and excess properties respectively for a pure species \"i\", the mixture property M of a binary non-ideal mixture of components 1 and 2, is given by",
       "options": {
         "A": "x,mi +x,mz",
         "B": "x,m\"+x,m\"",
@@ -216,7 +226,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "Consider a soap film bubble of diameter D. If the external pressure is P. and the surface tension of the soap film is o , the expression for the pressure inside the bubble is",
+      "question": "Consider a soap film bubble of diameter D. If the external pressure is P, and the surface tension of the soap film is o, the expression for the pressure inside the bubble is",
       "options": {
         "A": "P. 20",
         "B": "P.+ D 40",
@@ -264,7 +274,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
-      "question": "Size reduction of coarse hard solids using a crusher is accomplished by",
+      "question": "Size reduction of coarse hard solids using a crusher is accomplished by Q.12",
       "options": {
         "A": "attrition",
         "B": "compression",
@@ -288,7 +298,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
-      "question": "In constant pressure filtration, the rate of filtration follows the relation (v: filtrate volume, t: time, k and c: constants ). dv",
+      "question": "Bpacl Q.13 In constant pressure filtration, the rate of filtration follows the relation (v: filtrate volume, /: time, k and c: constants ). dy",
       "options": {
         "A": "dv =kv +c",
         "B": "di dt kv+ c dv",
@@ -360,7 +370,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Instrumentation and Process Control",
-      "question": "An operator was told to control the temperature of a reactor at 60 °C. The operator set the set-point of the temperature controller at 60. The scale actually indicated 0 to 100% of a temperature range of 0 to 200 °C. This caused a runaway reaction by over- pressurizing the vessel, which resulted in injury to the operator. The actual set-point temperature was",
+      "question": "An operator was told to control the temperature of a reactor at 60 °C. The operator set the set-point of the temperature controller at 60. The scale actually indicated 0 to 100% of a temperature range of 0 to 200 °C. This caused a runaway reaction by over- pressurizing the vessel, which resulted in injury to the operator. The actual set-point temperature was (A) 200 °C (B) 60 °C 120 °C (D) 100 °C (C)",
       "options": {
         "A": "200 °C",
         "B": "60 °C",
@@ -384,7 +394,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
-      "question": "Select the most appropriate pump from Group 2 to handle each fluid flow given in Group 1. Group! Group 2 P. Highly viscous fluid flow (1) piston pump Q. Fluid containing large amount of (2) gear pump abrasive solids (3) plunger pump (4) centrifugal pump",
+      "question": "Select the most appropriate pump from Group 2 to handle each fluid flow given in Q.17 Group 1. Groupl Group 2 P. Highly viscous fluid flow (1) piston pump Q. Fluid containing large amount of (2) gear pump abrasive solids (3) plunger pump (4) centrifugal pump",
       "options": {
         "A": "P-(2), Q-(1)",
         "B": "P-(2), Q-(4)",
@@ -456,7 +466,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "In the Sulfite process for paper manufacture, the 'cooking liquor' is Q.20",
+      "question": "In the Sulfite process for paper manufacture, the 'cooking liquor' is",
       "options": {
         "A": "magnesium bisulfite and sulfur dioxide in acid medium",
         "B": "magnesium sulfite and magnesium dicarbonate",
@@ -480,7 +490,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Engineering Mathematics",
-      "question": "If z = x+ iy is a complex number, where i = V-T then the derivative of zz at 2 + i is",
+      "question": "If z = x+ iy is a complex number, where i = V-1 then the derivative of zz at 2+ i is",
       "options": {
         "A": "0",
         "B": "2",
@@ -504,7 +514,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Engineering Mathematics",
-      "question": "4and Bare two 3x3 matrix such that -2 4 4= 1 2 B=0 1 L0 4 4 and AB = 0. Then the rank of matrix B is",
+      "question": "4and Bare two 3x3 matrix such that 4 - 2 4= 1 2 ,B=0 4 4 and AB = 0. Then the rank of matrix B is",
       "options": {
         "A": "r=2",
         "B": "r <3",
@@ -528,8 +538,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Engineering Mathematics",
-      "question": "The solution of the following differential equation đx + J(x° - 1) = 2x dx is (D) 2x+ cxe 1 (A) 0 (B) 2 + ce (C) ç,x +c_x\"",
-      "options": null,
+      "question": "The solution of the following differential equation Q.23 ×đУ+›(х-1)=2х' dx is (A) 0 (B) 2 + ce (D) 2x + cxel (C) ç*+c_**",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -547,7 +562,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "The directional derivative of j=- 5Vx+y at (1,1) in the direction of b = i -j is",
+      "question": "The directional derivative of ≤=½Vґ+y at (1,1) in the direction of b =i-j is (A) 0 (B)1/v2 (C) N2 (D) 2",
       "options": {
         "A": "O",
         "B": "1/V2",
@@ -571,7 +586,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Engineering Mathematics",
-      "question": "Evaluate the following integral (n *0) [(-xy\"dx +x\"ydy) within the area of a triangle with vertices (0,0), (1,0) and (1,1) (counter-clockwise)",
+      "question": "Evaluate the following integral (n#0) {—хy\"dx+х\"ydy) within the area of a triangle with vertices (0,0), (1,0) and (1,I) (counter-clockwise) (B) 1/(n+ 1) (A) 0 (C) 1/2 (D) n/2",
       "options": {
         "A": "0",
         "B": "1/(n + 1)",
@@ -595,8 +610,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Engineering Mathematics",
-      "question": "The family of curves that is orthogonal to xу=c is (A) y = с,х (C) y +x = c, (B) y = с,/х (D) y'-x' = c,",
-      "options": null,
+      "question": "The family of curves that is orthogonal to ху = с is",
+      "options": {
+        "A": "y = с,х",
+        "B": "у =с,/x",
+        "C": "y +* = c,",
+        "D": "y° -* = c,"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -614,8 +634,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Instrumentation and Process Control",
-      "question": "The Laplace transform of (1) = T is (A) = (B)- (c)} (D) does not exist",
-      "options": null,
+      "question": "The Laplace transform of is =/ (v) (B) T 1w/- (C) (D) does not exist s?",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -633,7 +658,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Engineering Mathematics",
-      "question": "The thickness of a conductive coating in micrometers has a probability density function of 600x for 100 um < x < 120um. The mean and the variance of the coating thickness is",
+      "question": "The thickness of a conductive coating in micrometers has a probability density function of 600x for 100 um <x < 120um. The mean and the variance of the coating thickness is (1 ш, 108.39 шm? (B) 33.83 um, 1 um\" (C) 105 um, 11 pm? (D) 109.39 um, 33.83 шm?",
       "options": {
         "A": "1 um, 108.39 um?",
         "B": "33.83 um, 1 um?",
@@ -657,7 +682,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "If the percent humidity of air (30 °C, total pressure 100 kPa ) is 24 % and the saturation pressure of water vapor at that temperature is 4 kPa, the percent relative humidity and the absolute humidity of air are",
+      "question": "If the percent humidity of air (30 °C, total pressure 100 kPa ) is 24% and the Q.29 saturation pressure of water vapor at that temperature is 4 kPa, the percent relative humidity and the absolute humidity of air are",
       "options": {
         "A": "25.2, 0.0062",
         "B": "25, 0.0035",
@@ -681,7 +706,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "For the two paths as shown in the figure, one reversible and one irreversible, to Q.30 change the state of the system from a to b, IRREV P REV",
+      "question": "For the two paths as shown in the figure, one reversible and one irreversible, to Q.30 change the state of the system from a to b, IRREV REV (A)AU, Q. Ware same (B) AU is same (C) Q. W are same (D) AU, Q are different",
       "options": {
         "A": "AU, Q, W are same",
         "B": "AU is same",
@@ -705,8 +730,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "For a pure substance, the Maxwell's relation obtained from the fundamental property relation du = Tds-Pdv is (A) (дT/дv)s = - (aP/Ôs)v B) (дР/O)v = (дs/дv)т (C) (дT/aP)s = (ôv/đs)P (D) (дv/đT)р. = - (дs/2P)T",
-      "options": null,
+      "question": "For a pure substance, the Maxwell's relation obtained from the fundamental property relation du = Tds-Pdv is",
+      "options": {
+        "A": "(ĐT/дv)ş=-(aP/дs)v",
+        "B": "(SP/ỜT)v = (0s/ôv)T",
+        "C": "(ơT/aP)s=(ôv/ôs)P",
+        "D": "(ôv/8T)р:= -(дs/дP)+"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -724,8 +754,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "Which of the following represents the Carnot cycle ( ideal engine) ? (A) (B) P (C) (D) T 2 kg of steam in a piston-cylinder device at 400 kPa and 175 °C undergoes a mechanically reversible, isothermal compression to a final pressure such that the steam becomes just saturated. What is the work, W, required for the process. Data: T= 175°C, P = 400 kPa -- v = 0.503 m?/kg, u = 2606 kJ/kg, s = 7.055 kJ/kg-K T= 175°C, satd. vapor -- v = 0.216 m/kg, u = 2579 kJ/kg, s = 6.622 kJ/kg-K (A) 0 kJ (B) 230 kJ (C) 334 kJ (D) 388 kJ CH- 8/36",
-      "options": null,
+      "question": "Which of the following represents the Carnot cycle ( ideal engine) ?",
+      "options": {
+        "A": "Option (A) — see figure",
+        "B": "Option (B) — see figure",
+        "C": "Option (C) — see figure",
+        "D": "Option (D) — see figure"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -743,7 +778,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "Vapor phase hydration of C_H4 to ethanol by the following reaction C2H+ (g) + H,O (g) +> C.HsOH (g) attains equilibrium at 400 K and 3 bar. The standard Gibbs free energy change of reaction at these conditions is Ag° = 4000 J/mol. For 2 moles of an equimolar feed of ethylene and steam, the equation in terms of the extent of reaction s (in mols) at equilibrium is E(2-8)",
+      "question": "Vapor phase hydration of C.H, to ethanoi by the following reaction Q.34 C.Hu (g) + H,O(g) + C:HsOH (g) attains equilibrium at 400 K and 3 bar. The standard Gibbs free energy change of reaction at these conditions is Ag° = 4000 J/mol. For 2 moles of an equimolar feed of ethylene and steam, the equation in terms of the extent of reaction s (in mols) at equilibrium is =(2-E) (1-8)*",
       "options": {
         "A": "(1-8) -0.3 = 0",
         "B": "(1- E) - 0.9 = 0 E(2-E) 6(2-8)",
@@ -767,7 +802,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "A pipeline system carries crude oil of density 800 kg/m. The volumetric flow rate at point 1 is 0.28 m/s. The cross sectional areas of the branches 1,2 and 3 are 0.012, 0.008 and 0.004 m' respectively. All the three branches are in a horizontal plane and the friction is negligible. If the pressures at the points 1 and 3 are 270 kPa and 240 kPa respectively, then the pressure at point 2 is Outlet P, P, Inlet Outlet",
+      "question": "A pipeline system carries crude oil of density 800 kg/m\". The volumetric flow rate at point I is 0.28 m/s. The cross sectional areas of the branches 1,2 and 3 are 0.012, 0.008 and 0.004 m* respectively. All the three branches are in a horizontal plane and the friction is negligible. If the pressures at the points 1 and 3 are 270 kPa and 240 kPa respectively, then the pressure at point 2 is Outlet Inlet Outiet",
       "options": {
         "A": "202 kPa",
         "B": "240 kPa",
@@ -791,7 +826,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "The figure shows the idealized view of a return elbow or U bend, which is connected to two pipes by flexible hoses that transmit no force. Water with density 1000 kg/m\" flows at velocity of 10 m/s through the pipe, which has a uniform ID of 0.Im. The gauge pressure at points 1 and 2 are 304 kPa and 253 kPa respectively. The horizontal force F required to keep the elbow in position is Flow out F Flexible couplin Flow in",
+      "question": "The figure shows the idealized view of a return elbow or U bend, which is connected to two pipes by flexible hoses that transmit no force. Water with density 1000 kg/m? flows at velocity of 10 m/s through the pipe, which has a uniform ID of 0.1m. The gauge pressure at points 1 and 2 are 304 kPa and 253 kPa respectively. The horizontal force F required to keep the elbow in position is 2 Flow out F Flexible coupling Flow in",
       "options": {
         "A": "1574 N",
         "B": "1970 N",
@@ -815,8 +850,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
-      "question": "A tube of diameter D and length L is initially filled with a liquid of density p and viscosity u. It is then pushed out by the application of a constant force F to the plunger as shown in the figure. Assuming laminar flow and pseudo steady state, the time required to expel one half of the liquid out of the tube is F- Зтрі: (A) 3трD? (B) 6лuL (C) (D) ETUDL CH- 10/36 S/121 Food/06-CH-2B",
-      "options": null,
+      "question": "A tube of diameter D and length L is initially filled with a liquid of density p and viscosity f.It is then pushed out by the application of a constant force F to the plunger as shown in the figure. Assuming laminar flow and pseudo steady state, the time required to expel one half of the liquid out of the tube is F - Зпрї (A) F 3прD= (B) (C)- (D) STMDL F",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -834,7 +874,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
-      "question": "The figure shows a series-parallel configuration of three identical centrifugal pumps. The head increase AH across a single such pump varies with flowrate Q according to AH = a-bQ. The expression for the total head increase AH = H, - H, in terms of a and b and the total flowrate Q, for this configuration is given by 2,12 H2 H 2,/2",
+      "question": "The figure shows a series-parallel configuration of three identical centrifugal pumps. Q.38 The head increase AHacross a single such pump varies with flowrate @according to AH = a-bQ. The expression for the total head increase AH = H2 - H, in terms of a and b and the total flowrate Q, for this configuration is given by H2 H 2, 2,/2 (A)2a-5b0 (B) 2a-bQ, (C) 2a- 2bQ} (D) a- bQ}",
       "options": {
         "A": "2a-3b0?",
         "B": "2a- bQ?",
@@ -858,7 +898,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
-      "question": "The pressure differential across a venturimeter, inclined at 45° to the vertical (as shown in the figure) is measured with the help of a manometer to estimate the flowrate of a fluid flowing through it. If the density of the flowing fluid is p and the density of the manometer fluid is Pm, the velocity of the fluid at the throat can be obtained from the expression Flow",
+      "question": "The pressure differential across a venturimeter, inclined at 45° to the vertical (as 0.39 shown in the figure) is measured with the help of a manometer to estimate the flowrate of a fluid flowing through it. If the density of the flowing fluid is p and the density of the manometer fluid is Pm, the velocity of the fluid at the throat can be obtained from the expression Flow",
       "options": {
         "A": "V3 - VỈ_ M(P..-P) + Hsin 45°",
         "B": "V -V3_ hp= + Hsin 45°",
@@ -882,7 +922,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
-      "question": "In the Stokes regime, the terminal velocity of particles for centrifugal sedimentation is given by U, =ar(, -pla?/18/ where, @ : angular velocity; r : distance of the particle from the axis of rotation; Pp : density of the particle; P : density of the fluid; dp: diameter of the particle and u : viscosity of the fluid. In a Bowl centrifugal classifier operating at 60 rpm with water (u = 0.001 kg/m.s), the time taken for a particle (dp = 0.0001 m, sp.gr = 2.5 ) in seconds to traverse a distance of 0.05 m from the liquid surface is Axis of Surface of rotation liquid Bowl wal 20 cm",
+      "question": "In the Stokes regime, the terminal velocity of particles for centrifugal sedimentation Q.40 is given by U,=∞r(„-p)ď?/18р where, @ : angular velocity; r : distance of the particle from the axis of rotation; Pp: density of the particle; p : density of the fluid; dp: diameter of the particle and # : viscosity of the fluid. In a Bowl centrifugal classifier operating at 60 rpm with water (u = 0.001 kg/m.s), the time taken for a particle (d, = 0.0001 m, sp.gr = 2.5 ) in seconds to traverse a distance of 0.05 m from the liquid surface is Axis of Surface of rotation liquid Bowl wall 20 cm",
       "options": {
         "A": "4.8",
         "B": "5.8",
@@ -906,7 +946,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "For the two long concentriccylinders with surface areas A, and Az, the view factor F2 is given by 2",
+      "question": "For thetwo longconcentric cylinders with surface areas 4, and 4z, the view factor Fz is given by 2 1",
       "options": {
         "A": "0",
         "B": "1",
@@ -930,7 +970,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "The composite wall of an oven consists of three materials A, B and C. Under steady state operating conditions, the outer surface temperature Tso is 20 °C, the inner surface temperature Ts is 600 °C and the oven air temperature is T. = 800 °C. For the following data thermal conductivities k, = 20 W/(m K) and kc=50 W/(m K), thickness LA = 0.3m, LB= 0.15m and Lc= 0.15m inner-wall heat transfer coefficient h = 25 W/(m' K), the thermal conductivity k, (W/(mK) of the material B, is calculated as Ts.1 air Is.0 kc KB h = 25 W/m'K LB Lc.",
+      "question": "The composite wall of an oven consists of three materials A, B and C. Under steady state operating conditions, the outer surface temperature Tsa is 20 °C, the inner surface temperature Ts is 600 °C and the oven air temperature is T.= 800 °C. For the following data thermal conductivities k, = 20 W/(m K) and kc=50 W/(m K), hickness La = 0.3m, LB= 0.15m and Lc= 0.15m inner-wall heat transfer coefficient h = 25 W/(m'K) the thermal conductivity k, (W/(mK) of the material B, is calculated as Ts.I air Ts.o h = 25 W/mºK Lc. (C) 0.66 (D) 0.03 (A) 35 (B) 1.53",
       "options": {
         "A": "35",
         "B": "1.53",
@@ -954,7 +994,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "Water enters a thin walled tube (L=] m, D =3 mm) at an inlet temperature of 97°C and mass flow rate 0.015 kg/s. The tube wall is maintained at a constant temperature of 27°C. Given the following data for water p = 1000 kg/m Density, M =489 10° Ns/m? Viscosity, Specific heat Cp=4184J/kg/k Inside heat transfer coefficient h =12978 W/(m? K), the outlet temperature of water in °C is,",
+      "question": "Water enters a thin walled tube (L=l m, D =3 mm) at an inlet temperature of 97°C Q.43 and mass flow rate 0.015 kg/s. The tube wall is maintained at a constant temperature of 27°C. Given the following data for water p = 1000 kg/m Density, Viscosity, / = 489 10° Ns/m? Specific heat Cp= 4184J/kg/k Inside heat transfer coefficient h =12978 W/(m' K), the outlet temperature of water in °Cis, (D) 96 (A) 28 (B) 37 (C) 62",
       "options": {
         "A": "28",
         "B": "37",
@@ -978,7 +1018,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "A hot fluid entering a well-stirred vessel is cooled by feeding cold water through a jacket around the vessel. Assume the jacket is well-mixed. For the following data, mass flowrates of the hot fluid = 0.25 kg/s, mass flow rate of cold water = 0.4 kg/s, specific heats of oil = 6000 J/kgK specific heat of cold water = 4184 J/kgK the inlet and exit temperature of the hot fluid is 150 °C and 100 °C respectively. inlet temperature of cold water = 20 °C the overall heat transfer coefficient is 500 W/m'K. the heat transfer area in m?, is",
+      "question": "A hot fluid entering a well-stirred vessel is cooled by feeding cold water through a jacket around the vessel. Assume the jacket is well-mixed. For the following data, mass flowrates of the hot fluid = 0.25 kg/s. mass flow rate of cold water = 0,4 kg/s, specific heats of oil = 6000 J/kgK specific heat of cold water = 4184 J/kgK the inlet and exit temperature of the hot fluid is 150 °C and 100 °C respectively. inlet temperature of cold water = 20 °C the overall heat transfer coefficient is 500 W/m'K. the heat transfer area in m?, is",
       "options": {
         "A": "1.82",
         "B": "2.1",
@@ -1002,8 +1042,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "Consider a liquid stored in a container exposed to its saturated vapor at constant temperature Tsat. The bottom surface of the container is maintained at a constant temperature T, < Tsat while its side walls are insulated. The thermal conductivity k, of the liquid, its latent heat of vaporisation 2 and density P, are known. Assuming a linear temperature distribution in the liquid, the expression for the growth of the liquid layer & as a function of time t is given by Vapor Tsat Liquid :: 8 (1) .T.Tsat 008000 O Cooling water pipe 71/2 4k. Тr, - .) (A) б(г) = [ k.,(T. - T.), TV2 (B) б(г) = 2p,л (C) б(t) = *.(.- .),V* (D) б(t) = CH- 15/36 Q.46The following list of options P, Q,R and S are some of the important considerations in the design of a shell and tube heat exchanger. P) square pitch permits the use of more tubes in a given shell diameter Q) the tube side clearance should not be less than one fourth of the tube R) baffle spacing is not greater than the diameter of the shell or less than one-fifth of the shell diameter S) The pressure drop on the tube side is less than 10 psi Pick out the correct combination of \"TRUE' statements from the following: (A) P, Q and R (B) Q, R and S…",
-      "options": null,
+      "question": "Consider a liquid stored in a container exposed to its saturated vapor at constant temperature Tsat. The bottom surface of the container is maintained at a constant temperature T, < Tsa while its side walls are insulated. The thermal conductivity k, of the liquid, its latent heat of vaporisation 2 and density P, are known. Assuming a inear temperature distribution in the liquid, the expression for the growth of the liquid layer & as a function of time t is given by Vapor Tsat Liquid -= ]ô (1) T.T sắt Cooling water pipe 4k, (Tx.r - T.),",
+      "options": {
+        "A": "б(1)= P,2 k, (Tma - I.) V2",
+        "B": "б(г)= 2р, 2 1, V2 2k, (Trer - T.),",
+        "C": "б(t)= *,(T. - T.),TV2",
+        "D": "S(t) ="
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1021,8 +1066,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "The following figure depicts steady one-dimensional diffusion of water vapour from the surface of water taken in a conical flask at room temperature. Derive the governing equation for deturmining the concentration profile of water vapour in the gas medium. Neglect change of level of water due to condensation. The temperatures of the gas and the liquid media are identical and constant. air water d re CDwa dx/ (A) = 0 dz dz 1-Xрy dCDwa dax.„ • =0 (B) - 1 - XW dz - =0 (C)- r- (D) đ TCDHI đx =0 CH- 16/36",
-      "options": null,
+      "question": "The following figure depicts steady one-dimensional diffusion of water vapour from the surface of water taken in a conical flask at room temperature. Derive the governing equation for deturmining the concentration profile of water vapour in the gas medium. Neglect change of level of water due to condensation. The temperatures of the gas and the liquid media are identical and constant. air water (A) & Cxn dn) pCDMA dxy = 0 -DWA dXI (B) = 0 dz_1-Xw dz = 0 1- Xw dz = 0",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1040,7 +1090,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Mass Transfer",
-      "question": "In a distillation operation, it is desired to have a very high purity bottom product. Initially, a kettle-type reboiler is used at the bottom of the column and the following analytical equation is used to obtain the equilibrium trays in the exhausting section of the column -x„/a(1-7)+ 7 log x„-x„/а Np-m+1= log(l/A) whereXm is the composition of the liquid leaving tray m. Traym is the last equilibrium tray obtained by a McCabe Thiele graph of the exhausting section. If the kettle-type reboiler is replaced by a thermo-syphon reboiler, the analytical equation, for the exhausting section will be x= - x„/a (1- 7)+ 7 L*„-x„/a",
+      "question": "In a distillation operation, it is desired to have a very high purity bottom product. Q.48 Initially, a kettle-type reboiler is used at the bottom of the column and the following analytical equation is used to obtain the equilibrium trays in the exhausting section of the column 10g*n- x/0(1-1)+7 x„-X„/Ф Np-m+1= log(l/A) where x_ is the composition of the liquid leaving tray m. Tray m is the last equilibrium tray obtained by a McCabe Thiele graph of the exhausting section. If the kettle-type reboiler is replaced by a thermo-syphon reboiler, the analytical equation, for the exhausting section will be 10020-a/0(1-)+1 1og x- x„/0",
       "options": {
         "A": "Np-m+1= 1og(/7) x. - x./a (1- 7)+ 7 log *„ -x./0",
         "B": "Np+1= log(1/A) *. - x„/a (1- 7)+ 7 log x„-X„/C",
@@ -1064,7 +1114,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Mass Transfer",
-      "question": "A 50cm X 50 cm X 1 cm flat wet sheet weighing 2 kg initially, was dried from both Q.49 the sides under constant drying rate period. It took 1000 secs for the weight of the sheet to reduce to 1.75 kg. Another 1m X 1m X 1cm flat sheet is to be dried from one side only. Under the same drying rate and other conditions, time required for drying (in secs) from initial weight of 4 kg to 3 kg is",
+      "question": "A 50cm X 50 cm X 1 cm flat wet sheet weighing 2 kg initially, was dried from both the sides under constant drying rate period. It took 1000 secs for the weight of the sheet to reduce to 1.75 kg. Another Im X Im X lem flat sheet is to be dried from one side only. Under the same drying rate and other conditions, time required for drying (in secs) from initial weight of 4 kg to 3 kg is",
       "options": {
         "A": "1000",
         "B": "1500",
@@ -1088,7 +1138,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Mass Transfer",
-      "question": "It is desired to reduce the concentration of pyridine in 500 kg of aqueous solution Q.50 from 20 weight percent to 5 wt percent in a single batch extraction using chloro- benzene as solvent. Equilibrium compositions (end points of the tie line) in terms of weight percent of pyridine-water-chlorobenzene are (5, 95, 0) and (11, 0, 89). The amount of pure solvent required in kg for the operation is",
+      "question": "It is desired to reduce the concentration of pyridine in 500 kg of aqueous solution Q.50 from 20 weight percent to 5 wt percent in a single batch extraction using chloro- benzene as solvent. Equilibrium compositions (end points of the tie line) in terms of weight percent of pyridine-water-chlorobenzene are (5, 95, 0) and (11, 0, 89). The amount of pure solvent required in kg for the operation is (A) 607 * (B) 639 (C 931 (D) 1501",
       "options": {
         "A": "607 •",
         "B": "639",
@@ -1112,8 +1162,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "Benzene in an air-benzene mixture is to be reduced from 5.2 mol % in the feed to 0.5 Q.51 mol % by contacting with wash oil in a multistage countercurrent gas absorber. The inlet flowrate of air-benzene mixture is 10 mol/s while benzene free wash oil comes in at 9.5 mol/s. If the equilibrium curve is given as Y°= X, where Y* and Xare equilibrium mole ratios of benzene in air and benzene in oil, the number of equilibrium stages required to achieve the above separation is 0.08 0.07 0.06 0.05 0.04 Y*vs X 0.03 0.02 0.01 0 0 0.01 0.02 0.03 0.04 0.05 0.06 0.07 0.08 (D) 6 (A) 12 (B) 10 (C) 8",
-      "options": null,
+      "question": "Benzene in an air-benzene mixture is to be reduced from 5.2 mol % in the feed to 0.5 Q.51 mol % by contacting with wash oil in a multistage countercurrent gas absorber. The inlet flowrate of air-benzene mixture is 10 mol/s while benzene free wash oil comes in at 9.5 mol/s. If the equilibrium curve is given as Y* = X, where Y\" and Xare equilibrium mole ratios of benzene in air and benzene in oil, the number of equilibrium stages required to achieve the above separation is 0.08 0.07 0.06 0.05 Y* vs X 0.04 0.03 0.02 0.01 0 0.01 0.02 0.03 0.04 0.05 0.06 0.07 0.08",
+      "options": {
+        "A": "12",
+        "B": "10",
+        "C": "8",
+        "D": "6"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1131,8 +1186,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "A well-stirred reaction vessel is operated as a semi-batch reactor in which it is proposed to conduct a liquid phase first order reaction of the type 4→ B. The reactor is fed with the reactant A at a constant rate of 1 liter/min having feed concentration equal to 1 mol/liter. The reactor is initially empty. Given k = 1 min the conversion of reactant A based on moles of A fed at t =2 min is (C) 0.57 (D) 0.864 (A) 0.136 (B) 0.43 CH- 18/36 0.53 A liquid phase exothermic first order reaction is being conducted in a batch reactor under isothermal conditions by removing heat generated in the reactor with the help of cooling water. The cooling water flows at a very high rate through a coil immersed in the reactor such that there is negligible rise in its temperature from inlet to outlet of the coil. If the rate constant is given as k, heat of reaction (-AH), volume of the reactor, V, initial concentration as C1o, overall heat transfer coefficient, U, heat transfer area of the coil is equal to A, the required cooling water inlet temperature, T., is given by the following equation: (A) T=T --AH)VC.o (в) т. =т -(-дн)VКС,е*. (C) T. =T -(-4Н). С .о.** UAt (D) T,= T --AH)VC1o UAt",
-      "options": null,
+      "question": "A well-stirred reaction vessel is operated as a semi-batch reactor in which it is Q.52 proposed to conduct a liquid phase first order reaction of the type A→ B. The reactor is fed with the reactant A at a constant rate of 1 liter/min having feed concentration equal to 1 mol/liter. The reactor is initially empty. Given k = 1 min- the conversion of reactant A based on moles of A fed at 1 =2 min is (D) 0.864 (В) 0.43 (C) 0.57 (A) 0.136",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1150,7 +1210,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "The following liquid phase reaction is taking place in an isothermal CSTR A-k →B-k >C 2A-k >D Reaction mechanism is same as the stoichiometry given above. Given k, =1 min\"; k, =1 min\"; k, = 0.5 lit/(mol)(min); Cлo = 10 mol/litre, Co =0 mol/litre and C, = 1 mol/litre, the solution for F IV (flow rate/reactor volume in min\") yields",
+      "question": "The following liquid phase reaction is taking place in an isothermal CSTR A-k >B-k→C 2A-k >D Reaction mechanism is same as the stoichiometry given above. Given k, =1 min\"; k, =1 min*; k, = 0.5 lit/(mol)(min); C1o = 10 mol/litre, Cgo=0 mol/litre and C = 1 mol/litre, the solution for F /V (flow rate/reactor volume in min\"') yields (A) 6.7 (B) 6 and 0.5 (D) 8 (C) 2 and 4/3",
       "options": {
         "A": "6.7",
         "B": "6 and 0.5",
@@ -1174,8 +1234,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "A pulse of concentrated KCI solution is introduced as tracer into the fluid entering a reaction vessel having volume equal to 1 m? and flow rate equal to 1 m/min. The concentration of tracer measured in the fluid leaving the vessel is shown in the figure given below. The flow model parameters that fit the measured RTD in terms of one or all of the following mixing elements, namely, volume of plug flow reactor, Vp, mixed flow volume, Vm, and dead space, Va, are 20 20 50sec 20 (A)V=1/6mV_=1/2m°, V, =1/3 m? (B)V=V_ = V, =1/3 m (C)V=1/3m'V_=1/2m , V =1/6 m' (D) V_= 5/6 m' V, = 1/6m\"",
-      "options": null,
+      "question": "A pulse of concentrated KCI solution is introduced as tracer into the fluid entering a Q.55 reaction vessel having volume equal to 1 m' and flow rate equal to 1 m/min. The concentration of tracer measured in the fluid leaving the vessel is shown in the figure given below. The flow model parameters that fit the measured RTD in terms of one or all of the following mixing elements, namely, volume of plug flow reactor, Yp, mixed flow volume, V., and dead space, Va, are 20-.. - E 50sec 20 (A)V=1/6mºV=1/2m,V,=1/3m° (B)V=V_=V =1/3 m° (C) V, = 1/3 m3 V™=1/2m' , V=1/6 m (D) V_= 5/6m°V=1/6m°",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1193,7 +1258,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "The first order reaction of A to R is run in an experimental mixed flow reactor.Find the role played by pore diffusion in the run given below. C1o is 100 and W is fixed. Agitation rate was found to have no effect on conversion. F10 4 2 0.8 6 0.4",
+      "question": "The first order reaction of A to R is run in an experimental mixed flow reactor.Find the role played by pore diffusion in the run given below. Co is 100 and W is fixed. Agitation rate was found to have no effect on conversion. F10 0.8 4 2 6 4 0.4",
       "options": {
         "A": "strong pore difffusion control",
         "B": "diffusion free",
@@ -1217,8 +1282,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "A packed bed reactor converts A to R by first order reaction with 9 mm pellets in strong pore diffusion regime to 63.2% level. If 18 mm pellets are used what is the conversion. (B) 0.61 (C) 0.632 (A) 0.39 (D) 0.865 CH- 20/36",
-      "options": null,
+      "question": "A packed bed reactor converts A to R by first order reaction with 9 mm pellets in strong pore diffusion regime to 63.2% level. If 18 mm pellets are used what is the conversion.",
+      "options": {
+        "A": "0.39",
+        "B": "0.61",
+        "C": "0.632",
+        "D": "0.865"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1236,7 +1306,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "The following rate-concentration data are calculated from experiment. Find the activation energy temperature (E/ R) of the first order reaction. T 1 20 480 40 2 480 2 40 3 500",
+      "question": "The following rate-concentration data are calculated from experiment. Find the 0.58 activation energy temperature ( E/ R) of the first order reaction. CA. - \"+ 20 480 2 40 480 40 500 (A) 2432.8 (B) 4865.6 (C) 9731 >",
       "options": {
         "A": "2432.8",
         "B": "4865.6",
@@ -1260,8 +1330,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "(D) 13183.3 Q.59 Determine the level of C1o (high, low, intermediate), temperature profile (high, low, increasing, decreasing) which will favor the formation of the desired product indicated in the reaction scheme given below. 4→→R→→S desired A-2 ›U 2 25 1 35 3 45 (A) High C1o, increasing T, plug flow reactor (B) Low C10, increasing T, plug flow reactor (C) High C10, decreasing T, mixed flow reactor (D) High C1o, decreasing T, plug flow reactor CH- 21/36",
-      "options": null,
+      "question": "() 15183.3 0.59 Determine the level of C1o(high, low, intermediate), temperature profile (high, low, increasing, decreasing) which will favor the formation of the desired product indicated in the reaction scheme given below. 4- →R-3 desired A-2 >U 2 25 35 3 45",
+      "options": {
+        "A": "High C10, increasingT, plug flow reactor",
+        "B": "Low C10, increasing T, plug flow reactor",
+        "C": "High C10» decreasing T, mixed flow reactor",
+        "D": "High C10» decreasing T, plug flow reactor"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1279,7 +1354,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Instrumentation and Process Control",
-      "question": "Match the transfer functions with the responses to a unit step input shown in the Q.61 figure. - 2.5(-45 + 1) i. 45 + 4s+1 - 2e-10s ii. 10s+ 1 iii. -20s + 1 -0.1 iv. 4s + 3 V. 2s + 1 -3 40 15 25 30 35 5 10 20 time",
+      "question": "Match the transfer functions with the responses to a unit step input shown in the Q.61 figure, -2.5(-4s + 1) i. 43 + 4s+1 - 2e-10x ii. 10s+1 -5 iii. -20s +1 -0.1 iv. -1 -2 45 + 3 V. 25 +1 40 35 20 25 30 5 10 15 time",
       "options": {
         "A": "i-e, ii-c, ili-a, iv-d, v-b",
         "B": "i-a, ii-b, ili-c, iv-d, v-e",
@@ -1303,7 +1378,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Instrumentation and Process Control",
-      "question": "Consider the following instrumentation diagram for a chemical reactor. Csp represents Q.62 a concentration setpoint. Match the items in group 1 with the corresponding items given in column B. Column A Column B P) control strategy I) feed forward control Q) primary control variable 2) cascade control R) slowest controller 3) concentration in the reactor S) fastest controller 4) reactor temperature 5) jacket temperature 6) concentration controller 7) reactor temperature controller 8) jacket temperature controller 9) flow controller 10) selective control",
+      "question": "Consider the following instrumentation diagram for a chemical reactor. Csp represents a concentration setpoint. FC Match the items in group 1 with the corresponding items given in column B. Column A Column B P) control strategy I) feed forward control Q) primary control variable 2) cascade control R) slowest controller 3) concentration in the reactor S) fastest controller 4) reactor temperature 5) jacket temperature 6) concentration controller 7) reactor temperature controller 8) jacket temperature controller 9) flow controller 10) selective control",
       "options": {
         "A": "P-2, Q-3, R-6, S-9",
         "B": "P-1, Q-4, R-8, S-7",
@@ -1327,7 +1402,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Instrumentation and Process Control",
-      "question": "The first two rows of Routh's tabulation of a third order equation are Q.63 2 2 Select the correct answer from the following choices:",
+      "question": "The first two rows of Routh's tabulation of a third order equation are 2 2 4 4 Select the correct answer from the following choices:",
       "options": {
         "A": "The equation has one root in the right half s-plane",
         "B": "The equation has two roots on the j axis at s = j and -j. The third root is in the left half plane",
@@ -1351,7 +1426,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Mass Transfer",
-      "question": "Given the following statements listed from P to T, select the correct combination of TRUE statements from the choices that follow this list. P) Plate columns are preferred when the operation involves liquids containing suspended solids. Q) Packed towers are preferred if the liquids have a large foaming tendency. R) The pressure drop through packed towers is more than the pressure drop through plate columns designed for the same duty. S) Packed columns are preferred when large temperature changes are involved in distillation operations. T) Packed towers are cheaper than plate towers if highly corrosive fluids must be handled.",
+      "question": "Given the following statements listed from P to T, select the correct combination of TRUE statements from the choices that follow this list. P) Plate columns are preferred when the operation involves liquids containing suspended solids. Q) Packed towers are preferred if the liquids have a large foaming tendency. R) The pressure drop through packed towers is more than the pressure drop through plate columns designed for the same duty. S) Packed columns are preferred when large temperature changes are involved in distillation operations. T) Packed towers are cheaper than plate towers if highly corrosive fluids must be handled. (A) T, S, P (C) S, R, T (B) P, Q, T (D) R, Q, S",
       "options": {
         "A": "T, S, P",
         "B": "P, Q, T",
@@ -1375,7 +1450,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Plant Design and Economics",
-      "question": "A pump has an installed cost of Rs. 40,000 and a 10 year estimated life. The salvage value of the pump is zero at the end of 10 years. The pump value (in rupees), after depreciation by the double declining balance method, at the end of 6 years is",
+      "question": "A pump has an installed cost of Rs. 40,000 and a 10 year estimated life. The salvage value of the pump is zero at the end of 10 years. The pump value (in rupees), after depreciation by the double declining balance method, at the end of 6 years is (A) 4295 (C) 21257 (B) 10486 (D) 37600",
       "options": {
         "A": "4295",
         "B": "10486",
@@ -1399,7 +1474,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "In a double pipe heat exchanger the ID and OD of the inner pipe are 4cm and 5cm Q.66 respectively. The ID of the outer pipe is 10cm with a wall thickness of 1cm. Then, the equivalent diameters (in cm) of the annulus for heat transfer and pressure drop respectively are",
+      "question": "In a double pipe heat exchanger the ID and OD of the inner pipe are 4cm and 5cm respectively. The ID of the outer pipe is 10cm with a wall thickness of 1cm. Then, the equivalent diameters (in cm) of the annulus for heat transfer and pressure drop respectively are (B) 21, 6 (A) 15,5 (D) 15,21 (C) 6, 19",
       "options": {
         "A": "15,5",
         "B": "21, 6",
@@ -1423,7 +1498,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "Match the chemicals in Groupl with their function in Group 2 Groupl Group 2 P. styrene (1) buffer Q. tert-dodecyl mercaptan (2) catalyst R. potassium pyrophosphate (3) modifier (4) monomer",
+      "question": "Match the chemicals in Groupl with their function in Group 2 Group1 Group 2 P. styrene (1) buffer Q. tert-dodecyl mercaptan (2) catalyst R. potassium pyrophosphate (3) modifier (4) monomer (B) P-4, Q-1, R-2 (A) P-1, Q-4, R-4 (C) P-4, Q-1, R-3 (D) P-4, Q-3, R-1",
       "options": {
         "A": "P-1, Q-4, R-4",
         "B": "P-4, Q-1, R-2",
@@ -1447,7 +1522,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "Match the product in Groupl with its application in the industries of Group 2. Group1 Group 2 P. lithium stearate (1) cosmetics Q. magnesium stearate (2) paper R. aluminium sulphate (3) dry Cleaning (4) greases",
+      "question": "Match the product in Group1 with its application in the industries of Group 2. Groupl Group 2 P. lithium stearate (1) cosmetics Q. magnesium stearate (2) paper (3) dry Cleaning R. aluminium sulphate (4) greases (B) P-3, Q-4, R-2 (A) P-2, Q-3, R-1 (C) P-4, Q-2, R-3 (D) P-4, Q-1, R-2",
       "options": {
         "A": "P-2, Q-3, R-1",
         "B": "P-3, Q-4, R-2",
@@ -1471,7 +1546,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "Match the synthetic fibres in Groupl with their classification in Group 2. Group1 Group 2 P) Rayon (1) polyamide Q) Orlon (2) polyester R) Dacron (3) cellulose (4) acrylic",
+      "question": "Match the synthetic fibres in Groupl with their classification in Group 2. Group1 Group 2 (1) polyamide P) Rayon Q) Orlon (2) polyester R) Dacron (3) cellulose (4) acrylic (C) P-3, Q-1, R-3 (D) P-3, Q-3, R-4 (B) P-3, Q-4, R-2 (A) P-2, Q-3, R-1",
       "options": {
         "A": "P-2, Q-3, R-1",
         "B": "P-3, Q-4, R-2",
@@ -1495,7 +1570,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "Match the Petrochemical derivative in Groupl with the raw materials in Group 2 Group1 Group 2 P) acrylonitrile (1) methane Q) ammonia (2) ethane R) dodecene (3) ethylene (4) propylene",
+      "question": "Match the Petrochemical derivative in Groupl with the raw materials in Group 2 Groupl Group 2 P) acrylonitrile (1) methane Q) ammonia (2) ethane R) dodecene (3) ethylene (4) propylene",
       "options": {
         "A": "P-1, Q-2, R-1",
         "B": "P-2, Q-1, R-2",
@@ -1591,8 +1666,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "The following liquid phase reaction is taking place in an isothermal batch reactor A- K (irs nder) , B_k, (zero order) »C Feed concentration = Imol/litre The time at which the concentration of B will reach its maximum value is given by In (A) t= kg In (B) t = kz-k, (kz) k, - (D) /= In Kz",
-      "options": null,
+      "question": "The following liquid phase reaction is taking place in an isothermal batch reactor A-k, (irs order) > B_A, (zero order) >C Feed concentration = 1mol/litre The time at which the concentration of B will reach its maximum value is given by",
+      "options": {
+        "A": "t= - In",
+        "B": "1 = k, -k,",
+        "C": "1=",
+        "D": "t = In"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1610,8 +1690,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "The time at which the concentration of B will become zero is given by the following Q.75 equation: (A) (1-e*) = kgt (B) / =00 (C)t= (D) /=• kг Linked Answer Questions: Q.76 to Q.85 carry two marks each. Statement for Linked Answer Questions 76 & 77:",
-      "options": null,
+      "question": "The time at which the concentration of B will become zero is given by the following Q.75 equation:",
+      "options": {
+        "A": "(1—e*)=k„t",
+        "B": "/ = ∞o",
+        "C": "1=",
+        "D": "/= K,"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1653,7 +1738,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "What is the excess Gibbs free energy ( g* , in J/mol ) of the liquid mixture ?",
+      "question": "What is the excess Gibbs free energy (g*, in J/mol ) of the liquid mixture? Q.77",
       "options": {
         "A": "9.7",
         "B": "388",
@@ -1677,7 +1762,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "A simplified flowsheet is shown in the figure for production of ethanol from ethylene. The conversion of ethylene in the reactor is 30% and the scrubber following the reactor completely separates ethylene ( as top stream ) and ethanol and water as bottoms. The last (distillation) column gives an ethanol-water azeotrope (90 mol % ethanol) as the final product and water as waste. The recycle to purge ratio is 34. Recycle Purge Wash water C,H, azcotrope Reactor HO scrubber • Waste water The reaction is: CzH4 (g) + H2O (g) → CHsOH (g) For an azeotrope product rate of 500 mols/hr, the recycle gas flowrate in mols/hr is",
+      "question": "A simplified flowsheet is shown in the figure for production of ethanol from ethylene. The conversion of ethylene in the reactor is 30% and the scrubber following the reactor completely separates ethylene (as top stream) and ethanol and water as bottoms. The last (distillation) column gives an ethanol-water azeotrope (90 mol % ethanol) as the final product and water as waste. The recycle to purge ratio is 34. Recycle Wash water C.H azcotrope Reactor HO scrubber • Waste water The reaction is : CzH4(g) + H,O (g) → C_HsOH (g) For an azeotrope product rate of 500 mols/hr, the recycle gas flowrate in mols/hr is",
       "options": {
         "A": "30",
         "B": "420",
@@ -1725,8 +1810,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "44 kg of CHg is burnt with 1160 kg of air (Mol. Wt. = 29) to produce 88 kg of CO2 Q.80 and 14 kg of CO Cз Hg +502 =3 CO2 +4 H20 What is the percent excess air used? (C) 65 (A) 55 (B) 60 (D) 68 What is the % carbon burnt?",
-      "options": null,
+      "question": "44 kg of C,Hg is burnt with 1160 kg of air (Mol. Wt. =29) to produce 88 kg of CO2 and 14 kg of CO Cз Hз+50½=3 CO2 +4H,O What is the percent excess air used ? (C) 65 (D) 68 (A) 55 (B) 60",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1744,8 +1834,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "What is the % carbon burnt? Q.81 (A) 63.3 (C) 83.3 (D) 93.3 (B) 73.3 Statement for Linked Answer Questions 82 & 83: A perfectly insulated cylinder of volume 0.6 m' is initially divided into two parts by a",
-      "options": null,
+      "question": "What is the % carbon burnt? Q.81 (A) 63.3 (B) 73.3 (D) 93.3 (C) 83.3",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1763,8 +1858,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "A perfectly insulated cylinder of volume 0.6 m' is initially divided into two parts by a Q.82 thin, frictionless piston, as shown in the figure. The smaller part of volume 0.2 m has ideal gas at 6 bar pressure and 100 °C. The other part is evacuated. vacuum 0.2 m? stopper At certain instant of time t, the stopper is removed and the piston moves out freely to the other end. The final temperature is (D) 100 °C (A) - 149 °C (C) 33 °C (B) - 33 °C",
-      "options": null,
+      "question": "A perfectly insulated cylinder of volume 0.6 m is initially divided into two parts by a Q.82 thin, frictionless piston, as shown in the figure. The smaller part of volume 0.2 m' has ideal gas at 6 bar pressure and 100°C. The other part is evacuated. vacuum 0.2 m stopper At certain instant of time t, the stopper is removed and the piston moves out freely to the other end. The final temperature is (C) 33 °C (D) 100 °C (B) - 33 °C (A) - 149 °C",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1782,8 +1882,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "The cylinder insulation is now removed and the piston is pushed back to restore the system to its initial state. If this is to be achieved only by doing work on the system (no heat addition, only heat removal allowed), what is the minimum work required? (B) 107 kJ (C) 132 kJ (D) 240 kJ (A) 3.4 kJ CH- 30/36 Statement for Linked Answer Questions 84 & 85: A fluidized bed (0.5m dia ,0.5m high) of spherical particles (diameter = 2000 um,",
-      "options": null,
+      "question": "The cylinder insulation is now removed and the piston is pushed back to restore the Q.83 system to its initial state. If this is to be achieved only by doing work on the system (no heat addition, only heat removal allowed), what is the minimum work required? (A) 3.4 kJ (C) 132 kJ (B) 107 kJ (D) 240 kJ",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": null,
       "confidence": "ocr",
       "section": "CH",
@@ -1801,7 +1906,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
-      "question": "A fluidized bed (0.5m dia ,0.5m high) of spherical particles (diameter = 2000 um, Q.84 specific gravity = 2.5) uses water as the medium. The porosity of the bed is 0.4. The Ergun eqn for the system is ДP/L = 4 x 10 Umr +1 x 10'Umrª (SI unit, Umr in m/s). AP/L (SI unit) at minimum fluidization condition is (g= 9.8 m/sec')",
+      "question": "A fluidized bed (0.5m dia ,0.5m high) of spherical particles (diameter = 2000 um, Q.84 specific gravity = 2.5) uses water as the medium. The porosity of the bed is 0.4. The Ergun eqn for the system is AP/L = 4 x 10Umr +1x10?Umr? (SI unit, Umr in m/s). AP/L (SI unit) at minimum fluidization condition is (g=9.8 m/sec?)",
       "options": {
         "A": "900",
         "B": "8820",
@@ -1825,7 +1930,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Fluid Mechanics and Mechanical Operations",
-      "question": "The minimum fluidization velocity (mm/sec) is Q.85",
+      "question": "The minimum fluidization velocity (mm/sec) is",
       "options": {
         "A": "12.8",
         "B": "15.8",

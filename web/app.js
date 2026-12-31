@@ -636,9 +636,15 @@ function renderQuestionCardHtml(q, examResp) {
   const showAnswerNow = Boolean(examResp) || Boolean(prac.revealed);
 
   let optsHtml = "";
-  if (q.options) {
+  const effectiveOpts =
+    q.options && Object.keys(q.options).length > 0
+      ? q.options
+      : (q.type || "MCQ") !== "NAT"
+      ? { A: "Option (A) — see image", B: "Option (B) — see image", C: "Option (C) — see image", D: "Option (D) — see image" }
+      : null;
+  if (effectiveOpts) {
     optsHtml = `<div class="q-options-grid">
-      ${Object.entries(q.options)
+      ${Object.entries(effectiveOpts)
         .map(([k, v]) => {
           let cls = "q-opt-pill";
           const isSel = userAns && String(userAns).split(/[,;]/).map((s) => s.trim()).includes(k);
@@ -913,10 +919,16 @@ function renderExamQuestion() {
   }
 
   const optsEl = $("exam-options-area");
-  if (q.options && Object.keys(q.options).length > 0) {
+  const effectiveExamOpts =
+    q.options && Object.keys(q.options).length > 0
+      ? q.options
+      : (q.type || "MCQ") !== "NAT"
+      ? { A: "Option (A) — see image", B: "Option (B) — see image", C: "Option (C) — see image", D: "Option (D) — see image" }
+      : null;
+  if (effectiveExamOpts) {
     const isMsq = (q.type || "").includes("MSQ");
     const selectedArr = resp.value ? String(resp.value).split(",").map((s) => s.trim()) : [];
-    optsEl.innerHTML = Object.entries(q.options)
+    optsEl.innerHTML = Object.entries(effectiveExamOpts)
       .map(([k, v]) => {
         const isSel = selectedArr.includes(k);
         return `

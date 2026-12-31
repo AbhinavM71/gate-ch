@@ -130,7 +130,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "Q.6 In a throttling process, the pressure of an ideal gas reduces by 50 %. If P C and V C are the heat capacities at constant pressure and constant volume, respectively ( P V C C  ), the specific volume will change by a factor of",
+      "question": "In a throttling process, the pressure of an ideal gas reduces by 50 %. If P C and V C are the heat capacities at constant pressure and constant volume, respectively ( P V C C  ), the specific volume will change by a factor of",
       "options": {
         "A": "2",
         "B": "12 ",
@@ -322,7 +322,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "Q.14 For heat transfer across a solid-fluid interface, which one of the following statements is NOT true when the Biot number is very small compared to 1?",
+      "question": "For heat transfer across a solid-fluid interface, which one of the following statements is NOT true when the Biot number is very small compared to 1?",
       "options": {
         "A": "Conduction resistance in the solid is very small compared to convection resistance in the fluid",
         "B": "Temperature profile within the solid is nearly uniform",
@@ -466,7 +466,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "Q.20 Consider the reaction scheme shown below 1 2 k k A B C   . Both the reactions are first-order. The activation energies for 1k and 2k are 80 and 20 kJ/mol, respectively. To maximize the yield of B, it is preferable to use",
+      "question": "Consider the reaction scheme shown below 1 2 k k A B C   . Both the reactions are first-order. The activation energies for 1k and 2k are 80 and 20 kJ/mol, respectively. To maximize the yield of B, it is preferable to use",
       "options": {
         "A": "CSTR and high temperature",
         "B": "PFR and high temperature",
@@ -586,7 +586,7 @@
       "marks": 1,
       "type": "MCQ",
       "subject": "Instrumentation and Process Control",
-      "question": "Q.25 The Bode stability criterion is applicable when",
+      "question": "The Bode stability criterion is applicable when",
       "options": {
         "A": "Gain and phase curves decrease continuously with frequency",
         "B": "Gain curve increases and phase curve decreases with frequency",
@@ -706,7 +706,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "Q.30 An insulated, evacuated container is connected to a supply line of an ideal gas at pressure sP , temperature sT and specific volume sv . The container is filled with the gas until the pressure in the container reaches sP . There is no heat transfer between the supply line to the container, and kinetic and potential energies are negligible. If P C and V C are the heat capacities at constant pressure and constant volume, respectively ( P V C C  ), then the final temperature of the gas in the container is",
+      "question": "An insulated, evacuated container is connected to a supply line of an ideal gas at pressure sP , temperature sT and specific volume sv . The container is filled with the gas until the pressure in the container reaches sP . There is no heat transfer between the supply line to the container, and kinetic and potential energies are negligible. If P C and V C are the heat capacities at constant pressure and constant volume, respectively ( P V C C  ), then the final temperature of the gas in the container is",
       "options": {
         "A": "sT ",
         "B": "sT",
@@ -826,7 +826,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Heat Transfer",
-      "question": "Q.35 In a counter-flow double pipe heat exchanger, oil ( m = 2 kg/s, P C = 2.1 kJ/kg.°C) is cooled from 90 °C to 40 °C by water ( m = 1 kg/s, P C = 4.2 kJ/kg.°C) which enters the inner tube at 10 °C. The radius of the inner tube is 3 cm and its length is 5 m. Neglecting the wall resistance, the overall heat transfer coefficient based on the inner radius, in kW/ m2.K, is",
+      "question": "In a counter-flow double pipe heat exchanger, oil ( m = 2 kg/s, P C = 2.1 kJ/kg.°C) is cooled from 90 °C to 40 °C by water ( m = 1 kg/s, P C = 4.2 kJ/kg.°C) which enters the inner tube at 10 °C. The radius of the inner tube is 3 cm and its length is 5 m. Neglecting the wall resistance, the overall heat transfer coefficient based on the inner radius, in kW/ m2.K, is",
       "options": {
         "A": "0.743",
         "B": "7.43",
@@ -922,7 +922,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Instrumentation and Process Control",
-      "question": "Q.39 A thermocouple having a linear relationship between 0 oC and 350 oC shows an emf of zero and 30.5 mV, respectively at these two temperatures. If the cold junction temperature is shifted from 0 oC to 30 oC, then the emf correction (in mV) is",
+      "question": "A thermocouple having a linear relationship between 0 oC and 350 oC shows an emf of zero and 30.5 mV, respectively at these two temperatures. If the cold junction temperature is shifted from 0 oC to 30 oC, then the emf correction (in mV) is",
       "options": {
         "A": "3.13",
         "B": "2.92",
@@ -970,8 +970,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "( ) ( ) ( ) ( ) Q.41 The elementary reversible exothermic gas-phase reaction C B A 2 3  is to be conducted in a non-isothermal, non-adiabatic plug flow reactor. The maximum allowable reactor temperature is max T . To minimize the total reactor volume, the variation of reactor temperature (T ) with axial distance from the inlet ( z ) should be (A) (B) (C) (D) T z Tmax T z Tmax T z Tmax T z Tmax",
-      "options": null,
+      "question": "The elementary reversible exothermic gas-phase reaction A. 3B =→2C is to be conducted in a non-isothermal, non-adiabatic plug flow reactor. The maximum allowable reactor temperature is Tmax. To minimize the total reactor volume, the varation of reactor temperature (T ) with axial distance from the inlet (z ) should be",
+      "options": {
+        "A": "Option (A) — see figure",
+        "B": "Tmax Tmax",
+        "C": "Option (C) — see figure",
+        "D": "Imax Tmax T T Z Z"
+      },
       "answer": "C",
       "confidence": "high",
       "section": "CH",
@@ -989,7 +994,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Instrumentation and Process Control",
-      "question": "Q.42 The block diagram of a system with a proportional controller is shown below Kc 1 1 ps   1 1 ms   1 U    C R  Kc 1 1 ps   1 1 ms   1 U    C R  A unit step input is introduced in the set point. The value of c K to provide a critically damped response for 0 U  , 8 p  and 1 m   is",
+      "question": "The block diagram of a system with a proportional controller is shown below Kc 1 1 ps   1 1 ms   1 U    C R  Kc 1 1 ps   1 1 ms   1 U    C R  A unit step input is introduced in the set point. The value of c K to provide a critically damped response for 0 U  , 8 p  and 1 m   is",
       "options": {
         "A": "3.34",
         "B": "2.58",
@@ -1109,8 +1114,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Technology",
-      "question": "Q.47 Match the polymer in Group I to the polymer characteristic in Group II Group I P. Polyethylene Q. Phenol-formaldehyde polymer R. Polyisoprene S. Polyester Group II I. Elastomer II. Fiber III. Thermoplastic IV. Thermosetting polymer (A) P-III, Q-IV, R-I, S-II (B) P-IV, Q-II, R-III, S-I (C) P-III, Q-II, R-I, S-IV (D) P-IV, Q-III, R-I, S-II 2012 CHEMICAL ENGG. – CH Common Data Questions Common Data for Questions 48 and 49: A counter-current extraction column is designed to remove 99% of solute C from a solution of solvent A and solute C using pure solvent B. The initial concentration of solute in the solution of A + C is 20 wt %, and the total flow of solution is 1000 kg/h. If the equilibrium relationship is 2 Y X  , where Y = mass of C/mass of A and X = mass of C/mass of B.",
-      "options": null,
+      "question": "Match the polymer in Group I to the polymer characteristic in Group I Group I Group II P. Polyethylene I. Elastomer Q. Phenol-formaldehyde polymer Il. Fiber III. Thermoplastic R. Polyisoprene S. Polyester IV. Thermosetting polymer (A) P-III, Q-IV, R-I, S-II (B) P-IV, Q-II, R-III, S-I (D) P-IV, Q-III, R-I, S-II (C) P-III, Q-II, R-I, S-IV CH CHEMICAL ENGG. - CH 2012",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": "A",
       "confidence": "high",
       "section": "CH",
@@ -1152,8 +1162,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "If the flow rate of B is 2400 kg/h, then the theoretical number of stages in the column, using Kremser’s equation (adjusted to the next integer) is (A) 5 (B) 9 (C) 11 (D) 13 Common Data for Questions 50 and 51: The reaction (liq) (gas) (liq) (gas) A +B C +D  , is carried out in a reactor followed by a separator as shown below YRB , FRG Reactor FFB Separator FB FA FPG FC YRB , FRG Reactor FFB Separator FB FA FPG FC Notation: Molar flow rate of fresh B is FB F Molar flow rate of A is A F Molar flow rate of recycle gas is RG F Mole fraction of B in recycle gas is RB Y Molar flow rate of purge gas is PG F Molar flow rate of C is C F Here, FB F = 2 mol/s; A F = 1 mol/s, B A F F = 5 and A is completely converted.",
-      "options": null,
+      "question": "If the flow rate of B is 2400 kg/h, then the theoretical number of stages in the column, using Kremser's equation (adjusted to the next integer) is (C) 11 (D) 13 (A) 5 (B) 9 The reaction Alip tBigs)° Cuay Dpa) is carried out in a reator followed by a separator as shown below YRB, FRG Fpa FFB .FB Separator Reactor FA Notation: Molar flow rate of fresh B is FFB Molar flow rate of A is FA Molar flow rate of recycle gas is FRG Mole fraction of B in recycle gas is YRB Molar flow rate of purge gas is Fpa Molar flow rate of C is Fc Here, Frs = 2 molls; Fx = 1 mol/s, Fs/ F, = 5 and A is completely converted.",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": "B",
       "confidence": "high",
       "section": "CH",
@@ -1195,8 +1210,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Process Calculations and Thermodynamics",
-      "question": "Q.51 If the ratio of recycle gas to purge gas   RG PG F F is 4 then RB Y is (A) 3/8 (B) 2/5 (C) 1/2 (D) 3/4 2012 CHEMICAL ENGG. – CH Linked Answer Questions Statement for Linked Answer Questions 52 and 53: A Newtonian fluid of viscosity  flows between two parallel plates due to the motion of the bottom plate (as shown below), which is moved with a velocity V . The top plate is stationary. fluid x b y V",
-      "options": null,
+      "question": "If the ratio of recycle gas to purge gas tfRa/ Epa, is 4 then YRB is",
+      "options": {
+        "A": "3/8",
+        "B": "2/5",
+        "C": "1/2",
+        "D": "3/4 CH CHEMICAL ENGG. - CH 2012 A Newtonian fluid of viscosity T flows between two parallel plates due to the motion of the bottom plate (as shown below), which is moved with a velocity V. The top plate is stationary. ииииииуии fluid • V →"
+      },
       "answer": "A",
       "confidence": "high",
       "section": "CH",
@@ -1238,8 +1258,13 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "The force per unit area (in the x -direction) that must be exerted on the bottom plate to maintain the flow is (A) V b  (B) V b   (C) 2 V b  (D) 2 V b   Statement for Linked Answer Questions 54 and 55: The first order liquid phase reaction A P  is conducted isothermally in a plug flow reactor of 5 liter volume. The inlet volumetric flow rate is 1 liter/min and the inlet concentration of A is 2 mole/liter.",
-      "options": null,
+      "question": "The force per unit area (in the X-direction) that must be exerted on the bottom plate to maintain the flow is (D) 02 TV /b (A) TV/b (B) 0xV/b (C) 2rV/b The first order liquid phase reaction A° P is conducted isothermally in a plug flow reactor of 5 liter volume. The inlet volumetric flow rate is 1 liter/min and the inlet concentration of A is 2 mole/liter.",
+      "options": {
+        "A": "Option (A) — see image",
+        "B": "Option (B) — see image",
+        "C": "Option (C) — see image",
+        "D": "Option (D) — see image"
+      },
       "answer": "A",
       "confidence": "high",
       "section": "CH",
@@ -1281,7 +1306,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "Chemical Reaction Engineering",
-      "question": "Q.55 The plug flow reactor is replaced by 3 mixed flow reactors in series, each of 2.0 liters volume. The exact conversion of A (in %) is",
+      "question": "The plug flow reactor is replaced by 3 mixed flow reactors in series, each of 2.0 liters volume. The exact conversion of A (in %) is",
       "options": {
         "A": "35.9",
         "B": "52.5",
@@ -1449,7 +1474,7 @@
       "marks": 2,
       "type": "MCQ",
       "subject": "General Aptitude",
-      "question": "Q.62 A political party orders an arch for the entrance to the ground in which the annual convention is being held. The profile of the arch follows the equation y = 2x – 0.1x2 where y is the height of the arch in meters. The maximum possible height of the arch is",
+      "question": "A political party orders an arch for the entrance to the ground in which the annual convention is being held. The profile of the arch follows the equation y = 2x – 0.1x2 where y is the height of the arch in meters. The maximum possible height of the arch is",
       "options": {
         "A": "8 meters",
         "B": "10 meters",
