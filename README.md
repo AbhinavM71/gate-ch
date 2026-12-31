@@ -1,6 +1,10 @@
 # GATE CH PYQ & CBT Mock Simulator
 
-A full-featured **GATE Chemical Engineering (CH)** Previous Year Question bank (**2007–2025**, 19 papers, **1,223 questions**) with a realistic TCS iON-style CBT Mock Exam simulator, subject-wise PYQ practice, cropped WebP question images for every question (including equations, tables, and diagrams), Light/Dark themes, and zero-config guest persistence via `localStorage` (plus optional MongoDB & Google Sign-In sync).
+- **Live (Render — Full Stack + MongoDB):** https://gate-ch.onrender.com/
+- **Live (GitHub Pages — Guest Mode, always awake):** https://abhinavm71.github.io/gate-ch/
+- **Repository:** https://github.com/AbhinavM71/gate-ch
+
+A full-featured **GATE Chemical Engineering (CH)** Previous Year Question bank (**2007–2025**, 19 papers, **1,223 questions**) with a realistic TCS iON-style CBT Mock Exam simulator, subject-wise PYQ practice, cropped WebP question images for every question (including equations, tables, and diagrams), Light/Dark themes, and User ID/Password login backed by MongoDB Atlas (`GateCH`).
 
 ## Features
 - **1,223 PYQs across 19 GATE CH Papers (2007–2025)** categorized across 10 canonical GATE Chemical Engineering subjects:
