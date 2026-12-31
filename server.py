@@ -240,6 +240,18 @@ class GateHandler(SimpleHTTPRequestHandler):
                 "google_client_id": (os.environ.get("GOOGLE_CLIENT_ID") or "").strip()
             })
 
+        if path == "/api/health/db":
+            if not MONGO_AVAILABLE:
+                return self._send_json(503, {"ok": False, "error": "MongoDB driver not installed."})
+            if not (os.environ.get("MONGODB_URI") or "").strip():
+                return self._send_json(503, {"ok": False, "error": "MONGODB_URI is not set on this server."})
+            try:
+                db = get_db()
+                db.command("ping")
+                return self._send_json(200, {"ok": True, "db": db.name})
+            except Exception as e:
+                return self._send_json(503, {"ok": False, "error": f"{type(e).__name__}: {str(e)[:240]}"})
+
         if path.startswith("/images/"):
             rel_path = path.lstrip("/")
             local_img = os.path.join(ROOT_DIR, rel_path)
@@ -337,6 +349,13 @@ class GateHandler(SimpleHTTPRequestHandler):
         return super().do_GET() if send_body else super().do_HEAD()
 
     def do_POST(self):
+        try:
+            return self._handle_post()
+        except Exception as e:
+            print(f"POST {self.path} error: {type(e).__name__}: {e}", flush=True)
+            return self._send_json(503, {"error": f"Database error ({type(e).__name__}): check MONGODB_URI and Atlas Network Access (allow 0.0.0.0/0)."})
+
+    def _handle_post(self):
         parsed = urlparse(self.path)
         path = parsed.path
         data = self._read_json_body()
